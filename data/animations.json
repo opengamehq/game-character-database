@@ -1,0 +1,1346 @@
+[
+ {
+  "id": "breathing_idle",
+  "name": "Breathing idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 9.93,
+  "glb": "https://characters.opengame.io/a/breathing_idle.f5a519d8f340e369.glb"
+ },
+ {
+  "id": "standing_idle",
+  "name": "Standing idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 6,
+  "glb": "https://characters.opengame.io/a/standing_idle.9f7425260d830a2b.glb"
+ },
+ {
+  "id": "neutral_idle",
+  "name": "Neutral idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 8.77,
+  "glb": "https://characters.opengame.io/a/neutral_idle.c748684b4d90ec17.glb"
+ },
+ {
+  "id": "happy_idle",
+  "name": "Happy idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 2.93,
+  "glb": "https://characters.opengame.io/a/happy_idle.32dc311bbd18d15a.glb"
+ },
+ {
+  "id": "fight_idle",
+  "name": "Fight idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 2.37,
+  "glb": "https://characters.opengame.io/a/fight_idle.50368fca74946f0e.glb"
+ },
+ {
+  "id": "boxing_stance",
+  "name": "Boxing stance",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 3.3,
+  "glb": "https://characters.opengame.io/a/boxing_stance.6384c3939a0c39a9.glb"
+ },
+ {
+  "id": "ninja_idle",
+  "name": "Ninja idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 9.17,
+  "glb": "https://characters.opengame.io/a/ninja_idle.0bfb0ab2deae3bfd.glb"
+ },
+ {
+  "id": "sword_and_shield_idle",
+  "name": "Sword & shield idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 3.67,
+  "glb": "https://characters.opengame.io/a/sword_and_shield_idle.208a9954aa38fc35.glb"
+ },
+ {
+  "id": "great_sword_idle",
+  "name": "Great sword idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 2,
+  "glb": "https://characters.opengame.io/a/great_sword_idle.89b52031a4f39c58.glb"
+ },
+ {
+  "id": "dwarf_idle",
+  "name": "Heroic stance",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 4.43,
+  "glb": "https://characters.opengame.io/a/dwarf_idle.134b16f936cd1171.glb"
+ },
+ {
+  "id": "orc_idle",
+  "name": "Brute idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 6.67,
+  "glb": "https://characters.opengame.io/a/orc_idle.1e59ce5ae610a588.glb"
+ },
+ {
+  "id": "bored_idle",
+  "name": "Bored idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 10.67,
+  "glb": "https://characters.opengame.io/a/bored_idle.94e1fba316392f54.glb"
+ },
+ {
+  "id": "sad_idle",
+  "name": "Sad idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 4,
+  "glb": "https://characters.opengame.io/a/sad_idle.ea60acd4a80b409d.glb"
+ },
+ {
+  "id": "victory_idle",
+  "name": "Victory idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 1.8,
+  "glb": "https://characters.opengame.io/a/victory_idle.41ead69d799c5b78.glb"
+ },
+ {
+  "id": "defeat_idle",
+  "name": "Defeat idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 1.63,
+  "glb": "https://characters.opengame.io/a/defeat_idle.f88b64abc83773b3.glb"
+ },
+ {
+  "id": "pistol_idle",
+  "name": "Pistol ready idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 4,
+  "glb": "https://characters.opengame.io/a/pistol_idle.333634aef9b947d6.glb"
+ },
+ {
+  "id": "rifle_aim_idle",
+  "name": "Rifle aim idle",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 2.1,
+  "glb": "https://characters.opengame.io/a/rifle_aim_idle.637b22f68efdb9f7.glb"
+ },
+ {
+  "id": "look_around_idle",
+  "name": "Alert look around",
+  "group": "Idle & stance",
+  "loops": true,
+  "seconds": 4,
+  "glb": "https://characters.opengame.io/a/look_around_idle.9ebfc2ffd82bec2f.glb"
+ },
+ {
+  "id": "standard_walk",
+  "name": "Standard walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.17,
+  "glb": "https://characters.opengame.io/a/standard_walk.da95cdace572dee2.glb"
+ },
+ {
+  "id": "standard_run",
+  "name": "Standard run",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.73,
+  "glb": "https://characters.opengame.io/a/standard_run.07233c2be0aab520.glb"
+ },
+ {
+  "id": "fast_run",
+  "name": "Fast run",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.53,
+  "glb": "https://characters.opengame.io/a/fast_run.3cfac52843df2f56.glb"
+ },
+ {
+  "id": "sprint",
+  "name": "Sprint",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.53,
+  "glb": "https://characters.opengame.io/a/sprint.4d95870492c3b015.glb"
+ },
+ {
+  "id": "jogging",
+  "name": "Jogging",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 2.57,
+  "glb": "https://characters.opengame.io/a/jogging.7242d157d5c8f006.glb"
+ },
+ {
+  "id": "happy_walk",
+  "name": "Happy walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.1,
+  "glb": "https://characters.opengame.io/a/happy_walk.69f922d8e13dc99a.glb"
+ },
+ {
+  "id": "swagger_walk",
+  "name": "Swagger walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 2.8,
+  "glb": "https://characters.opengame.io/a/swagger_walk.bf9caa85e3a6bb14.glb"
+ },
+ {
+  "id": "strut_walk",
+  "name": "Strut walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.43,
+  "glb": "https://characters.opengame.io/a/strut_walk.31e5ba27e6444fa9.glb"
+ },
+ {
+  "id": "catwalk_walk",
+  "name": "Catwalk walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 15.13,
+  "glb": "https://characters.opengame.io/a/catwalk_walk.664bd721fcf967e8.glb"
+ },
+ {
+  "id": "sneak_walk",
+  "name": "Sneak walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.9,
+  "glb": "https://characters.opengame.io/a/sneak_walk.e8819ebf57ff56be.glb"
+ },
+ {
+  "id": "sneaking_forward",
+  "name": "Quick sneak",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.67,
+  "glb": "https://characters.opengame.io/a/sneaking_forward.a5071edb3f07b1bc.glb"
+ },
+ {
+  "id": "walk_backward",
+  "name": "Walk backward",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.23,
+  "glb": "https://characters.opengame.io/a/walk_backward.d053be9728facdde.glb"
+ },
+ {
+  "id": "run_backward",
+  "name": "Run backward",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.63,
+  "glb": "https://characters.opengame.io/a/run_backward.cec89d0b18d30deb.glb"
+ },
+ {
+  "id": "slow_run",
+  "name": "Slow run",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.73,
+  "glb": "https://characters.opengame.io/a/slow_run.213664e4eca25ae7.glb"
+ },
+ {
+  "id": "drunk_walk",
+  "name": "Drunk walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 3,
+  "glb": "https://characters.opengame.io/a/drunk_walk.1f6b66dabe107ef6.glb"
+ },
+ {
+  "id": "injured_walk",
+  "name": "Injured walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.63,
+  "glb": "https://characters.opengame.io/a/injured_walk.35e9306b7a1f8945.glb"
+ },
+ {
+  "id": "sad_walk",
+  "name": "Sad walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.47,
+  "glb": "https://characters.opengame.io/a/sad_walk.210ac9632483e608.glb"
+ },
+ {
+  "id": "brutal_walk",
+  "name": "Heavy brute walk",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 1.43,
+  "glb": "https://characters.opengame.io/a/brutal_walk.763c20897a9d6f8e.glb"
+ },
+ {
+  "id": "goofy_run",
+  "name": "Goofy run",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.63,
+  "glb": "https://characters.opengame.io/a/goofy_run.d69b74eb395cd9c6.glb"
+ },
+ {
+  "id": "sword_and_shield_run",
+  "name": "Sword & shield run",
+  "group": "Locomotion",
+  "loops": true,
+  "seconds": 0.7,
+  "glb": "https://characters.opengame.io/a/sword_and_shield_run.461a38945e08b122.glb"
+ },
+ {
+  "id": "clapping",
+  "name": "Clapping",
+  "group": "Emotes & social",
+  "loops": true,
+  "seconds": 1.17,
+  "glb": "https://characters.opengame.io/a/clapping.44e31b308834305a.glb"
+ },
+ {
+  "id": "cheering",
+  "name": "Cheering",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 2.9,
+  "glb": "https://characters.opengame.io/a/cheering.52c2d652cb7aa98b.glb"
+ },
+ {
+  "id": "victory",
+  "name": "Victory celebration",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 8.53,
+  "glb": "https://characters.opengame.io/a/victory.aadb6bb32dd978de.glb"
+ },
+ {
+  "id": "waving",
+  "name": "Waving",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 1.47,
+  "glb": "https://characters.opengame.io/a/waving.561ba4e94754a670.glb"
+ },
+ {
+  "id": "two_hand_wave",
+  "name": "Two-hand wave",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 3.17,
+  "glb": "https://characters.opengame.io/a/two_hand_wave.a90a794cd2caff28.glb"
+ },
+ {
+  "id": "salute",
+  "name": "Military salute",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 2.83,
+  "glb": "https://characters.opengame.io/a/salute.6aa09436fa56a1a1.glb"
+ },
+ {
+  "id": "formal_bow",
+  "name": "Formal bow",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 2.73,
+  "glb": "https://characters.opengame.io/a/formal_bow.517cc198bc7b96fa.glb"
+ },
+ {
+  "id": "thumbs_up",
+  "name": "Thumbs up",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 4.17,
+  "glb": "https://characters.opengame.io/a/thumbs_up.da6cc33b68d8b921.glb"
+ },
+ {
+  "id": "laughing",
+  "name": "Laughing",
+  "group": "Emotes & social",
+  "loops": true,
+  "seconds": 9.77,
+  "glb": "https://characters.opengame.io/a/laughing.1a09ba3a5c5f5ff1.glb"
+ },
+ {
+  "id": "excited",
+  "name": "Super excited",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 6.57,
+  "glb": "https://characters.opengame.io/a/excited.1c76e5fa821efd3d.glb"
+ },
+ {
+  "id": "blow_a_kiss",
+  "name": "Blow a kiss",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 4.57,
+  "glb": "https://characters.opengame.io/a/blow_a_kiss.01688ca201d4fc44.glb"
+ },
+ {
+  "id": "thankful",
+  "name": "Thankful",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 3,
+  "glb": "https://characters.opengame.io/a/thankful.d87ad5ec008259aa.glb"
+ },
+ {
+  "id": "shrugging",
+  "name": "Shrugging",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 2,
+  "glb": "https://characters.opengame.io/a/shrugging.749b27cd07930525.glb"
+ },
+ {
+  "id": "head_nod_yes",
+  "name": "Head nod yes",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 2.6,
+  "glb": "https://characters.opengame.io/a/head_nod_yes.3f39fc62b9733c7a.glb"
+ },
+ {
+  "id": "acknowledging",
+  "name": "Acknowledging",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 1.93,
+  "glb": "https://characters.opengame.io/a/acknowledging.a5387a00e3358878.glb"
+ },
+ {
+  "id": "pointing_forward",
+  "name": "Pointing forward",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 4.7,
+  "glb": "https://characters.opengame.io/a/pointing_forward.2f31411d09d9e654.glb"
+ },
+ {
+  "id": "angry_gesture",
+  "name": "Angry gesture",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 3.27,
+  "glb": "https://characters.opengame.io/a/angry_gesture.f9f5a291899ea904.glb"
+ },
+ {
+  "id": "yelling",
+  "name": "Yelling",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 7.83,
+  "glb": "https://characters.opengame.io/a/yelling.f7c0884e175ea54d.glb"
+ },
+ {
+  "id": "roar",
+  "name": "Battle roar",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 5.4,
+  "glb": "https://characters.opengame.io/a/roar.21239b4541fcb250.glb"
+ },
+ {
+  "id": "flexing_muscles",
+  "name": "Flexing muscles",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 4.67,
+  "glb": "https://characters.opengame.io/a/flexing_muscles.d59cd21ab9922576.glb"
+ },
+ {
+  "id": "taunt",
+  "name": "Taunt",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 3.23,
+  "glb": "https://characters.opengame.io/a/taunt.3646e93ab622b40f.glb"
+ },
+ {
+  "id": "dismissing_gesture",
+  "name": "Dismissing gesture",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 2.23,
+  "glb": "https://characters.opengame.io/a/dismissing_gesture.2239b9c60db49e53.glb"
+ },
+ {
+  "id": "defeated",
+  "name": "Defeated",
+  "group": "Emotes & social",
+  "loops": false,
+  "seconds": 6.73,
+  "glb": "https://characters.opengame.io/a/defeated.1dcfa6b686a0eb57.glb"
+ },
+ {
+  "id": "crying",
+  "name": "Crying",
+  "group": "Emotes & social",
+  "loops": true,
+  "seconds": 6.27,
+  "glb": "https://characters.opengame.io/a/crying.3507f01533173a2f.glb"
+ },
+ {
+  "id": "belly_dance",
+  "name": "Belly dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 19.63,
+  "glb": "https://characters.opengame.io/a/belly_dance.c1c2312feb83a1f3.glb"
+ },
+ {
+  "id": "belly_dance_groove",
+  "name": "Belly dance groove",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 25.37,
+  "glb": "https://characters.opengame.io/a/belly_dance_groove.d4be22a730e3bfb7.glb"
+ },
+ {
+  "id": "hip_hop_slide",
+  "name": "Hip hop slide",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 4.47,
+  "glb": "https://characters.opengame.io/a/hip_hop_slide.71e065fcda89e824.glb"
+ },
+ {
+  "id": "hip_hop_side_step",
+  "name": "Hip hop side step",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 17.23,
+  "glb": "https://characters.opengame.io/a/hip_hop_side_step.2c4e7fd07584535b.glb"
+ },
+ {
+  "id": "salsa_dance",
+  "name": "Salsa dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 28.1,
+  "glb": "https://characters.opengame.io/a/salsa_dance.22f8d0d373033b33.glb"
+ },
+ {
+  "id": "samba_dance",
+  "name": "Samba dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 19.8,
+  "glb": "https://characters.opengame.io/a/samba_dance.f5d1ee52491656e5.glb"
+ },
+ {
+  "id": "rumba_dance",
+  "name": "Rumba dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 2.37,
+  "glb": "https://characters.opengame.io/a/rumba_dance.a8ed1500d02ec1e3.glb"
+ },
+ {
+  "id": "swing_dance",
+  "name": "Swing dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 24.7,
+  "glb": "https://characters.opengame.io/a/swing_dance.b9949f7a846c43c1.glb"
+ },
+ {
+  "id": "house_dance",
+  "name": "House dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 21.37,
+  "glb": "https://characters.opengame.io/a/house_dance.72eb54019462e2ed.glb"
+ },
+ {
+  "id": "jazz_dance",
+  "name": "Jazz dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 5.43,
+  "glb": "https://characters.opengame.io/a/jazz_dance.e88baeb6a4566e0a.glb"
+ },
+ {
+  "id": "robot_dance",
+  "name": "Robot dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 15.43,
+  "glb": "https://characters.opengame.io/a/robot_dance.6fb4e0561ab5cde4.glb"
+ },
+ {
+  "id": "twist_dance",
+  "name": "Twist dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 9.43,
+  "glb": "https://characters.opengame.io/a/twist_dance.b18b273122755641.glb"
+ },
+ {
+  "id": "macarena_dance",
+  "name": "Macarena dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 8.23,
+  "glb": "https://characters.opengame.io/a/macarena_dance.530032eea502c96c.glb"
+ },
+ {
+  "id": "ymca_dance",
+  "name": "YMCA dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 4.5,
+  "glb": "https://characters.opengame.io/a/ymca_dance.f671d2a6661673f1.glb"
+ },
+ {
+  "id": "gangnam_style",
+  "name": "Gangnam Style",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 12.37,
+  "glb": "https://characters.opengame.io/a/gangnam_style.456d99e32ea6aa48.glb"
+ },
+ {
+  "id": "chicken_dance",
+  "name": "Chicken dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 4.77,
+  "glb": "https://characters.opengame.io/a/chicken_dance.70dc39a30225e803.glb"
+ },
+ {
+  "id": "running_man",
+  "name": "Running man",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 10.83,
+  "glb": "https://characters.opengame.io/a/running_man.b8c19289a95db311.glb"
+ },
+ {
+  "id": "silly_dance",
+  "name": "Silly dance",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 3.83,
+  "glb": "https://characters.opengame.io/a/silly_dance.22c5e9255abd0300.glb"
+ },
+ {
+  "id": "thriller_part_1",
+  "name": "Thriller dance Pt 1",
+  "group": "Dance & fun",
+  "loops": false,
+  "seconds": 29.83,
+  "glb": "https://characters.opengame.io/a/thriller_part_1.40408633bc9f3ff0.glb"
+ },
+ {
+  "id": "thriller_part_2",
+  "name": "Thriller dance Pt 2",
+  "group": "Dance & fun",
+  "loops": false,
+  "seconds": 18.83,
+  "glb": "https://characters.opengame.io/a/thriller_part_2.86e15d30a3538d96.glb"
+ },
+ {
+  "id": "breakdance_uprock",
+  "name": "Breakdance uprock",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 2.1,
+  "glb": "https://characters.opengame.io/a/breakdance_uprock.9df04e40fbfd6fe5.glb"
+ },
+ {
+  "id": "breakdance_footwork",
+  "name": "Breakdance footwork",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 3.17,
+  "glb": "https://characters.opengame.io/a/breakdance_footwork.e731a4fe2fd2ef0d.glb"
+ },
+ {
+  "id": "breakdance_flair",
+  "name": "Breakdance flair",
+  "group": "Dance & fun",
+  "loops": true,
+  "seconds": 1,
+  "glb": "https://characters.opengame.io/a/breakdance_flair.f5fc6620450391a8.glb"
+ },
+ {
+  "id": "northern_soul_spin",
+  "name": "Northern Soul spin",
+  "group": "Dance & fun",
+  "loops": false,
+  "seconds": 4.03,
+  "glb": "https://characters.opengame.io/a/northern_soul_spin.81c6813877de2b91.glb"
+ },
+ {
+  "id": "sword_inward_slash",
+  "name": "Sword inward slash",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 2.2,
+  "glb": "https://characters.opengame.io/a/sword_inward_slash.d97e97923d81f8d7.glb"
+ },
+ {
+  "id": "sword_outward_slash",
+  "name": "Sword outward slash",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 2.03,
+  "glb": "https://characters.opengame.io/a/sword_outward_slash.52996ce2c6e7b9d3.glb"
+ },
+ {
+  "id": "one_hand_sword_combo",
+  "name": "One-hand sword combo",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 4.53,
+  "glb": "https://characters.opengame.io/a/one_hand_sword_combo.ac99a85daee2540c.glb"
+ },
+ {
+  "id": "thrust_slash",
+  "name": "Thrust & slash",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 3,
+  "glb": "https://characters.opengame.io/a/thrust_slash.37448ea018adcd2e.glb"
+ },
+ {
+  "id": "sword_and_shield_attack",
+  "name": "Sword & shield attack",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 1.73,
+  "glb": "https://characters.opengame.io/a/sword_and_shield_attack.8a6c95ebdfd86202.glb"
+ },
+ {
+  "id": "sword_and_shield_slash",
+  "name": "Sword & shield slash",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 1.37,
+  "glb": "https://characters.opengame.io/a/sword_and_shield_slash.b306e8e3582dc976.glb"
+ },
+ {
+  "id": "sword_and_shield_block",
+  "name": "Sword & shield block",
+  "group": "Melee & sword",
+  "loops": true,
+  "seconds": 1.4,
+  "glb": "https://characters.opengame.io/a/sword_and_shield_block.3bfb58aca8d2bd8a.glb"
+ },
+ {
+  "id": "sword_and_shield_kick",
+  "name": "Sparta kick",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 1.2,
+  "glb": "https://characters.opengame.io/a/sword_and_shield_kick.886055a64999c845.glb"
+ },
+ {
+  "id": "sword_and_shield_power_up",
+  "name": "Sword power up",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 2.37,
+  "glb": "https://characters.opengame.io/a/sword_and_shield_power_up.5362d83490febf9b.glb"
+ },
+ {
+  "id": "great_sword_slash",
+  "name": "Great sword slash",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 1.83,
+  "glb": "https://characters.opengame.io/a/great_sword_slash.c3e2d92f8824f297.glb"
+ },
+ {
+  "id": "great_sword_attack",
+  "name": "Great sword strike",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 1.2,
+  "glb": "https://characters.opengame.io/a/great_sword_attack.4a968d897f080b65.glb"
+ },
+ {
+  "id": "great_sword_spin_attack",
+  "name": "Great sword spin attack",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 1.87,
+  "glb": "https://characters.opengame.io/a/great_sword_spin_attack.a234addae90c042a.glb"
+ },
+ {
+  "id": "great_sword_jump_attack",
+  "name": "Great sword jump attack",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 2.17,
+  "glb": "https://characters.opengame.io/a/great_sword_jump_attack.6e9f8b4d682086a1.glb"
+ },
+ {
+  "id": "great_sword_power_up",
+  "name": "Great sword power up",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 3.5,
+  "glb": "https://characters.opengame.io/a/great_sword_power_up.941099095544cffb.glb"
+ },
+ {
+  "id": "double_dagger_stab",
+  "name": "Double dagger stab",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 3.07,
+  "glb": "https://characters.opengame.io/a/double_dagger_stab.f8e69c8c6db074a7.glb"
+ },
+ {
+  "id": "heavy_weapon_swing",
+  "name": "Heavy weapon swing",
+  "group": "Melee & sword",
+  "loops": false,
+  "seconds": 5.2,
+  "glb": "https://characters.opengame.io/a/heavy_weapon_swing.46551cc29da52b92.glb"
+ },
+ {
+  "id": "jab_cross",
+  "name": "Jab cross",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 1.97,
+  "glb": "https://characters.opengame.io/a/jab_cross.9ac03a7abdea00f5.glb"
+ },
+ {
+  "id": "cross_punch",
+  "name": "Cross punch",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2,
+  "glb": "https://characters.opengame.io/a/cross_punch.1a7dcd9419d66e1d.glb"
+ },
+ {
+  "id": "hook_punch",
+  "name": "Hook punch",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.17,
+  "glb": "https://characters.opengame.io/a/hook_punch.4ec0a053ec828004.glb"
+ },
+ {
+  "id": "combo_punch",
+  "name": "Eight-punch combo",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.97,
+  "glb": "https://characters.opengame.io/a/combo_punch.be103073b7e2dfcb.glb"
+ },
+ {
+  "id": "boxing_jab",
+  "name": "Boxing jab",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 1.73,
+  "glb": "https://characters.opengame.io/a/boxing_jab.88f43fe3a448fd7a.glb"
+ },
+ {
+  "id": "elbow_punch",
+  "name": "Elbow strike",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 1.67,
+  "glb": "https://characters.opengame.io/a/elbow_punch.c81fbe856166203e.glb"
+ },
+ {
+  "id": "elbow_uppercut_combo",
+  "name": "Elbow-uppercut combo",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.43,
+  "glb": "https://characters.opengame.io/a/elbow_uppercut_combo.30c4f15096aaf007.glb"
+ },
+ {
+  "id": "backflip_to_uppercut",
+  "name": "Backflip to uppercut",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 5.83,
+  "glb": "https://characters.opengame.io/a/backflip_to_uppercut.6e6c899007a29329.glb"
+ },
+ {
+  "id": "thrust_kick",
+  "name": "Thrust kick",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.17,
+  "glb": "https://characters.opengame.io/a/thrust_kick.9f26f8aa5bc25a90.glb"
+ },
+ {
+  "id": "inside_crescent_kick",
+  "name": "360 crescent kick",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.67,
+  "glb": "https://characters.opengame.io/a/inside_crescent_kick.af57df903c44eb1b.glb"
+ },
+ {
+  "id": "hurricane_kick",
+  "name": "Hurricane kick",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 1.83,
+  "glb": "https://characters.opengame.io/a/hurricane_kick.5f51adf59c5b97d2.glb"
+ },
+ {
+  "id": "flying_kick",
+  "name": "Flying sidekick",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 1.5,
+  "glb": "https://characters.opengame.io/a/flying_kick.46a01b558b70e97d.glb"
+ },
+ {
+  "id": "flying_bicycle_kick",
+  "name": "Bicycle kick",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 0.67,
+  "glb": "https://characters.opengame.io/a/flying_bicycle_kick.af1a7227c9f3fe3c.glb"
+ },
+ {
+  "id": "flip_kick",
+  "name": "Front flip kick",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.8,
+  "glb": "https://characters.opengame.io/a/flip_kick.7d449eb04c522424.glb"
+ },
+ {
+  "id": "drop_kick",
+  "name": "Drop kick",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.9,
+  "glb": "https://characters.opengame.io/a/drop_kick.be05b9c9d5d84fae.glb"
+ },
+ {
+  "id": "capoeira_kicks",
+  "name": "Capoeira kicks",
+  "group": "Martial arts",
+  "loops": true,
+  "seconds": 17.7,
+  "glb": "https://characters.opengame.io/a/capoeira_kicks.79a41789d7a2b963.glb"
+ },
+ {
+  "id": "headbutt",
+  "name": "Headbutt",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 2.1,
+  "glb": "https://characters.opengame.io/a/headbutt.341ac8c50eee4c36.glb"
+ },
+ {
+  "id": "blocking",
+  "name": "Guard block",
+  "group": "Martial arts",
+  "loops": false,
+  "seconds": 1.33,
+  "glb": "https://characters.opengame.io/a/blocking.aae154a310b3ae62.glb"
+ },
+ {
+  "id": "jump",
+  "name": "Jump in place",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 2.17,
+  "glb": "https://characters.opengame.io/a/jump.15c99d562c2e23d5.glb"
+ },
+ {
+  "id": "running_jump",
+  "name": "Running jump",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 0.9,
+  "glb": "https://characters.opengame.io/a/running_jump.2db860273ddc13ff.glb"
+ },
+ {
+  "id": "jump_attack",
+  "name": "Jump attack",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 3.8,
+  "glb": "https://characters.opengame.io/a/jump_attack.481f78070c70ec59.glb"
+ },
+ {
+  "id": "jump_away",
+  "name": "Dodge jump",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 2.63,
+  "glb": "https://characters.opengame.io/a/jump_away.771d2380cbd1cb85.glb"
+ },
+ {
+  "id": "backflip",
+  "name": "Backflip",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 4.1,
+  "glb": "https://characters.opengame.io/a/backflip.abc15042603a76ec.glb"
+ },
+ {
+  "id": "front_flip",
+  "name": "Front flip",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 1.67,
+  "glb": "https://characters.opengame.io/a/front_flip.bcd4aa3a38415dc3.glb"
+ },
+ {
+  "id": "running_front_flip",
+  "name": "Running front flip",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 1.1,
+  "glb": "https://characters.opengame.io/a/running_front_flip.d5d3c53c53708fe0.glb"
+ },
+ {
+  "id": "cartwheel",
+  "name": "Cartwheel",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 3.53,
+  "glb": "https://characters.opengame.io/a/cartwheel.43bdda6f988c9d07.glb"
+ },
+ {
+  "id": "aerial_evade",
+  "name": "Aerial evade",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 3.67,
+  "glb": "https://characters.opengame.io/a/aerial_evade.21f73ab8739add0d.glb"
+ },
+ {
+  "id": "corkscrew_evade",
+  "name": "Corkscrew evade",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 2.5,
+  "glb": "https://characters.opengame.io/a/corkscrew_evade.fca8799e6cc86e67.glb"
+ },
+ {
+  "id": "running_slide",
+  "name": "Power slide",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 1.53,
+  "glb": "https://characters.opengame.io/a/running_slide.6dbf762c25543153.glb"
+ },
+ {
+  "id": "falling_idle",
+  "name": "Falling loop",
+  "group": "Jump & parkour",
+  "loops": true,
+  "seconds": 0.7,
+  "glb": "https://characters.opengame.io/a/falling_idle.d722bf7526b7d43c.glb"
+ },
+ {
+  "id": "hard_landing",
+  "name": "Hard landing",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 2,
+  "glb": "https://characters.opengame.io/a/hard_landing.13dc8e8531bc76f6.glb"
+ },
+ {
+  "id": "falling_to_roll",
+  "name": "Parkour roll",
+  "group": "Jump & parkour",
+  "loops": false,
+  "seconds": 2.13,
+  "glb": "https://characters.opengame.io/a/falling_to_roll.439b1e5ad908049f.glb"
+ },
+ {
+  "id": "fireball",
+  "name": "Fireball (Hadouken)",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 3.37,
+  "glb": "https://characters.opengame.io/a/fireball.edc0a96f38fb5ccd.glb"
+ },
+ {
+  "id": "magic_spell_casting",
+  "name": "Magic spell cast",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 4.27,
+  "glb": "https://characters.opengame.io/a/magic_spell_casting.8f50ae1ee904431d.glb"
+ },
+ {
+  "id": "magic_heal",
+  "name": "Healing spell",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 2.67,
+  "glb": "https://characters.opengame.io/a/magic_heal.222ea42821be8e59.glb"
+ },
+ {
+  "id": "summon_spell",
+  "name": "Summon ritual",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 4.2,
+  "glb": "https://characters.opengame.io/a/summon_spell.c1882d1f164b1863.glb"
+ },
+ {
+  "id": "casting_spell",
+  "name": "Conjure & throw",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 7.7,
+  "glb": "https://characters.opengame.io/a/casting_spell.67825fea3d1fe21b.glb"
+ },
+ {
+  "id": "magic_1h_upward",
+  "name": "1H sky cast",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 2.27,
+  "glb": "https://characters.opengame.io/a/magic_1h_upward.93203fa8efdd3436.glb"
+ },
+ {
+  "id": "magic_1h_forward",
+  "name": "1H arcane bolt",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 2.3,
+  "glb": "https://characters.opengame.io/a/magic_1h_forward.11951af298123324.glb"
+ },
+ {
+  "id": "magic_1h_sweep",
+  "name": "1H arcane sweep",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 2.2,
+  "glb": "https://characters.opengame.io/a/magic_1h_sweep.2af78542ff0bf8b8.glb"
+ },
+ {
+  "id": "magic_2h_blast",
+  "name": "2H energy blast",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 3.27,
+  "glb": "https://characters.opengame.io/a/magic_2h_blast.018f720c0241493d.glb"
+ },
+ {
+  "id": "magic_2h_slam",
+  "name": "2H ground slam spell",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 2.97,
+  "glb": "https://characters.opengame.io/a/magic_2h_slam.ba79d92e057e0318.glb"
+ },
+ {
+  "id": "magic_2h_beam",
+  "name": "2H sustained beam",
+  "group": "Magic & powers",
+  "loops": false,
+  "seconds": 4.3,
+  "glb": "https://characters.opengame.io/a/magic_2h_beam.3e9e288bdbdaf847.glb"
+ },
+ {
+  "id": "magic_idle",
+  "name": "Arcane channel idle",
+  "group": "Magic & powers",
+  "loops": true,
+  "seconds": 11.4,
+  "glb": "https://characters.opengame.io/a/magic_idle.afd71ce720e4370f.glb"
+ },
+ {
+  "id": "shooting_arrow",
+  "name": "Bow & arrow shot",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 5,
+  "glb": "https://characters.opengame.io/a/shooting_arrow.44b03154ec388e17.glb"
+ },
+ {
+  "id": "bow_overdraw",
+  "name": "Bow powershot",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 3.77,
+  "glb": "https://characters.opengame.io/a/bow_overdraw.bddb5637d70e9e87.glb"
+ },
+ {
+  "id": "bow_equip",
+  "name": "Equip bow",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 0.9,
+  "glb": "https://characters.opengame.io/a/bow_equip.52c37a6da77275b9.glb"
+ },
+ {
+  "id": "drawing_gun",
+  "name": "Quick draw pistol",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 2,
+  "glb": "https://characters.opengame.io/a/drawing_gun.c56f7d9f2d22fd39.glb"
+ },
+ {
+  "id": "firing_rifle",
+  "name": "Rifle fire walk",
+  "group": "Ranged & combat",
+  "loops": true,
+  "seconds": 1.37,
+  "glb": "https://characters.opengame.io/a/firing_rifle.d820e134ff3293e7.glb"
+ },
+ {
+  "id": "crouch_fire_rifle",
+  "name": "Crouched rifle fire",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 1.03,
+  "glb": "https://characters.opengame.io/a/crouch_fire_rifle.1932c57d03137d0b.glb"
+ },
+ {
+  "id": "grenade_throw",
+  "name": "Grenade throw",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 8.17,
+  "glb": "https://characters.opengame.io/a/grenade_throw.ea457e4b696094fb.glb"
+ },
+ {
+  "id": "turnaround_aim",
+  "name": "Turnaround aim",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 2,
+  "glb": "https://characters.opengame.io/a/turnaround_aim.b2282bc4fc61135b.glb"
+ },
+ {
+  "id": "rifle_sprint",
+  "name": "Rifle sprint",
+  "group": "Ranged & combat",
+  "loops": true,
+  "seconds": 0.5,
+  "glb": "https://characters.opengame.io/a/rifle_sprint.373303ff34a1855b.glb"
+ },
+ {
+  "id": "dive_roll",
+  "name": "Combat dive roll",
+  "group": "Ranged & combat",
+  "loops": false,
+  "seconds": 2.37,
+  "glb": "https://characters.opengame.io/a/dive_roll.5c816373b585663a.glb"
+ },
+ {
+  "id": "hit_reaction",
+  "name": "Hit reaction",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 1.83,
+  "glb": "https://characters.opengame.io/a/hit_reaction.724e89180eac3a1f.glb"
+ },
+ {
+  "id": "body_blow_impact",
+  "name": "Body blow impact",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 2.57,
+  "glb": "https://characters.opengame.io/a/body_blow_impact.790af384b99eb4b9.glb"
+ },
+ {
+  "id": "livershot_knockdown",
+  "name": "Stagger knockdown",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 2.8,
+  "glb": "https://characters.opengame.io/a/livershot_knockdown.c8bb7ee4038f9649.glb"
+ },
+ {
+  "id": "agony",
+  "name": "Agony",
+  "group": "Hit & death",
+  "loops": true,
+  "seconds": 3.7,
+  "glb": "https://characters.opengame.io/a/agony.a82d59a87237e6a6.glb"
+ },
+ {
+  "id": "standing_death",
+  "name": "Standing death",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 3.03,
+  "glb": "https://characters.opengame.io/a/standing_death.0c7dd2cc162a6caa.glb"
+ },
+ {
+  "id": "falling_back_death",
+  "name": "Falling back death",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 2.6,
+  "glb": "https://characters.opengame.io/a/falling_back_death.7d2963b7f1e92a5b.glb"
+ },
+ {
+  "id": "falling_forward_death",
+  "name": "Falling forward death",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 2.57,
+  "glb": "https://characters.opengame.io/a/falling_forward_death.9faf43e2c1a47556.glb"
+ },
+ {
+  "id": "knocked_out",
+  "name": "Knocked out",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 4.93,
+  "glb": "https://characters.opengame.io/a/knocked_out.3c7d91f988523148.glb"
+ },
+ {
+  "id": "knocked_down",
+  "name": "Knocked down",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 2.8,
+  "glb": "https://characters.opengame.io/a/knocked_down.58dc44e97fab15b4.glb"
+ },
+ {
+  "id": "falling_flat_impact",
+  "name": "Faceplant impact",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 1.57,
+  "glb": "https://characters.opengame.io/a/falling_flat_impact.c1b7ad99653379a1.glb"
+ },
+ {
+  "id": "getting_up",
+  "name": "Getting up",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 2.7,
+  "glb": "https://characters.opengame.io/a/getting_up.2885d0b0df28d021.glb"
+ },
+ {
+  "id": "mutant_dying",
+  "name": "Dramatic death",
+  "group": "Hit & death",
+  "loops": false,
+  "seconds": 4.6,
+  "glb": "https://characters.opengame.io/a/mutant_dying.545007706b2b8af3.glb"
+ }
+]

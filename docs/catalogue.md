@@ -1,0 +1,2423 @@
+# Catalogue
+
+2,375 characters by art style.
+
+## Stylized AAA PBR (527)
+
+- [Abena Boateng](https://opengame.io/gcd/abena-boateng) Cozy Life Sim, Protagonist
+- [Abigail Pettigrew](https://opengame.io/gcd/abigail-pettigrew) Frontier Survival, Everyday NPC
+- [Aelindra Solcrest](https://opengame.io/gcd/aelindra-solcrest) High Fantasy RPG, Boss
+- [Ainhoa Larranaga](https://opengame.io/gcd/ainhoa-larranaga) Dark Fantasy, Quest Giver
+- [Alessia Loredan](https://opengame.io/gcd/alessia-loredan) Renaissance Trade, Boss
+- [Algirdas Kazlauskas](https://opengame.io/gcd/algirdas-kazlauskas) Dark Fantasy, Elite Enemy
+- [Altantsetseg Bold](https://opengame.io/gcd/altantsetseg-bold) High Fantasy RPG, Rival
+- [Alva Hrafnsbarn](https://opengame.io/gcd/alva-hrafnsbarn) Historical RPG, Merchant
+- [Ama Boateng](https://opengame.io/gcd/ama-boateng) Sci-Fi Space Opera, Support
+- [Amani Mwangi](https://opengame.io/gcd/amani-mwangi) Sports, Protagonist
+- [Amara Chukwu](https://opengame.io/gcd/amara-chukwu) Sci-Fi Space Opera, Companion
+- [Amara Eklund](https://opengame.io/gcd/amara-eklund) Sci-Fi Space Opera, Support
+- [Amara Kouame, Bloomguard](https://opengame.io/gcd/pollen-weaver-amara) Superhero, Support
+- [Amara Mensah](https://opengame.io/gcd/amara-mensah) Cyberpunk, Rival
+- [Amara Nwachukwu](https://opengame.io/gcd/amara-nwachukwu) Dark Fantasy, Boss
+- [Amara Okafor](https://opengame.io/gcd/amara-okafor) High Fantasy RPG, Protagonist
+- [Amara Osei](https://opengame.io/gcd/amara-osei) Cozy Life Sim, Quest Giver
+- [Amaru Quispe](https://opengame.io/gcd/amaru-quispe) Dark Fantasy, Rival
+- [Amina Diallo](https://opengame.io/gcd/amina-diallo) High Fantasy RPG, Mentor
+- [Amira El-Masri](https://opengame.io/gcd/amira-el-masri) High Fantasy RPG, Support
+- [Amma Quartey](https://opengame.io/gcd/amma-quartey) Urban, Everyday NPC
+- [Ananya Chatterjee](https://opengame.io/gcd/ananya-chatterjee) High Fantasy RPG, Support
+- [Andres Fuentes](https://opengame.io/gcd/andres-fuentes) Modern Tactical, Protagonist
+- [Anika Koskinen](https://opengame.io/gcd/anika-koskinen) Urban, Everyday NPC
+- [Anika Lindqvist, Apogee](https://opengame.io/gcd/gravity-dancer-anika) Superhero, Protagonist
+- [Anouk Vermeer](https://opengame.io/gcd/anouk-vermeer) Modern Tactical, Everyday NPC
+- [Arjun Bains](https://opengame.io/gcd/arjun-bains) Urban, Support
+- [Arjun Pradeep](https://opengame.io/gcd/arjun-pradeep) Cyberpunk, Support
+- [Arjun Rathore](https://opengame.io/gcd/arjun-rathore) High Fantasy RPG, Companion
+- [Aroha Waititi](https://opengame.io/gcd/aroha-waititi) Occult, Protagonist
+- [Arvind Natarajan](https://opengame.io/gcd/arvind-natarajan) Urban, Support
+- [Ashoka Verma, Specular](https://opengame.io/gcd/prism-phantom-ash) Superhero, Rival
+- [Astrid Engstrom](https://opengame.io/gcd/astrid-engstrom) Cozy Life Sim, Everyday NPC
+- [Aurelie Chavanne](https://opengame.io/gcd/aurelie-chavanne) Gothic Horror, Elite Enemy
+- [Aurelion Starplume](https://opengame.io/gcd/astral-phoenix-knight-solaris) Dungeon Monster, Boss
+- [Ayelen Curaqueo](https://opengame.io/gcd/ayelen-curaqueo) High Fantasy RPG, Support
+- [Bakenkhonsu Menna](https://opengame.io/gcd/bakenkhonsu-menna) Survival Adventure, Everyday NPC
+- [Barzan Hawrami](https://opengame.io/gcd/barzan-hawrami) Urban, Support
+- [Bastian Oberhofer](https://opengame.io/gcd/bastian-oberhofer) Post-Apocalyptic, Mentor
+- [Batbayar Erdene](https://opengame.io/gcd/batbayar-erdene) High Fantasy RPG, Companion
+- [Bayani Magsaysay](https://opengame.io/gcd/bayani-magsaysay) Dark Fantasy, Companion
+- [Beatrice Contarini](https://opengame.io/gcd/beatrice-contarini) Dark Fantasy, Elite Enemy
+- [Beatrice Hawthorn](https://opengame.io/gcd/beatrice-hawthorn) Historical Intrigue, Rival
+- [Beatrice Pondsworth](https://opengame.io/gcd/beatrix-puddleford) Cozy Life Sim, Merchant
+- [Beatriz Costa](https://opengame.io/gcd/beatriz-costa) Sci-Fi Space Opera, Rival
+- [Beatriz Furtado](https://opengame.io/gcd/beatriz-furtado) Survival Horror, Quest Giver
+- [Behzad Rostami](https://opengame.io/gcd/behzad-rostami) Dark Fantasy, Villain
+- [Beryllius Quartz-Giant](https://opengame.io/gcd/crystal-titan-beryllius) Dungeon Monster, Boss
+- [Bhekisisa Dlamini](https://opengame.io/gcd/bhekisisa-dlamini) High Fantasy RPG, Rival
+- [Bimble Quartzdelve](https://opengame.io/gcd/bimble-quartzdelve) High Fantasy RPG, Companion
+- [Birute Jankauskiene](https://opengame.io/gcd/birute-jankauskiene) Dark Fantasy, Support
+- [Bohdan Petrenko](https://opengame.io/gcd/bohdan-petrenko) Modern Tactical, Companion
+- [Bram Hendriks](https://opengame.io/gcd/bram-hendriks) Shop Management, Merchant
+- [Bram Mertens](https://opengame.io/gcd/bram-mertens) Cyberpunk, Companion
+- [Bramwell Ackroyd](https://opengame.io/gcd/bramwell-ackroyd) Gothic Horror, Mentor
+- [Bramwell Cormick](https://opengame.io/gcd/bramwell-cormick) High Fantasy RPG, Quest Giver
+- [Brennan Gallagher, Redoubt](https://opengame.io/gcd/titan-vanguard-brennan) Superhero, Support
+- [Brynjar Llewellyn](https://opengame.io/gcd/brynjar-llewellyn) Modern Crime, Boss
+- [Caelia Introit](https://opengame.io/gcd/caelia-introit) Dark Fantasy, Companion
+- [Caelum Briarveil](https://opengame.io/gcd/caelum-briarveil) High Fantasy RPG, Rival
+- [Caelum Hourglass-Bone](https://opengame.io/gcd/armored-lich-chronos) Dungeon Monster, Boss
+- [Callum McKenzie](https://opengame.io/gcd/callum-mckenzie) Motorsport, Mentor
+- [Calvin Greaves](https://opengame.io/gcd/calvin-greaves) Sci-Fi Space Opera, Rival
+- [Calvin Tsosie](https://opengame.io/gcd/calvin-tsosie) Cosmic Horror, Companion
+- [Calypso Ramlogan](https://opengame.io/gcd/calypso-ramlogan) Urban, Support
+- [Camila Alvarez](https://opengame.io/gcd/camila-alvarez) Sci-Fi Space Opera, Companion
+- [Camila Tavares](https://opengame.io/gcd/camila-tavares) Sports, Companion
+- [Camille Beaumont](https://opengame.io/gcd/camille-beaumont) Heist, Rival
+- [Camille Laurent](https://opengame.io/gcd/camille-laurent) Cyberpunk, Villain
+- [Camilo Pineda](https://opengame.io/gcd/camilo-pineda) Cyberpunk, Companion
+- [Captain Taffy Twist](https://opengame.io/gcd/candy-paladin-taffy) Platformer Mascot, Support
+- [Caradog Cadwaladr](https://opengame.io/gcd/caradog-cadwaladr) Dark Fantasy, Grunt/Mob
+- [Carmen Sandoval](https://opengame.io/gcd/carmen-sandoval) Cyberpunk, Quest Giver
+- [Cedric Boxwood](https://opengame.io/gcd/cedric-boxwood) Cozy Life Sim, Everyday NPC
+- [Cedric Poirier](https://opengame.io/gcd/cedric-poirier) Cyberpunk, Quest Giver
+- [Celine Mercier, Permafrost](https://opengame.io/gcd/cryo-villain-celine) Supervillain, Villain
+- [Chandra Kulkarni](https://opengame.io/gcd/chandra-kulkarni) High Fantasy RPG, Quest Giver
+- [Chantal Bouchard](https://opengame.io/gcd/chantal-bouchard) Sci-Fi Space Opera, Quest Giver
+- [Chef Rocco Cannoli](https://opengame.io/gcd/bakery-warrior-cannoli) Platformer Mascot, Support
+- [Chiara Ferretti](https://opengame.io/gcd/chiara-ferretti) Cozy Life Sim, Protagonist
+- [Chiara Rinaldi](https://opengame.io/gcd/chiara-rinaldi) Cyberpunk, Boss
+- [Chidi Eze](https://opengame.io/gcd/chidi-eze) Sci-Fi Space Opera, Support
+- [Chidi Nwosu](https://opengame.io/gcd/chidi-nwosu) High Fantasy RPG, Elite Enemy
+- [Chidi Okonkwo](https://opengame.io/gcd/chidi-okonkwo) Dark Fantasy, Rival
+- [Chidi Umeh](https://opengame.io/gcd/chidi-umeh) Cyberpunk, Support
+- [Claire Bouchard](https://opengame.io/gcd/claire-bouchard) Motorsport, Companion
+- [Claire Tremblay](https://opengame.io/gcd/claire-tremblay) Urban Everyday, Everyday NPC
+- [Clara Bergstrom](https://opengame.io/gcd/clara-bergstrom) Western Mystery, Support
+- [Clarence Washington](https://opengame.io/gcd/clarence-washington) Urban, Mentor
+- [Coralis Pelagion](https://opengame.io/gcd/coralis-pelagion) High Fantasy RPG, Quest Giver
+- [Cordelia Ashworth](https://opengame.io/gcd/cordelia-ashworth) Steampunk RPG, Protagonist
+- [Corvin Delacroix](https://opengame.io/gcd/corvin-delacroix) High Fantasy RPG, Villain
+- [Cuauhtli Ibarra](https://opengame.io/gcd/cuauhtli-ibarra) High Fantasy RPG, Rival
+- [Cyrus Vael, Aphelion](https://opengame.io/gcd/astral-arbiter-cyrus) Superhero, Mentor
+- [Daichi Kuroda](https://opengame.io/gcd/daichi-kuroda) Fighting, Villain
+- [Dainis Ozolins](https://opengame.io/gcd/dainis-ozolins) Dark Fantasy, Grunt/Mob
+- [Dante Iacono](https://opengame.io/gcd/dante-iacono) Sci-Fi Space Opera, Protagonist
+- [Daria Branko](https://opengame.io/gcd/daria-branko) Sci-Fi Space Opera, Companion
+- [Daria Ersoy](https://opengame.io/gcd/daria-ersoy) Sci-Fi Space Opera, Villain
+- [Darius Mistry](https://opengame.io/gcd/darius-mistry) Urban, Merchant
+- [Darius Okafor](https://opengame.io/gcd/darius-okafor) Cyberpunk, Elite Enemy
+- [Darius Shirazi](https://opengame.io/gcd/darius-shirazi) High Fantasy RPG, Companion
+- [Darius Vance](https://opengame.io/gcd/darius-vance) Cyberpunk, Everyday NPC
+- [Dawa Tsering, Gyre](https://opengame.io/gcd/magneto-monk-dawa) Superhero, Mentor
+- [Dawit Lema](https://opengame.io/gcd/dawit-lema) Cyberpunk, Mentor
+- [Dawit Mekonnen](https://opengame.io/gcd/dawit-mekonnen) High Fantasy RPG, Boss
+- [Dazza Callahan](https://opengame.io/gcd/dazza-callahan) Post-Apocalyptic, Protagonist
+- [Debashish Chatterjee](https://opengame.io/gcd/debashish-chatterjee) Occult, Quest Giver
+- [Declan Doyle](https://opengame.io/gcd/declan-doyle) Urban, Merchant
+- [Declan Kerrigan](https://opengame.io/gcd/declan-kerrigan) Naval Action, Elite Enemy
+- [Defne Kaya](https://opengame.io/gcd/defne-kaya) Cyberpunk, Quest Giver
+- [Delmar Pendleton](https://opengame.io/gcd/delmar-pendleton) Noir Horror, Protagonist
+- [Demir Aslan](https://opengame.io/gcd/demir-aslan) Sci-Fi Space Opera, Boss
+- [Devika Deshmukh](https://opengame.io/gcd/devika-deshmukh) High Fantasy RPG, Protagonist
+- [Devika Patel](https://opengame.io/gcd/devika-patel) Cyberpunk, Merchant
+- [Devon Baptiste](https://opengame.io/gcd/devon-baptiste) Heist, Elite Enemy
+- [Diego Santoro, Sub-Bass](https://opengame.io/gcd/sonic-villain-diego) Supervillain, Villain
+- [Dinara Bekova](https://opengame.io/gcd/dinara-bekova) Post-Apocalyptic, Support
+- [Du Changrong](https://opengame.io/gcd/du-changrong) Historical Commerce, Merchant
+- [Duarte Medeiros](https://opengame.io/gcd/duarte-medeiros) Survival Horror, Protagonist
+- [Eamon MacLeod, Peatwall](https://opengame.io/gcd/lichen-golem-hero-eamon) Superhero, Support
+- [Einar Magnusson](https://opengame.io/gcd/einar-magnusson) Modern Tactical, Protagonist
+- [Elena Vasquez](https://opengame.io/gcd/elena-vasquez) Cozy Life Sim, Merchant
+- [Elias Tuominen](https://opengame.io/gcd/elias-tuominen) Cyberpunk, Support
+- [Elinor Vaudreuil](https://opengame.io/gcd/elinor-vaudreuil) High Fantasy RPG, Rival
+- [Ensign Velma Raywing](https://opengame.io/gcd/retro-cadet-velma) Platformer Mascot, Protagonist
+- [Eryndor Frostbough](https://opengame.io/gcd/eryndor-frostbough) High Fantasy RPG, Elite Enemy
+- [Eshe Kamau](https://opengame.io/gcd/eshe-kamau) High Fantasy RPG, Support
+- [Eszter Molnar](https://opengame.io/gcd/eszter-molnar) Modern Tactical, Elite Enemy
+- [Etienne Bouchard](https://opengame.io/gcd/etienne-bouchard) Cozy Life Sim, Companion
+- [Eugenio Foscari](https://opengame.io/gcd/eugenio-foscari) Dark Fantasy, Elite Enemy
+- [Fabienne Lubin](https://opengame.io/gcd/fabienne-lubin) Cyberpunk, Quest Giver
+- [Fang Shuilian](https://opengame.io/gcd/fang-shuilian) Historical Crime, Villain
+- [Farah Qureshi](https://opengame.io/gcd/farah-qureshi) Cyberpunk, Villain
+- [Farida Haddad](https://opengame.io/gcd/farida-haddad) Cosmic Horror, Protagonist
+- [Farida Nouri](https://opengame.io/gcd/farida-nouri) Cyberpunk, Mentor
+- [Farrukh Samarkandi](https://opengame.io/gcd/farrukh-samarkandi) Historical Intrigue, Villain
+- [Fatou Camara](https://opengame.io/gcd/fatou-camara) Sci-Fi Space Opera, Everyday NPC
+- [Femi Ogunleye, Volt-Four](https://opengame.io/gcd/tokusatsu-yellow-sentinel-femi) Tokusatsu, Companion
+- [Fiorella Gambini](https://opengame.io/gcd/fiorella-gambini) Noir Horror, Companion
+- [Folake Adeyemi](https://opengame.io/gcd/folake-adeyemi) Dark Fantasy, Support
+- [Freja Lindqvist](https://opengame.io/gcd/freja-lindqvist) Cyberpunk, Mentor
+- [Freja Magnusdottir](https://opengame.io/gcd/freja-magnusdottir) Dark Fantasy, Rival
+- [Freya Solberg, Corona](https://opengame.io/gcd/celestial-weaver-freya) Superhero, Protagonist
+- [Fumika Akita](https://opengame.io/gcd/fumika-akita) Historical Wilderness, Companion
+- [Funke Babatunde](https://opengame.io/gcd/funke-babatunde) Modern Sci-Fi, Mentor
+- [Gaspard Valais](https://opengame.io/gcd/gaspard-valais) Cozy Life Sim, Support
+- [Gavin Cunningham](https://opengame.io/gcd/gavin-cunningham) Sci-Fi Space Opera, Boss
+- [Genevieve Montfort](https://opengame.io/gcd/genevieve-montfort) Gothic Horror, Boss
+- [Giacomo Bellanger](https://opengame.io/gcd/giacomo-bellanger) Horror, Elite Enemy
+- [Gideon Chalkbone](https://opengame.io/gcd/gideon-chalkbone) Narrative Mystery, Quest Giver
+- [Gideon Falk](https://opengame.io/gcd/gideon-falk) Cozy Life Sim, Mentor
+- [Ginger Snapshield](https://opengame.io/gcd/stylized-candy-scout-ginger) Platformer Mascot, Protagonist
+- [Glimmer Brasswick](https://opengame.io/gcd/lantern-keeper-glim) Platformer Mascot, Support
+- [Gnarlroot Sentinel](https://opengame.io/gcd/gnarlroot-sentinel) Dungeon Monsters & Bosses, Boss
+- [Gorath Brasshorn](https://opengame.io/gcd/gorath-brasshorn) Dungeon Monsters & Bosses, Boss
+- [Grubba Helt](https://opengame.io/gcd/grubba-helt) Sci-Fi Space Opera, Merchant
+- [Hadiza Danjuma](https://opengame.io/gcd/hadiza-danjuma) Historical Slice-of-Life, Everyday NPC
+- [Halima Bakari](https://opengame.io/gcd/halima-bakari) High Fantasy RPG, Quest Giver
+- [Haruka Fujimoto](https://opengame.io/gcd/haruka-fujimoto) High Fantasy RPG, Companion
+- [Haruki Kamuy](https://opengame.io/gcd/haruki-kamuy) Dark Fantasy, Protagonist
+- [Hasmik Grigoryan](https://opengame.io/gcd/hasmik-grigoryan) Dark Fantasy, Elite Enemy
+- [He Zhaoyang](https://opengame.io/gcd/he-zhaoyang) Martial Arts, Mentor
+- [Hector Carvajal](https://opengame.io/gcd/hector-carvajal) Sci-Fi Space Opera, Quest Giver
+- [Hector Etcheverry](https://opengame.io/gcd/hector-etcheverry) Urban, Mentor
+- [Hedwig Falkenrath](https://opengame.io/gcd/hedwig-falkenrath) High Fantasy RPG, Protagonist
+- [Henri Debacker](https://opengame.io/gcd/henri-debacker) Noir Horror, Merchant
+- [Hori Paser](https://opengame.io/gcd/hori-paser) Historical Mystery, Quest Giver
+- [Hosteen Tsosie](https://opengame.io/gcd/hosteen-tsosie) Urban, Protagonist
+- [Ibrahim Diallo, Bramble](https://opengame.io/gcd/canopy-stalker-ibrahim) Superhero, Rival
+- [Ieva Berzina](https://opengame.io/gcd/ieva-berzina) Dark Fantasy, Companion
+- [Inaya Siddiqui, Spectrum-Null](https://opengame.io/gcd/chroma-phantom-inaya) Supervillain, Rival
+- [Ines Alcantara](https://opengame.io/gcd/ines-alcantara) Action Sports, Elite Enemy
+- [Ines Carvalho, Barometer](https://opengame.io/gcd/velvet-vortex-ines) Supervillain, Villain
+- [Ines Jorgensen](https://opengame.io/gcd/ines-jorgensen) Sci-Fi Space Opera, Quest Giver
+- [Ines Tazi](https://opengame.io/gcd/ines-tazi) Action-Adventure, Rival
+- [Ines Valdivia](https://opengame.io/gcd/ines-valdivia) Naval Exploration, Companion
+- [Ingrid Halvorsen](https://opengame.io/gcd/ingrid-halvorsen) Dark Fantasy, Boss
+- [Ingrid Solberg](https://opengame.io/gcd/ingrid-solberg) High Fantasy RPG, Elite Enemy
+- [Inigo Echeverria](https://opengame.io/gcd/inigo-echeverria) Dark Fantasy, Boss
+- [Inti Choque](https://opengame.io/gcd/inti-choque) High Fantasy RPG, Everyday NPC
+- [Iridia Dawnspire](https://opengame.io/gcd/astral-phoenix-knight-iridia) Dungeon Monster, Boss
+- [Ivana Kovacevic](https://opengame.io/gcd/ivana-kovacevic) Urban, Companion
+- [Jabari Kamau](https://opengame.io/gcd/jabari-kamau) Cyberpunk, Rival
+- [Jadwiga Mazurek](https://opengame.io/gcd/jadwiga-mazurek) Dark Fantasy, Villain
+- [Jalen Boateng](https://opengame.io/gcd/jalen-boateng) Urban, Companion
+- [Ji-Yeon Kwon](https://opengame.io/gcd/ji-yeon-kwon) Cozy Exploration, Mentor
+- [Jindra Prochazka](https://opengame.io/gcd/jindra-prochazka) Urban, Support
+- [Joonho Paik](https://opengame.io/gcd/joonho-paik) Cyberpunk, Boss
+- [Joris Bakker](https://opengame.io/gcd/joris-bakker) Sci-Fi Space Opera, Grunt/Mob
+- [Julian Ashworth](https://opengame.io/gcd/julian-ashworth) Heist, Boss
+- [Kacper Lewandowski](https://opengame.io/gcd/kacper-lewandowski) Esports, Protagonist
+- [Kai Kahale](https://opengame.io/gcd/kai-kahale) Coastal, Mentor
+- [Kainoa Kealoha, Solflare](https://opengame.io/gcd/solar-herald-kainoa) Superhero, Protagonist
+- [Kaldur Slaghelm](https://opengame.io/gcd/salamander-knight-kaldur) Dungeon Monster, Support
+- [Kaliska Redwing](https://opengame.io/gcd/kaliska-redwing) High Fantasy RPG, Elite Enemy
+- [Katarzyna Wisniewska](https://opengame.io/gcd/katarzyna-wisniewska) Dark Fantasy, Elite Enemy
+- [Katja Vidmar](https://opengame.io/gcd/katja-vidmar) Sports, Protagonist
+- [Katla Eiriksdottir](https://opengame.io/gcd/katla-eiriksdottir) Dark Fantasy, Everyday NPC
+- [Katrin Jonsdottir](https://opengame.io/gcd/katrin-jonsdottir) Action Sports, Rival
+- [Katrin Seidel](https://opengame.io/gcd/katrin-seidel) Post-Apocalyptic, Rival
+- [Kavitha Venkataraman](https://opengame.io/gcd/kavitha-venkataraman) Modern Crime, Villain
+- [Keiko Fujimoto](https://opengame.io/gcd/keiko-fujimoto) Sci-Fi Space Opera, Companion
+- [Kemal Demirci](https://opengame.io/gcd/kemal-demirci) High Fantasy RPG, Quest Giver
+- [Kenji Aoki](https://opengame.io/gcd/kenji-aoki) Sci-Fi Space Opera, Rival
+- [Kenji Takahashi](https://opengame.io/gcd/kenji-takahashi) High Fantasy RPG, Companion
+- [Kenji Ueda](https://opengame.io/gcd/kenji-ueda) Cyberpunk, Merchant
+- [Kenji Yuasa](https://opengame.io/gcd/kenji-yuasa) Cozy Life Sim, Everyday NPC
+- [Kerem Demirci](https://opengame.io/gcd/kerem-demirci) Dark Fantasy, Mentor
+- [Kessira Brol](https://opengame.io/gcd/kessira-brol) Sci-Fi Space Opera, Elite Enemy
+- [Kethra Vool](https://opengame.io/gcd/kethra-vool) Sci-Fi Space Opera, Quest Giver
+- [Kibet Njuguna](https://opengame.io/gcd/kibet-njuguna) Survival Horror, Grunt/Mob
+- [Koda Adair](https://opengame.io/gcd/koda-adair) Survival Horror, Support
+- [Kofi Asante](https://opengame.io/gcd/kofi-asante) Sci-Fi Space Opera, Support
+- [Kofi Mensah, Zenith-Stride](https://opengame.io/gcd/solar-sail-courier-kofi) Superhero, Protagonist
+- [Kofi Mensah-Agyeman](https://opengame.io/gcd/kofi-mensah-agyeman) Historical Trade RPG, Merchant
+- [Kofi Tetteh](https://opengame.io/gcd/kofi-tetteh) Cyberpunk, Quest Giver
+- [Kofi Yeboah](https://opengame.io/gcd/kofi-yeboah) Cyberpunk, Merchant
+- [Kojiro Nagata](https://opengame.io/gcd/kojiro-nagata) Cyberpunk, Boss
+- [Korrak Ulveth](https://opengame.io/gcd/korrak-ulveth) Dark Fantasy, Grunt/Mob
+- [Korroth Zhal](https://opengame.io/gcd/korroth-zhal) Sci-Fi Space Opera, Villain
+- [Kostas Papadakis](https://opengame.io/gcd/kostas-papadakis) Dark Fantasy, Grunt/Mob
+- [Krixis Mantis-Vane](https://opengame.io/gcd/mantis-warrior-krix) Dungeon Monster, Elite Enemy
+- [Kwame Mapmaker](https://opengame.io/gcd/cartoon-explorer-kofi-junior) Platformer Mascot, Protagonist
+- [Kwame Mensah](https://opengame.io/gcd/kwame-mensah) High Fantasy RPG, Quest Giver
+- [Kwok-Wing Cheung](https://opengame.io/gcd/kwok-wing-cheung) Modern Crime, Elite Enemy
+- [Kyaw Zin Htet](https://opengame.io/gcd/kyaw-zin-htet) Fighting, Villain
+- [Kyraen Ryn](https://opengame.io/gcd/kyraen-ryn) Sci-Fi Space Opera, Protagonist
+- [Lachlan Baird](https://opengame.io/gcd/lachlan-baird) Urban Emergency, Protagonist
+- [Lachlan Dempsey](https://opengame.io/gcd/lachlan-dempsey) Cozy Exploration, Merchant
+- [Lautaro Millapan](https://opengame.io/gcd/lautaro-millapan) High Fantasy RPG, Companion
+- [Leila Barakat](https://opengame.io/gcd/leila-barakat) Modern Tactical, Protagonist
+- [Leila Shirazi, Fata](https://opengame.io/gcd/mirage-trickster-leila) Supervillain, Rival
+- [Leilani Tuala](https://opengame.io/gcd/leilani-tuala) High Fantasy RPG, Protagonist
+- [Leticia Vasconcelos](https://opengame.io/gcd/leticia-vasconcelos) Fighting, Rival
+- [Levan Maisuradze](https://opengame.io/gcd/levan-maisuradze) Urban, Support
+- [Lina Abadi](https://opengame.io/gcd/lina-abadi) Sci-Fi Space Opera, Companion
+- [Linh Nguyen, Updraft](https://opengame.io/gcd/aero-courier-linh) Superhero, Protagonist
+- [Linh-Chi Hoang](https://opengame.io/gcd/linh-chi-hoang) Survival, Support
+- [Linnea Falk](https://opengame.io/gcd/linnea-falk) Sci-Fi Space Opera, Boss
+- [Linnea Nordstrom](https://opengame.io/gcd/linnea-nordstrom) Cyberpunk, Companion
+- [Lior Nightmeadow](https://opengame.io/gcd/lior-nightmeadow) Narrative Mystery, Quest Giver
+- [Livia Dandolo](https://opengame.io/gcd/livia-dandolo) Renaissance Intrigue, Villain
+- [Llywelyn Maddox](https://opengame.io/gcd/llywelyn-maddox) Dark Fantasy, Mentor
+- [Lorenzo Cavalli](https://opengame.io/gcd/lorenzo-cavalli) Historical Swashbuckler, Rival
+- [Lotte Janssen](https://opengame.io/gcd/lotte-janssen) Sports, Support
+- [Lotti Gillspark](https://opengame.io/gcd/stylized-axolotl-mascot-lotti) Platformer Mascot, Protagonist
+- [Lucia Ferreyra](https://opengame.io/gcd/lucia-ferreyra) Modern Tactical, Support
+- [Lucius Vibius Celsus](https://opengame.io/gcd/lucius-vibius-celsus) Stealth Thriller, Villain
+- [Lujan Pereyra](https://opengame.io/gcd/lujan-pereyra) Urban, Merchant
+- [Lukas Holmberg](https://opengame.io/gcd/lukas-holmberg) Sports, Companion
+- [Lycoris Reedhoof](https://opengame.io/gcd/lycoris-reedhoof) Dungeon Monsters & Bosses, Elite Enemy
+- [Lyrielle Vandaril](https://opengame.io/gcd/lyrielle-vandaril) High Fantasy RPG, Protagonist
+- [Maelis Torvund](https://opengame.io/gcd/maelis-torvund) Dark Fantasy, Grunt/Mob
+- [Magmor Slagcore](https://opengame.io/gcd/magmor-slagcore) Dungeon Monsters & Bosses, Boss
+- [Magnus Anchoridge](https://opengame.io/gcd/magnus-anchoridge) Slice of Life, Support
+- [Mai-Phuong Vu](https://opengame.io/gcd/mai-phuong-vu) Survival Horror, Elite Enemy
+- [Malik Howard](https://opengame.io/gcd/malik-howard) Sci-Fi Space Opera, Mentor
+- [Malika Zeroual](https://opengame.io/gcd/malika-zeroual) Dark Fantasy, Merchant
+- [Malkin Crow-Rags](https://opengame.io/gcd/cursed-scarecrow-malkin) Dungeon Monster, Villain
+- [Malrik Cindermark](https://opengame.io/gcd/malrik-cindermark) High Fantasy RPG, Villain
+- [Mamadou Ndiaye](https://opengame.io/gcd/mamadou-ndiaye) Fighting, Boss
+- [Marcia Dunkley](https://opengame.io/gcd/marcia-dunkley) Urban, Everyday NPC
+- [Marek Czajka](https://opengame.io/gcd/marek-czajka) Sci-Fi Space Opera, Quest Giver
+- [Maren Galehopper](https://opengame.io/gcd/cloud-surfer-maren) Platformer Mascot, Protagonist
+- [Marigold Fossildig](https://opengame.io/gcd/cartoon-explorer-marigold) Platformer Mascot, Protagonist
+- [Marisol Condori](https://opengame.io/gcd/marisol-condori) Cozy Life Sim, Quest Giver
+- [Marisol Echeverria](https://opengame.io/gcd/marisol-echeverria) Cozy Exploration, Protagonist
+- [Marisol Espinoza](https://opengame.io/gcd/marisol-espinoza) Sci-Fi Space Opera, Protagonist
+- [Marisol Quispe](https://opengame.io/gcd/marisol-quispe) Modern Tactical, Protagonist
+- [Marrit Hoekstra](https://opengame.io/gcd/marrit-hoekstra) Sports, Rival
+- [Mateo Alcaraz](https://opengame.io/gcd/mateo-alcaraz) Urban, Companion
+- [Mateo Benitez](https://opengame.io/gcd/mateo-benitez) Sci-Fi Space Opera, Protagonist
+- [Mateo Castellanos](https://opengame.io/gcd/mateo-castellanos) Cozy Life Sim, Merchant
+- [Mateo Cifuentes](https://opengame.io/gcd/mateo-cifuentes) Treasure Hunting, Rival
+- [Mateo Condorcanqui](https://opengame.io/gcd/mateo-condorcanqui) Cozy Life Sim, Companion
+- [Mateo Ferreira](https://opengame.io/gcd/mateo-ferreira) Sci-Fi Space Opera, Quest Giver
+- [Mateo Lopez](https://opengame.io/gcd/mateo-lopez) Cyberpunk, Protagonist
+- [Mateo Ortega](https://opengame.io/gcd/mateo-ortega) Cyberpunk, Support
+- [Mateo Quispe](https://opengame.io/gcd/mateo-quispe) High Fantasy RPG, Quest Giver
+- [Mateo Silveira, Recoil](https://opengame.io/gcd/kinetic-brawler-mateo) Superhero, Protagonist
+- [Matteo Grimani](https://opengame.io/gcd/matteo-grimani) Dark Fantasy, Protagonist
+- [Mayari Dalisay](https://opengame.io/gcd/mayari-dalisay) High Fantasy RPG, Protagonist
+- [Meera Anand](https://opengame.io/gcd/meera-anand) Sci-Fi Space Opera, Quest Giver
+- [Mei-Ling Hsu](https://opengame.io/gcd/mei-ling-hsu) Urban Emergency, Support
+- [Mei-Ling Zhou](https://opengame.io/gcd/mei-ling-zhou) Cyberpunk, Quest Giver
+- [Meilin Zhou](https://opengame.io/gcd/meilin-zhou) Cozy Life Sim, Merchant
+- [Meiling Chen](https://opengame.io/gcd/meiling-chen) High Fantasy RPG, Protagonist
+- [Mephistra Ashveil](https://opengame.io/gcd/mephistra-ashveil) High Fantasy RPG, Companion
+- [Merrik Brennan](https://opengame.io/gcd/merrik-brennan) High Fantasy RPG, Protagonist
+- [Mevra Salk](https://opengame.io/gcd/mevra-salk) Sci-Fi Space Opera, Support
+- [Meztli Acatl](https://opengame.io/gcd/meztli-acatl) Historical Agriculture, Everyday NPC
+- [Miles Telford](https://opengame.io/gcd/miles-telford) Cyberpunk, Mentor
+- [Millicent Aldridge](https://opengame.io/gcd/millicent-aldridge) Cosmic Horror, Mentor
+- [Millicent Wetherby](https://opengame.io/gcd/millicent-wetherby) Steampunk Mystery, Support
+- [Mimi Croissant](https://opengame.io/gcd/stylized-bakery-cat-croissant) Platformer Mascot, Support
+- [Min-Jae Cho](https://opengame.io/gcd/min-jae-cho) Sci-Fi Space Opera, Companion
+- [Min-Jun Yoon](https://opengame.io/gcd/min-jun-yoon) Cyberpunk, Companion
+- [Min-ji Kang](https://opengame.io/gcd/min-ji-kang) Cyberpunk, Protagonist
+- [Minjae Cho](https://opengame.io/gcd/minjae-cho) Cozy Exploration, Companion
+- [Minjun Kwon](https://opengame.io/gcd/minjun-kwon) High Fantasy RPG, Elite Enemy
+- [Mireille Comeaux](https://opengame.io/gcd/mireille-comeaux) Dark Fantasy, Companion
+- [Mireille Moreau](https://opengame.io/gcd/mireille-moreau) Cyberpunk, Villain
+- [Morella Gillcap](https://opengame.io/gcd/morella-gillcap) Dungeon Monsters & Bosses, Support
+- [Morgul Trenchjaw](https://opengame.io/gcd/deepsea-angler-morgul) Dungeon Monster, Boss
+- [Morwenna Trengove](https://opengame.io/gcd/morwenna-trengove) Gothic Horror, Protagonist
+- [Mpho Mthembu](https://opengame.io/gcd/mpho-mthembu) Post-Apocalyptic, Companion
+- [Nadia Benali, Refraction](https://opengame.io/gcd/prism-envoy-nadia) Superhero, Protagonist
+- [Nadia Cvetkovic](https://opengame.io/gcd/nadia-cvetkovic) Sci-Fi Space Opera, Elite Enemy
+- [Nadia Khoury](https://opengame.io/gcd/nadia-khoury) Cyberpunk, Merchant
+- [Nadia Osei](https://opengame.io/gcd/nadia-osei) Cyberpunk, Companion
+- [Naevi Polm](https://opengame.io/gcd/naevi-polm) Sci-Fi Space Opera, Protagonist
+- [Nandini Sengupta](https://opengame.io/gcd/nandini-sengupta) Gothic Horror, Companion
+- [Naomi Adebayo](https://opengame.io/gcd/naomi-adebayo) Pro-Wrestling, Protagonist
+- [Narantuya Ongud](https://opengame.io/gcd/narantuya-ongud) Historical Survival, Quest Giver
+- [Narasimha Chettiar](https://opengame.io/gcd/narasimha-chettiar) Historical Intrigue, Villain
+- [Narong Chaiyaporn](https://opengame.io/gcd/narong-chaiyaporn) High Fantasy RPG, Boss
+- [Nautila Abyss-Song](https://opengame.io/gcd/deepsea-angler-nautila) Dungeon Monster, Villain
+- [Nayeli Cocom](https://opengame.io/gcd/nayeli-cocom) High Fantasy RPG, Support
+- [Nerio Terentius Silo](https://opengame.io/gcd/nerio-terentius-silo) Historical War, Protagonist
+- [Nerissa Korhonen, Redtide](https://opengame.io/gcd/bio-coral-villain-nerissa) Supervillain, Villain
+- [Ngaire Taukiri](https://opengame.io/gcd/ngaire-taukiri) Occult, Boss
+- [Ngozi Abara](https://opengame.io/gcd/ngozi-abara) Sci-Fi Space Opera, Mentor
+- [Niamh Flanagan](https://opengame.io/gcd/niamh-flanagan) Dark Fantasy, Elite Enemy
+- [Niccolo Morosini](https://opengame.io/gcd/niccolo-morosini) Renaissance Espionage, Elite Enemy
+- [Nikandros Kyprianou](https://opengame.io/gcd/nikandros-kyprianou) High Fantasy RPG, Protagonist
+- [Nimbi Skyhopper](https://opengame.io/gcd/cloud-surfer-nimbi) Platformer Mascot, Protagonist
+- [Niran Chaisiri](https://opengame.io/gcd/niran-chaisiri) Fighting, Boss
+- [Njeri Kamau](https://opengame.io/gcd/njeri-kamau) Post-Apocalyptic, Quest Giver
+- [Noah Lind, Splitsecond](https://opengame.io/gcd/chrono-runner-noah) Superhero, Protagonist
+- [Noemi Vermeulen](https://opengame.io/gcd/noemi-vermeulen) Urban, Rival
+- [Nomsa Sithole](https://opengame.io/gcd/nomsa-sithole) Post-Apocalyptic, Quest Giver
+- [Nomvula Mthembu](https://opengame.io/gcd/nomvula-mthembu) Pro-Wrestling, Boss
+- [Noor Al-Hashimi, Penumbra](https://opengame.io/gcd/obsidian-phantom-noor) Superhero, Protagonist
+- [Noor Khoury](https://opengame.io/gcd/noor-khoury) High Fantasy RPG, Everyday NPC
+- [Nora Halvorsen](https://opengame.io/gcd/nora-halvorsen) Cozy Life Sim, Companion
+- [Nora-4 Echelon](https://opengame.io/gcd/nora-4-echelon) Sci-Fi Space Opera, Companion
+- [Nour El-Gamal](https://opengame.io/gcd/nour-el-gamal) Sports, Rival
+- [Nyra Spireclaw](https://opengame.io/gcd/obsidian-gargoyle-nyra) Dungeon Monster, Elite Enemy
+- [Obinna Eze](https://opengame.io/gcd/obinna-eze) Sports, Protagonist
+- [Oisin Connolly](https://opengame.io/gcd/oisin-connolly) Dark Fantasy, Boss
+- [Oksana Morozova](https://opengame.io/gcd/oksana-morozova) Fighting, Elite Enemy
+- [Ollin Tezcatl](https://opengame.io/gcd/ollin-tezcatl) Cozy Life Sim, Quest Giver
+- [Omondi Nyambura](https://opengame.io/gcd/omondi-nyambura) Post-Apocalyptic, Grunt/Mob
+- [Orenthia Canticle](https://opengame.io/gcd/orenthia-canticle) Dark Fantasy, Boss
+- [Orlan Veldur](https://opengame.io/gcd/orlan-veldur) Dark Fantasy, Quest Giver
+- [Orvax Nym](https://opengame.io/gcd/orvax-nym) Sci-Fi Space Opera, Villain
+- [Oyunaa Jalayir](https://opengame.io/gcd/oyunaa-jalayir) Historical Adventure, Companion
+- [Paloma Azevedo](https://opengame.io/gcd/paloma-azevedo) Post-Apocalyptic, Elite Enemy
+- [Paloma Echeverria](https://opengame.io/gcd/paloma-echeverria) Fighting, Rival
+- [Paloma Ibarra](https://opengame.io/gcd/paloma-ibarra) Fighting, Protagonist
+- [Parisa Farhadi](https://opengame.io/gcd/parisa-farhadi) Urban, Support
+- [Parisa Farrokhzad](https://opengame.io/gcd/parisa-farrokhzad) High Fantasy RPG, Boss
+- [Parisa Ghorbani](https://opengame.io/gcd/parisa-ghorbani) Sci-Fi Space Opera, Mentor
+- [Parisa Qasemi](https://opengame.io/gcd/parisa-qasemi) Cyberpunk, Merchant
+- [Parisa Zargar](https://opengame.io/gcd/parisa-zargar) Dark Fantasy, Protagonist
+- [Peregrine Trevithick](https://opengame.io/gcd/peregrine-trevithick) Gothic Horror, Villain
+- [Petra Horakova](https://opengame.io/gcd/petra-horakova) Modern Action, Protagonist
+- [Pichai Sombat](https://opengame.io/gcd/pichai-sombat) Dark Fantasy, Grunt/Mob
+- [Pieterjan Lindeman](https://opengame.io/gcd/pieterjan-lindeman) Dark Fantasy, Elite Enemy
+- [Prakash Menon](https://opengame.io/gcd/prakash-menon) High Fantasy RPG, Merchant
+- [Preecha Rattanakul](https://opengame.io/gcd/preecha-rattanakul) Fighting, Boss
+- [Priya Chawla](https://opengame.io/gcd/priya-chawla) Sci-Fi Space Opera, Support
+- [Priya Kulkarni](https://opengame.io/gcd/priya-kulkarni) Cyberpunk, Companion
+- [Priya Natarajan, Chroma-Three](https://opengame.io/gcd/kaleido-ranger-priya) Tokusatsu, Protagonist
+- [Priya Varma](https://opengame.io/gcd/priya-varma) Cyberpunk, Protagonist
+- [Rachelle Gagnon](https://opengame.io/gcd/rachelle-gagnon) Outdoor, Everyday NPC
+- [Rafael Oliveira](https://opengame.io/gcd/rafael-oliveira) Action-Adventure, Protagonist
+- [Rajinder Grewal](https://opengame.io/gcd/rajinder-grewal) Gothic Horror, Protagonist
+- [Ramiro Espinoza](https://opengame.io/gcd/ramiro-espinoza) Post-Apocalyptic, Support
+- [Raquel Mendonca](https://opengame.io/gcd/raquel-mendonca) Modern Crime, Boss
+- [Rasheed Qasimi](https://opengame.io/gcd/rasheed-qasimi) High Fantasy RPG, Rival
+- [Ratna Kusuma](https://opengame.io/gcd/ratna-kusuma) Occult, Merchant
+- [Raya Srisai](https://opengame.io/gcd/raya-srisai) Cyberpunk, Protagonist
+- [Ren Morimoto](https://opengame.io/gcd/ren-morimoto) High Fantasy RPG, Quest Giver
+- [Renata Bielik](https://opengame.io/gcd/renata-bielik) Heist, Rival
+- [Renji Kobayashi](https://opengame.io/gcd/renji-kobayashi) Cyberpunk, Protagonist
+- [Rhogar Cinderscale](https://opengame.io/gcd/rhogar-cinderscale) High Fantasy RPG, Protagonist
+- [Rikuji Tanabe](https://opengame.io/gcd/rikuji-tanabe) Dark Fantasy, Everyday NPC
+- [Rodrigo Salvatierra](https://opengame.io/gcd/rodrigo-salvatierra) Cyberpunk, Elite Enemy
+- [Rohan Bhasin](https://opengame.io/gcd/rohan-bhasin) Sci-Fi Space Opera, Mentor
+- [Rohan Gupta](https://opengame.io/gcd/rohan-gupta) Sci-Fi Space Opera, Protagonist
+- [Rohan Malhotra](https://opengame.io/gcd/rohan-malhotra) Cyberpunk, Mentor
+- [Rosie Kettlewell](https://opengame.io/gcd/rosie-kettlewell) High Fantasy RPG, Quest Giver
+- [Rover Sputnik-Pup](https://opengame.io/gcd/retro-astro-dog-laika) Platformer Mascot, Protagonist
+- [Rowan Aldridge](https://opengame.io/gcd/rowan-aldridge) Urban Emergency, Support
+- [Rowan Ashford](https://opengame.io/gcd/rowan-ashford) Cozy Life Sim, Merchant
+- [Rowan Kilpatrick](https://opengame.io/gcd/rowan-kilpatrick) Steampunk Exploration, Quest Giver
+- [Rowan Mossgrove](https://opengame.io/gcd/rowan-mossgrove) Whimsical Exploration, Protagonist
+- [Rowan Trelawney](https://opengame.io/gcd/rowan-trelawney) Fighting, Companion
+- [Rowena Ashby](https://opengame.io/gcd/rowena-ashby) High Fantasy RPG, Companion
+- [Rukko Terv](https://opengame.io/gcd/rukko-terv) Sci-Fi Space Opera, Grunt/Mob
+- [Sable Lynxstride](https://opengame.io/gcd/sable-lynxstride) High Fantasy RPG, Companion
+- [Salome Rangel](https://opengame.io/gcd/salome-rangel) Cyberpunk, Quest Giver
+- [Sami Gharbi](https://opengame.io/gcd/sami-gharbi) Urban, Everyday NPC
+- [Sami Korhonen](https://opengame.io/gcd/sami-korhonen) Cyberpunk, Companion
+- [Samir El-Masri](https://opengame.io/gcd/samir-el-masri) Occult, Villain
+- [Sander Brekke](https://opengame.io/gcd/sander-brekke) Sports, Rival
+- [Sander Goossens](https://opengame.io/gcd/sander-goossens) Dark Fantasy, Merchant
+- [Sanne Dekker](https://opengame.io/gcd/sanne-dekker) Fighting, Boss
+- [Saoirse Gallagher](https://opengame.io/gcd/saoirse-gallagher) High Fantasy RPG, Support
+- [Sasha Beltran](https://opengame.io/gcd/sasha-beltran) Sci-Fi Space Opera, Elite Enemy
+- [Sayo Moriyama](https://opengame.io/gcd/sayo-moriyama) Historical Action, Protagonist
+- [Sefu Mwangi](https://opengame.io/gcd/sefu-mwangi) High Fantasy RPG, Merchant
+- [Selin Aksoy](https://opengame.io/gcd/selin-aksoy) Dark Fantasy, Protagonist
+- [Selin Yilmaz](https://opengame.io/gcd/selin-yilmaz) Cyberpunk, Quest Giver
+- [Seo-yeon Lim](https://opengame.io/gcd/seo-yeon-lim) Fighting, Rival
+- [Seoyeon Hwan](https://opengame.io/gcd/seoyeon-hwan) Dark Fantasy, Companion
+- [Seraphina Solis, Parallax](https://opengame.io/gcd/nebula-herald-orion) Superhero, Protagonist
+- [Setsuko Arita](https://opengame.io/gcd/setsuko-arita) Occult, Companion
+- [Shen Jixing](https://opengame.io/gcd/shen-jixing) Historical Science, Mentor
+- [Shiori Nishioka](https://opengame.io/gcd/shiori-nishioka) Historical Drama, Merchant
+- [Shiraz Velk](https://opengame.io/gcd/shiraz-velk) Sci-Fi Space Opera, Villain
+- [Shuten-Goro Ironfang](https://opengame.io/gcd/oni-warlord-kurogane-tusk) Dungeon Monster, Boss
+- [Sidi Traore-Bocoum](https://opengame.io/gcd/sidi-traore-bocoum) Historical Strategy, Mentor
+- [Sierra Montoya](https://opengame.io/gcd/sierra-montoya) Urban Emergency, Protagonist
+- [Sigrid Joensen](https://opengame.io/gcd/sigrid-joensen) Horror, Elite Enemy
+- [Sigrun Bjorgvinsdottir](https://opengame.io/gcd/sigrun-bjorgvinsdottir) Urban, Rival
+- [Siku Nanook](https://opengame.io/gcd/siku-nanook) High Fantasy RPG, Protagonist
+- [Simeon Thurible](https://opengame.io/gcd/simeon-thurible) Dark Fantasy, Villain
+- [Sinead Gallagher](https://opengame.io/gcd/sinead-gallagher) Dark Fantasy, Quest Giver
+- [Sione Tuilagi](https://opengame.io/gcd/sione-tuilagi) Urban, Companion
+- [Siu-Fan Ho](https://opengame.io/gcd/siu-fan-ho) Fighting, Mentor
+- [Sokha Meas](https://opengame.io/gcd/sokha-meas) Modern Tactical, Mentor
+- [Solange Moreau](https://opengame.io/gcd/solange-moreau) Smuggling Intrigue, Villain
+- [Soledad Peralta](https://opengame.io/gcd/soledad-peralta) Survival Horror, Grunt/Mob
+- [Somchai Phan](https://opengame.io/gcd/somchai-phan) Dark Fantasy, Mentor
+- [Sora-7 Galvane](https://opengame.io/gcd/sora-7-galvane) Sci-Fi Space Opera, Everyday NPC
+- [Sorai Plenk](https://opengame.io/gcd/sorai-plenk) Sci-Fi Space Opera, Quest Giver
+- [Soraia Choy](https://opengame.io/gcd/soraia-choy) Sci-Fi Space Opera, Merchant
+- [Soraia Nogueira](https://opengame.io/gcd/soraia-nogueira) Cyberpunk, Protagonist
+- [Soren Andersen](https://opengame.io/gcd/soren-andersen) Sci-Fi Space Opera, Companion
+- [Soren Nygaard](https://opengame.io/gcd/soren-nygaard) Emergency Rescue, Companion
+- [Stavros Petridis](https://opengame.io/gcd/stavros-petridis) Dark Fantasy, Elite Enemy
+- [Suryani Wijaya](https://opengame.io/gcd/suryani-wijaya) High Fantasy RPG, Rival
+- [Svetlana Sokolova](https://opengame.io/gcd/svetlana-sokolova) Cyberpunk, Boss
+- [Svetlana Voronova](https://opengame.io/gcd/svetlana-voronova) Beat-em-up, Villain
+- [Sybilla Krawczyk](https://opengame.io/gcd/sybilla-krawczyk) Dark Fantasy, Support
+- [Sylvara Lunamoth](https://opengame.io/gcd/sylvara-lunamoth) High Fantasy RPG, Support
+- [Tadeo Gusthopper](https://opengame.io/gcd/cloud-surfer-tadeo) Platformer Mascot, Protagonist
+- [Tahnee Kahu](https://opengame.io/gcd/tahnee-kahu) Action-Adventure, Protagonist
+- [Tahu Huaman](https://opengame.io/gcd/tahu-huaman) High Fantasy RPG, Boss
+- [Tala Cardinal](https://opengame.io/gcd/tala-cardinal) Urban, Companion
+- [Talia Ndiaye, Magnetar](https://opengame.io/gcd/cosmic-sentinel-talia) Superhero, Protagonist
+- [Taliah Adjei](https://opengame.io/gcd/taliah-adjei) Fighting, Boss
+- [Tamara Whitmore](https://opengame.io/gcd/tamara-whitmore) Motorsport, Everyday NPC
+- [Tane Alofa](https://opengame.io/gcd/tane-alofa) Modern Tactical, Support
+- [Tane Rangi, Undertow](https://opengame.io/gcd/coral-reef-guardian-tane) Superhero, Support
+- [Tane Whakatau](https://opengame.io/gcd/tane-whakatau) Pro-Wrestling, Boss
+- [Taneia Magsaysay](https://opengame.io/gcd/taneia-magsaysay) Cozy Exploration, Support
+- [Taramati Bhosale](https://opengame.io/gcd/taramati-bhosale) Historical Action, Protagonist
+- [Tarek Brant](https://opengame.io/gcd/tarek-brant) Sports, Companion
+- [Tariq Al-Rashid](https://opengame.io/gcd/tariq-al-rashid) Sci-Fi Space Opera, Quest Giver
+- [Tariq Benjelloun](https://opengame.io/gcd/tariq-benjelloun) High Fantasy RPG, Companion
+- [Tariq Farah](https://opengame.io/gcd/tariq-farah) Sci-Fi Space Opera, Merchant
+- [Tariq Rawashdeh](https://opengame.io/gcd/tariq-rawashdeh) Action-Adventure, Merchant
+- [Tarka Plim](https://opengame.io/gcd/tarka-plim) Sci-Fi Space Opera, Grunt/Mob
+- [Tate Redhawk](https://opengame.io/gcd/tate-redhawk) Western Adventure, Protagonist
+- [Tazik Moru](https://opengame.io/gcd/tazik-moru) Sci-Fi Space Opera, Rival
+- [Tereza Dvorakova](https://opengame.io/gcd/tereza-dvorakova) Sports, Companion
+- [Thalanor Birchsong](https://opengame.io/gcd/thalanor-birchsong) High Fantasy RPG, Companion
+- [Thalassa Pelagia](https://opengame.io/gcd/deepsea-angler-thalassa) Dungeon Monster, Elite Enemy
+- [Thandiwe Ndlovu](https://opengame.io/gcd/thandiwe-ndlovu) Post-Apocalyptic, Elite Enemy
+- [Thiago Peixoto](https://opengame.io/gcd/thiago-peixoto) Post-Apocalyptic, Grunt/Mob
+- [Thibaut Mercier](https://opengame.io/gcd/thibaut-mercier) Historical Sim, Everyday NPC
+- [Tiago Almeida](https://opengame.io/gcd/tiago-almeida) Crafting Sim, Rival
+- [Tilda Bellowsby](https://opengame.io/gcd/tilda-bellowsby) High Fantasy RPG, Merchant
+- [Tomas Corrales](https://opengame.io/gcd/tomas-corrales) Sci-Fi Space Opera, Support
+- [Tomas Riquelme](https://opengame.io/gcd/tomas-riquelme) Survival Horror, Elite Enemy
+- [Tomasz Kowalski](https://opengame.io/gcd/tomasz-kowalski) Cyberpunk, Support
+- [Tomasz Nowak](https://opengame.io/gcd/tomasz-nowak) Cyberpunk, Boss
+- [Torbjorn Sandvik](https://opengame.io/gcd/torbjorn-sandvik) Cozy Exploration, Quest Giver
+- [Tori Chavarria](https://opengame.io/gcd/tori-chavarria) Post-Apocalyptic, Protagonist
+- [Torstein Lindholm](https://opengame.io/gcd/torstein-lindholm) Dark Fantasy, Villain
+- [Torsten Lindholm](https://opengame.io/gcd/torsten-lindholm) High Fantasy RPG, Companion
+- [Tsehay Mekonnen](https://opengame.io/gcd/tsehay-mekonnen) Dark Fantasy, Rival
+- [Tuan-Anh Bui](https://opengame.io/gcd/tuan-anh-bui) Survival Horror, Rival
+- [Tunde Adeyemi](https://opengame.io/gcd/tunde-adeyemi) High Fantasy RPG, Companion
+- [Tupaq Choque](https://opengame.io/gcd/tupaq-choque) Dark Fantasy, Merchant
+- [Unit Albatross-12](https://opengame.io/gcd/cyber-valkyrie-mecha-soren) Mecha, Support
+- [Unit Florence-08](https://opengame.io/gcd/mecha-medic-unit-saffron) Mecha, Support
+- [Unit Meridian-05](https://opengame.io/gcd/mecha-harbinger-unit-atlas) Mecha, Companion
+- [Unit Strider-09](https://opengame.io/gcd/kinetic-mecha-courier-jax) Mecha, Everyday NPC
+- [Valeria Drago, Caustic-Lux](https://opengame.io/gcd/prism-villain-valeria) Supervillain, Villain
+- [Valeria Santoro](https://opengame.io/gcd/valeria-santoro) Action-Adventure, Rival
+- [Vashka Soryx](https://opengame.io/gcd/vashka-soryx) Sci-Fi Space Opera, Elite Enemy
+- [Velshar Nyxaris](https://opengame.io/gcd/velshar-nyxaris) High Fantasy RPG, Villain
+- [Vesna Mladenovic](https://opengame.io/gcd/vesna-mladenovic) Dark Fantasy, Villain
+- [Vespera Spirewing](https://opengame.io/gcd/vespera-spirewing) Dungeon Monsters & Bosses, Elite Enemy
+- [Vesperin Glassveil](https://opengame.io/gcd/vesperin-glassveil) High Fantasy RPG, Rival
+- [Viktor Zaitsev](https://opengame.io/gcd/viktor-zaitsev) Fighting, Villain
+- [Vincenzo Ferraro](https://opengame.io/gcd/vincenzo-ferraro) Noir Horror, Everyday NPC
+- [Vivienne Laurent](https://opengame.io/gcd/vivienne-laurent) Pro-Wrestling, Villain
+- [Vulkrel Skull-Anvil](https://opengame.io/gcd/bone-golem-vulk) Dungeon Monster, Elite Enemy
+- [Wayra Condori](https://opengame.io/gcd/wayra-condori) Dark Fantasy, Protagonist
+- [Wei-Lin Chen](https://opengame.io/gcd/wei-lin-chen) Sci-Fi Space Opera, Merchant
+- [Wei-Lin Zhou](https://opengame.io/gcd/wei-lin-zhou) High Fantasy RPG, Support
+- [Wei-lin Li](https://opengame.io/gcd/wei-lin-li) Cyberpunk, Support
+- [Wiremu Kahurangi](https://opengame.io/gcd/wiremu-kahurangi) Horror, Support
+- [Wren Badgerburrow](https://opengame.io/gcd/wren-badgerburrow) High Fantasy RPG, Rival
+- [Xinyi Liang](https://opengame.io/gcd/xinyi-liang) Sports, Protagonist
+- [Xochitl Tellez](https://opengame.io/gcd/xochitl-tellez) High Fantasy RPG, Protagonist
+- [Xochitl Tenorio, Agave](https://opengame.io/gcd/botanical-warden-xochitl) Superhero, Protagonist
+- [Xulon Dreb](https://opengame.io/gcd/xulon-dreb) Sci-Fi Space Opera, Villain
+- [Yacana Poma](https://opengame.io/gcd/yacana-poma) High Fantasy RPG, Merchant
+- [Yannick Kervella](https://opengame.io/gcd/yannick-kervella) Victorian Horror, Support
+- [Yao Boateng-Asare](https://opengame.io/gcd/yao-boateng-asare) Historical RPG, Support
+- [Yara Haddad, Kilnheart](https://opengame.io/gcd/terracotta-golem-hero-yara) Superhero, Protagonist
+- [Yasmine Berrada](https://opengame.io/gcd/yasmine-berrada) Motorsport, Protagonist
+- [Yasmine Farouk](https://opengame.io/gcd/yasmine-farouk) Cosmic Horror, Protagonist
+- [Yei Amoxtli](https://opengame.io/gcd/yei-amoxtli) Historical Chronicle, Companion
+- [Yolanda Cordero](https://opengame.io/gcd/yolanda-cordero) Urban, Support
+- [Ysora Flen](https://opengame.io/gcd/ysora-flen) Sci-Fi Space Opera, Support
+- [Yuki Oshiro](https://opengame.io/gcd/yuki-oshiro) Cyberpunk, Rival
+- [Yuzuki Sakamoto](https://opengame.io/gcd/yuzuki-sakamoto) Modern Tactical, Rival
+- [Zahir Flamebrand](https://opengame.io/gcd/zahir-flamebrand) Dungeon Monsters & Bosses, Boss
+- [Zahra Al-Mansouri](https://opengame.io/gcd/zahra-al-mansouri) High Fantasy RPG, Protagonist
+- [Zara Adeyemi](https://opengame.io/gcd/zara-adeyemi) Sci-Fi Space Opera, Protagonist
+- [Zara Campbell](https://opengame.io/gcd/zara-campbell) Modern Tactical, Companion
+- [Zawadi Kipchoge](https://opengame.io/gcd/zawadi-kipchoge) Post-Apocalyptic, Protagonist
+- [Zeynep Demirci](https://opengame.io/gcd/zeynep-demirci) Narrative Adventure, Quest Giver
+- [Zeynep Kaya](https://opengame.io/gcd/zeynep-kaya) Urban, Merchant
+- [Zineb Elmansouri](https://opengame.io/gcd/zineb-elmansouri) Dark Fantasy, Boss
+- [Zofia Zielinski](https://opengame.io/gcd/zofia-zielinski) Cyberpunk, Rival
+- [Zoryana Kovalenko](https://opengame.io/gcd/zoryana-kovalenko) Dark Fantasy, Mentor
+- [Zubeida Siddiqui](https://opengame.io/gcd/zubeida-siddiqui) Historical Commerce, Merchant
+- [Zuri Ndlovu](https://opengame.io/gcd/zuri-ndlovu) High Fantasy RPG, Companion
+
+## Photoreal AAA PBR (446)
+
+- [Abena Mensah](https://opengame.io/gcd/abena-mensah) Modern Tactical, Mentor
+- [Adekunle Balogun](https://opengame.io/gcd/adekunle-balogun) Dark Fantasy, Elite Enemy
+- [Ahmes Tentamun](https://opengame.io/gcd/ahmes-tentamun) Historical Thriller, Villain
+- [Aissatou Diallo](https://opengame.io/gcd/aissatou-diallo) Sci-Fi Space Opera, Protagonist
+- [Alberto Boxwood](https://opengame.io/gcd/wood-puppet-alberto) Platformer Mascot, Protagonist
+- [Alder Bouchard](https://opengame.io/gcd/alder-bouchard) Noir Horror, Mentor
+- [Alderbark Ancient](https://opengame.io/gcd/alderbark-ancient) Dungeon Monsters & Bosses, Boss
+- [Alistair Armitage](https://opengame.io/gcd/alistair-armitage) Gothic Horror, Mentor
+- [Alistair Hargreaves](https://opengame.io/gcd/alistair-hargreaves) Steampunk Adventure, Boss
+- [Amaya Delgado, Echo-Bell](https://opengame.io/gcd/sonic-vigilante-amaya) Superhero, Protagonist
+- [Amina Farah](https://opengame.io/gcd/amina-farah) Medical Drama, Mentor
+- [Amina Lukman](https://opengame.io/gcd/amina-lukman) Cyberpunk, Boss
+- [Amina Ndiaye](https://opengame.io/gcd/amina-ndiaye) Cyberpunk, Elite Enemy
+- [Amina Otieno](https://opengame.io/gcd/amina-otieno) Modern Tactical, Companion
+- [Amina Zidan](https://opengame.io/gcd/amina-zidan) Cyberpunk, Support
+- [Amoxtli Zavala](https://opengame.io/gcd/amoxtli-zavala) High Fantasy RPG, Mentor
+- [Ananya Dasgupta](https://opengame.io/gcd/ananya-dasgupta) Sci-Fi Space Opera, Merchant
+- [Anika Bergman](https://opengame.io/gcd/anika-bergman) Modern Crime, Everyday NPC
+- [Anja Krawczyk](https://opengame.io/gcd/anja-krawczyk) Pro-Wrestling, Mentor
+- [Annelies Bakker](https://opengame.io/gcd/annelies-bakker) Urban, Support
+- [Anouk Vermeulen](https://opengame.io/gcd/anouk-vermeulen) Dark Fantasy, Companion
+- [Anselm Niemann](https://opengame.io/gcd/anselm-niemann) Gothic Horror, Boss
+- [Anselm Vogler](https://opengame.io/gcd/anselm-vogler) Modern Crime, Mentor
+- [Arjun Banerjee](https://opengame.io/gcd/arjun-banerjee) Narrative Adventure, Rival
+- [Arjun Kapur](https://opengame.io/gcd/arjun-kapur) Cyberpunk, Merchant
+- [Aroha Te Rangi](https://opengame.io/gcd/aroha-te-rangi) Modern Drama, Support
+- [Astrid Haugen](https://opengame.io/gcd/astrid-haugen) Modern Crime, Support
+- [Astrid Nygaard](https://opengame.io/gcd/astrid-nygaard) High Fantasy RPG, Support
+- [Aya Shirakawa, Frost-Stag](https://opengame.io/gcd/cryo-tokusatsu-guardian-aya) Tokusatsu, Protagonist
+- [Babatunde Adeyemi, Sunanvil](https://opengame.io/gcd/solar-forge-hero-babatunde) Superhero, Protagonist
+- [Bagus Santoso](https://opengame.io/gcd/bagus-santoso) High Fantasy RPG, Merchant
+- [Bakari Traore](https://opengame.io/gcd/bakari-traore) High Fantasy RPG, Elite Enemy
+- [Barnaby Rooke](https://opengame.io/gcd/barnaby-rooke) Swashbuckling Action, Boss
+- [Bastien Mercier](https://opengame.io/gcd/bastien-mercier) Sports, Rival
+- [Batu Khurelbaatar](https://opengame.io/gcd/batu-khurelbaatar) Post-Apocalyptic, Boss
+- [Bazza Gannon](https://opengame.io/gcd/bazza-gannon) Post-Apocalyptic, Quest Giver
+- [Beatrice Alcott, Tyto](https://opengame.io/gcd/iron-owl-vigilante-beatrice) Superhero, Protagonist
+- [Beatriz Montalvo](https://opengame.io/gcd/beatriz-montalvo) Maritime Espionage, Villain
+- [Beatriz Nogueira](https://opengame.io/gcd/beatriz-nogueira) Modern Tactical, Everyday NPC
+- [Benoit Beaulieu](https://opengame.io/gcd/benoit-beaulieu) Sci-Fi Space Opera, Grunt/Mob
+- [Bereket Habtamu](https://opengame.io/gcd/bereket-habtamu) Dark Fantasy, Mentor
+- [Bhairav Solanki](https://opengame.io/gcd/bhairav-solanki) Historical Warfare, Everyday NPC
+- [Binh Khanh](https://opengame.io/gcd/binh-khanh) Cyberpunk, Everyday NPC
+- [Binnacle Astrolabe](https://opengame.io/gcd/brass-bot-compass-barnaby) Platformer Mascot, Mentor
+- [Bjorne Ironpaw](https://opengame.io/gcd/bjorne-ironpaw) High Fantasy RPG, Quest Giver
+- [Bogdan Kovalenko](https://opengame.io/gcd/bogdan-kovalenko) Modern Crime, Boss
+- [Bohdan Melnychenko](https://opengame.io/gcd/bohdan-melnychenko) Survival Horror, Boss
+- [Boleslaw Kaminski](https://opengame.io/gcd/boleslaw-kaminski) Urban, Mentor
+- [Boletus Cragcap](https://opengame.io/gcd/boletus-cragcap) Dungeon Monsters & Bosses, Grunt/Mob
+- [Bongani Zwane](https://opengame.io/gcd/bongani-zwane) Post-Apocalyptic, Villain
+- [Borak Stonehoof](https://opengame.io/gcd/borak-stonehoof) Dungeon Monsters & Bosses, Boss
+- [Borin Craghammer](https://opengame.io/gcd/borin-craghammer) High Fantasy RPG, Elite Enemy
+- [Borislav Dimitrov, Sinkhole](https://opengame.io/gcd/grav-crusher-villain-bulgaria) Supervillain, Elite Enemy
+- [Brakkor Magmascale](https://opengame.io/gcd/salamander-knight-ignis) Dungeon Monster, Boss
+- [Bram Peeters](https://opengame.io/gcd/bram-peeters) Dark Fantasy, Grunt/Mob
+- [Bram Quist](https://opengame.io/gcd/bram-quist) Cyberpunk, Boss
+- [Braxon Drul](https://opengame.io/gcd/braxon-drul) Sci-Fi Space Opera, Boss
+- [Bryn Griffiths](https://opengame.io/gcd/bryn-griffiths) Modern Drama, Everyday NPC
+- [Brynjar Solberg](https://opengame.io/gcd/brynjar-solberg) Dark Fantasy, Elite Enemy
+- [Calderon Baelik](https://opengame.io/gcd/calderon-baelik) Dark Fantasy, Boss
+- [Caleb Ironwood, Sonar-Six](https://opengame.io/gcd/echo-hound-vigilante-caleb) Superhero, Protagonist
+- [Callum MacKinnon](https://opengame.io/gcd/callum-mackinnon) Action-Adventure, Quest Giver
+- [Camila Ospina](https://opengame.io/gcd/camila-ospina) Modern Tactical, Protagonist
+- [Camille Delacroix](https://opengame.io/gcd/camille-delacroix) Sci-Fi Space Opera, Mentor
+- [Carlos Dominguez](https://opengame.io/gcd/carlos-dominguez) Sci-Fi Space Opera, Everyday NPC
+- [Catriona MacAllister](https://opengame.io/gcd/catriona-macallister) Urban, Everyday NPC
+- [Cedric Beaumont](https://opengame.io/gcd/cedric-beaumont) High Fantasy RPG, Boss
+- [Celestine Desrosiers](https://opengame.io/gcd/celestine-desrosiers) Horror, Rival
+- [Cernun Oakhollow](https://opengame.io/gcd/cernun-oakhollow) High Fantasy RPG, Elite Enemy
+- [Chee Begay](https://opengame.io/gcd/chee-begay) Modern Tactical, Mentor
+- [Chiara Zorzi](https://opengame.io/gcd/chiara-zorzi) Renaissance Craft, Mentor
+- [Chidi Kalu](https://opengame.io/gcd/chidi-kalu) Cyberpunk, Elite Enemy
+- [Chuluun Erdene](https://opengame.io/gcd/chuluun-erdene) Post-Apocalyptic, Mentor
+- [Citlali Orozco](https://opengame.io/gcd/citlali-orozco) High Fantasy RPG, Merchant
+- [Citrinus Vaultbreaker](https://opengame.io/gcd/crystal-titan-topaz) Dungeon Monster, Boss
+- [Claire Gauthier](https://opengame.io/gcd/claire-gauthier) Sci-Fi Space Opera, Mentor
+- [Clara Spoolwood](https://opengame.io/gcd/wooden-marionette-clara) Platformer Mascot, Protagonist
+- [Clarisse Uwimana](https://opengame.io/gcd/clarisse-uwimana) Modern Drama, Merchant
+- [Corentin Tanguy](https://opengame.io/gcd/corentin-tanguy) Gothic Horror, Grunt/Mob
+- [Cornelia Paulina Galba](https://opengame.io/gcd/cornelia-paulina-galba) Historical Mystery, Support
+- [Cui Wenbo](https://opengame.io/gcd/cui-wenbo) Historical Court, Quest Giver
+- [Daehyun Jeong](https://opengame.io/gcd/daehyun-jeong) Dark Fantasy, Grunt/Mob
+- [Daisy Millpond](https://opengame.io/gcd/daisy-millpond) High Fantasy RPG, Support
+- [Dame Rosemary Stitch](https://opengame.io/gcd/plush-knight-rosemary) Platformer Mascot, Protagonist
+- [Dante Ferraro](https://opengame.io/gcd/dante-ferraro) Modern Crime, Protagonist
+- [Darius Vance, Helios-MK3](https://opengame.io/gcd/solar-mecha-pilot-darius) Mecha, Protagonist
+- [Darius Whitfield](https://opengame.io/gcd/darius-whitfield) Modern Tactical, Everyday NPC
+- [Darnell Broadus](https://opengame.io/gcd/darnell-broadus) Fighting, Protagonist
+- [Dawit Abebe](https://opengame.io/gcd/dawit-abebe) Sci-Fi Space Opera, Support
+- [Dawit Tesfaye](https://opengame.io/gcd/dawit-tesfaye) Modern Tactical, Boss
+- [Daxen Bril](https://opengame.io/gcd/daxen-bril) Sci-Fi Space Opera, Companion
+- [Decimus Cassius Verus](https://opengame.io/gcd/decimus-cassius-verus) Historical Arena, Elite Enemy
+- [Declan Rourke](https://opengame.io/gcd/declan-rourke) Cyberpunk, Elite Enemy
+- [Derrick Tso](https://opengame.io/gcd/derrick-tso) Outdoor, Support
+- [Desiree Toussaint](https://opengame.io/gcd/desiree-toussaint) Medical Drama, Everyday NPC
+- [Dietrich Vogel](https://opengame.io/gcd/dietrich-vogel) High Fantasy RPG, Elite Enemy
+- [Dr. Elena Rostova, Vitreous](https://opengame.io/gcd/glass-surgeon-villain-elena) Supervillain, Villain
+- [Dr. Silas Hawthorne, Nightshade](https://opengame.io/gcd/botanical-villain-dr-silas) Supervillain, Villain
+- [Dragan Petrovic](https://opengame.io/gcd/dragan-petrovic) Dark Fantasy, Boss
+- [Draven Cobaltmaw](https://opengame.io/gcd/draven-cobaltmaw) High Fantasy RPG, Elite Enemy
+- [Driss Benjelloun](https://opengame.io/gcd/driss-benjelloun) Dark Fantasy, Rival
+- [Earl Yazzie](https://opengame.io/gcd/earl-yazzie) Urban, Everyday NPC
+- [Elena Morales](https://opengame.io/gcd/elena-morales) Cyberpunk, Protagonist
+- [Elena Pascual](https://opengame.io/gcd/elena-pascual) Motorsport, Protagonist
+- [Eleni Stavros](https://opengame.io/gcd/eleni-stavros) High Fantasy RPG, Mentor
+- [Elias Lindberg, Polarity](https://opengame.io/gcd/magnetic-vigilante-elias) Superhero, Rival
+- [Elodie Marchand](https://opengame.io/gcd/elodie-marchand) High Fantasy RPG, Quest Giver
+- [Emeka Nwosu, Fulminant](https://opengame.io/gcd/cobalt-thunder-emeka) Superhero, Protagonist
+- [Erbolat Sadykov](https://opengame.io/gcd/erbolat-sadykov) Post-Apocalyptic, Merchant
+- [Eren Demir](https://opengame.io/gcd/eren-demir) Sci-Fi Space Opera, Everyday NPC
+- [Esme Bastos](https://opengame.io/gcd/esme-bastos) Sci-Fi Space Opera, Companion
+- [Esteban Quintero](https://opengame.io/gcd/esteban-quintero) Post-Apocalyptic, Grunt/Mob
+- [Eunji Park](https://opengame.io/gcd/eunji-park) Dark Fantasy, Protagonist
+- [Evangeline Bramwell](https://opengame.io/gcd/evangeline-bramwell) Steampunk Intrigue, Villain
+- [Ewan MacIntyre](https://opengame.io/gcd/ewan-macintyre) Urban, Everyday NPC
+- [Ezra Finkelstein](https://opengame.io/gcd/ezra-finkelstein) Cosmic Horror, Support
+- [Farhad Shirazi](https://opengame.io/gcd/farhad-shirazi) Dark Fantasy, Boss
+- [Farid Azimi](https://opengame.io/gcd/farid-azimi) High Fantasy RPG, Everyday NPC
+- [Farid Azizi](https://opengame.io/gcd/farid-azizi) Sci-Fi Space Opera, Villain
+- [Fatoumata Sylla](https://opengame.io/gcd/fatoumata-sylla) High Fantasy RPG, Villain
+- [Fiammetta Conti](https://opengame.io/gcd/fiammetta-conti) Renaissance Theater, Merchant
+- [Flavia Tertulla Modesta](https://opengame.io/gcd/flavia-tertulla-modesta) Historical Urban RPG, Merchant
+- [Freja Axelsson](https://opengame.io/gcd/freja-axelsson) Sci-Fi Space Opera, Elite Enemy
+- [Freja Lindholm](https://opengame.io/gcd/freja-lindholm) Modern Tactical, Companion
+- [Friedrich Keller](https://opengame.io/gcd/friedrich-keller) Horror, Villain
+- [Gaius Petronius Crassinus](https://opengame.io/gcd/gaius-petronius-crassinus) Historical War, Boss
+- [Galen Fernstride](https://opengame.io/gcd/galen-fernstride) High Fantasy RPG, Companion
+- [Ganbold Khalkha](https://opengame.io/gcd/ganbold-khalkha) Historical Sports, Elite Enemy
+- [Ganbold Tseren](https://opengame.io/gcd/ganbold-tseren) Post-Apocalyptic, Elite Enemy
+- [Gao Tieshan](https://opengame.io/gcd/gao-tieshan) Historical Adventure, Companion
+- [Gareth Aldridge](https://opengame.io/gcd/gareth-aldridge) Historical RPG, Support
+- [Gareth Pendleton](https://opengame.io/gcd/gareth-pendleton) High Fantasy RPG, Everyday NPC
+- [Genzaburo Matsui](https://opengame.io/gcd/genzaburo-matsui) Tactical Warfare, Elite Enemy
+- [Giacomo Barbarigo](https://opengame.io/gcd/giacomo-barbarigo) Renaissance Engineering, Quest Giver
+- [Gideon Locklear](https://opengame.io/gcd/gideon-locklear) Steampunk Survival, Elite Enemy
+- [Girma Tadesse](https://opengame.io/gcd/girma-tadesse) Dark Fantasy, Villain
+- [Glint Pebblewright](https://opengame.io/gcd/glint-pebblewright) High Fantasy RPG, Villain
+- [Graven Belfry](https://opengame.io/gcd/graven-belfry) Dungeon Monsters & Bosses, Elite Enemy
+- [Grimhay Gallows-Jack](https://opengame.io/gcd/cursed-scarecrow-grimhay) Dungeon Monster, Boss
+- [Gulnara Kipchak](https://opengame.io/gcd/gulnara-kipchak) Historical Craft, Merchant
+- [Gwendolen Marlowe](https://opengame.io/gcd/gwendolen-marlowe) High Fantasy RPG, Mentor
+- [Hakan Cetin](https://opengame.io/gcd/hakan-cetin) Dark Fantasy, Boss
+- [Hamish Dalziel](https://opengame.io/gcd/hamish-dalziel) Dark Fantasy, Elite Enemy
+- [Hana Nakamura](https://opengame.io/gcd/hana-nakamura) Cyberpunk, Elite Enemy
+- [Hank Kowalski, Arcflash](https://opengame.io/gcd/plasma-welder-hank) Superhero, Mentor
+- [Harlan McAllister](https://opengame.io/gcd/harlan-mcallister) Western Drama, Quest Giver
+- [Harpreet Dhillon](https://opengame.io/gcd/harpreet-dhillon) Gothic Horror, Rival
+- [Harpreet Gill](https://opengame.io/gcd/harpreet-gill) Medical Drama, Everyday NPC
+- [Hassan Al-Bahrani](https://opengame.io/gcd/hassan-al-bahrani) High Fantasy RPG, Quest Giver
+- [Hector Aguilera](https://opengame.io/gcd/hector-aguilera) Sci-Fi Space Opera, Grunt/Mob
+- [Hector MacPherson](https://opengame.io/gcd/hector-macpherson) Steampunk Industrial, Mentor
+- [Heike Lindner](https://opengame.io/gcd/heike-lindner) Horror, Villain
+- [Helena Fontaine](https://opengame.io/gcd/helena-fontaine) Sci-Fi Space Opera, Boss
+- [Helena Kovacs, Squall](https://opengame.io/gcd/barometric-knight-helena) Superhero, Protagonist
+- [Hendra Wijaya](https://opengame.io/gcd/hendra-wijaya) Horror, Grunt/Mob
+- [Henrik Lund](https://opengame.io/gcd/henrik-lund) Urban, Everyday NPC
+- [Henrik Nystrom](https://opengame.io/gcd/henrik-nystrom) Action Sports, Mentor
+- [Henrik Solberg Larsen](https://opengame.io/gcd/henrik-solberg-larsen) Cyberpunk, Quest Giver
+- [Hilda Deepvein](https://opengame.io/gcd/hilda-deepvein) High Fantasy RPG, Companion
+- [Humphrey Hargreaves](https://opengame.io/gcd/humphrey-hargreaves) Gothic Horror, Boss
+- [Hyunwoo Jang](https://opengame.io/gcd/hyunwoo-jang) High Fantasy RPG, Merchant
+- [Iara Tapajos](https://opengame.io/gcd/iara-tapajos) High Fantasy RPG, Support
+- [Ibrahim Soumare](https://opengame.io/gcd/ibrahim-soumare) Historical War, Boss
+- [Ibrahima Sarr](https://opengame.io/gcd/ibrahima-sarr) Sports, Boss
+- [Idris Bamba](https://opengame.io/gcd/idris-bamba) Sci-Fi Space Opera, Grunt/Mob
+- [Igor Petrov, Bastion-88](https://opengame.io/gcd/heavy-mecha-bulwark-igor) Mecha, Boss
+- [Ileana Popescu](https://opengame.io/gcd/ileana-popescu) Dark Fantasy, Merchant
+- [Ines Pacheco](https://opengame.io/gcd/ines-pacheco) Survival Horror, Companion
+- [Ingrid Thorkelsdottir](https://opengame.io/gcd/ingrid-thorkelsdottir) Historical Exploration, Companion
+- [Iryna Bondarenko](https://opengame.io/gcd/iryna-bondarenko) Survival Horror, Quest Giver
+- [Itzli Tecpatl](https://opengame.io/gcd/itzli-tecpatl) Historical Crafting, Merchant
+- [Jabari Kone](https://opengame.io/gcd/jabari-kone) High Fantasy RPG, Companion
+- [Jakub Dvorak](https://opengame.io/gcd/jakub-dvorak) Sci-Fi Space Opera, Grunt/Mob
+- [Jianxiong Gao](https://opengame.io/gcd/jianxiong-gao) High Fantasy RPG, Elite Enemy
+- [Jide Mbeki](https://opengame.io/gcd/jide-mbeki) Cyberpunk, Mentor
+- [Jirokichi Kunitomo](https://opengame.io/gcd/jirokichi-kunitomo) Historical Action, Merchant
+- [Jiyoon Han](https://opengame.io/gcd/jiyoon-han) High Fantasy RPG, Support
+- [Juma Otieno](https://opengame.io/gcd/juma-otieno) Survival Horror, Elite Enemy
+- [Kaelen Rimewhisper](https://opengame.io/gcd/kaelen-rimewhisper) High Fantasy RPG, Companion
+- [Kaia Osei, Heliograph](https://opengame.io/gcd/solstice-warden-kaia) Superhero, Protagonist
+- [Karim Khoury](https://opengame.io/gcd/karim-khoury) Cosmic Horror, Boss
+- [Kaspar Zbinden](https://opengame.io/gcd/kaspar-zbinden) Cosmic Horror, Mentor
+- [Katja Novak, Rimewire](https://opengame.io/gcd/subzero-saboteur-katja) Supervillain, Villain
+- [Katja Rabe](https://opengame.io/gcd/katja-rabe) Cyberpunk, Merchant
+- [Katrin Sigurdardottir](https://opengame.io/gcd/katrin-sigurdardottir) Action-Adventure, Mentor
+- [Kavita Banerjee](https://opengame.io/gcd/kavita-banerjee) Sci-Fi Space Opera, Quest Giver
+- [Kavita Deshmukh](https://opengame.io/gcd/kavita-deshmukh) Sci-Fi Space Opera, Mentor
+- [Kavya Nair](https://opengame.io/gcd/kavya-nair) Modern Tactical, Support
+- [Keiko Matsuda](https://opengame.io/gcd/keiko-matsuda) High Fantasy RPG, Everyday NPC
+- [Keldrin Korrath](https://opengame.io/gcd/keldrin-korrath) Dark Fantasy, Elite Enemy
+- [Keme Ironcloud](https://opengame.io/gcd/keme-ironcloud) High Fantasy RPG, Companion
+- [Kemi Adebayo](https://opengame.io/gcd/kemi-adebayo) Dark Fantasy, Protagonist
+- [Kenji Endo](https://opengame.io/gcd/kenji-endo) Sci-Fi Space Opera, Mentor
+- [Kerem Ozturk](https://opengame.io/gcd/kerem-ozturk) Fighting, Elite Enemy
+- [Keshavlal Ansari](https://opengame.io/gcd/keshavlal-ansari) Historical Slice-of-Life, Everyday NPC
+- [Ketil Runolvsson](https://opengame.io/gcd/ketil-runolvsson) Historical Mystery, Quest Giver
+- [Khalid Al-Rashid](https://opengame.io/gcd/khalid-al-rashid) High Fantasy RPG, Elite Enemy
+- [Khalid Benjelloun, Telluric](https://opengame.io/gcd/geomagnetic-tank-khalid) Superhero, Support
+- [Khenemet Wadjrenpet](https://opengame.io/gcd/khenemet-wadjrenpet) Maritime Adventure, Companion
+- [Khnumhotep Rekhmire](https://opengame.io/gcd/khnumhotep-rekhmire) Historical Strategy, Quest Giver
+- [Kieran Wallace](https://opengame.io/gcd/kieran-wallace) Cyberpunk, Merchant
+- [Kinich Canul](https://opengame.io/gcd/kinich-canul) Historical Mystery, Mentor
+- [Kiyotaka Mizoguchi](https://opengame.io/gcd/kiyotaka-mizoguchi) Historical Craft, Mentor
+- [Klaus Weber, Deadstop](https://opengame.io/gcd/shadow-clocksmith-villain-klaus) Supervillain, Villain
+- [Kofi Essien](https://opengame.io/gcd/kofi-essien) Sci-Fi Space Opera, Villain
+- [Kofi Owusu](https://opengame.io/gcd/kofi-owusu) Cyberpunk, Grunt/Mob
+- [Kojiro Sakamoto](https://opengame.io/gcd/kojiro-sakamoto) Pro-Wrestling, Boss
+- [Kojiro Takeda](https://opengame.io/gcd/kojiro-takeda) Fighting, Boss
+- [Kojo Amponsah-Boadu](https://opengame.io/gcd/kojo-amponsah-boadu) Historical Slice-of-Life, Everyday NPC
+- [Kojo Quashie](https://opengame.io/gcd/kojo-quashie) Historical Survival, Protagonist
+- [Korvak Jeth](https://opengame.io/gcd/korvak-jeth) Sci-Fi Space Opera, Rival
+- [Kwame Osei-Bonsu](https://opengame.io/gcd/kwame-osei-bonsu) Historical Action, Elite Enemy
+- [Kwame Poku](https://opengame.io/gcd/kwame-poku) Cyberpunk, Elite Enemy
+- [Lady Vespera Ossuary](https://opengame.io/gcd/armored-lich-vespera) Dungeon Monster, Boss
+- [Layla Salameh](https://opengame.io/gcd/layla-salameh) Modern Thriller, Protagonist
+- [Leifur Snorrason](https://opengame.io/gcd/leifur-snorrason) Survival Action, Elite Enemy
+- [Leopold Hartmann](https://opengame.io/gcd/leopold-hartmann) High Fantasy RPG, Merchant
+- [Levan Kapanadze](https://opengame.io/gcd/levan-kapanadze) Modern Tactical, Companion
+- [Linh Truong](https://opengame.io/gcd/linh-truong) Modern Tactical, Support
+- [Lorenzo Cattaneo](https://opengame.io/gcd/lorenzo-cattaneo) Motorsport, Rival
+- [Lorien Starweaver](https://opengame.io/gcd/lorien-starweaver) High Fantasy RPG, Everyday NPC
+- [Lotte Vermeer](https://opengame.io/gcd/lotte-vermeer) Dark Fantasy, Support
+- [Lu Dingchuan](https://opengame.io/gcd/lu-dingchuan) Historical Craft, Everyday NPC
+- [Lualhati Dizon](https://opengame.io/gcd/lualhati-dizon) Dark Fantasy, Villain
+- [Luka Bogdanovic](https://opengame.io/gcd/luka-bogdanovic) Sci-Fi Space Opera, Protagonist
+- [Luka Kovacic](https://opengame.io/gcd/luka-kovacic) Modern Tactical, Elite Enemy
+- [Lukas Huber](https://opengame.io/gcd/lukas-huber) Action-Adventure, Support
+- [Lukas Mraz](https://opengame.io/gcd/lukas-mraz) Cyberpunk, Rival
+- [Lukas Steiner](https://opengame.io/gcd/lukas-steiner) Adventure, Mentor
+- [Mab Brambledew](https://opengame.io/gcd/mab-brambledew) High Fantasy RPG, Support
+- [Maeve Callahan](https://opengame.io/gcd/maeve-callahan) Frontier Crafting, Merchant
+- [Mairi Kinnaird](https://opengame.io/gcd/mairi-kinnaird) Cyberpunk, Mentor
+- [Makena Otieno](https://opengame.io/gcd/makena-otieno) High Fantasy RPG, Protagonist
+- [Malai Srisai](https://opengame.io/gcd/malai-srisai) High Fantasy RPG, Support
+- [Malgorzata Zielinska](https://opengame.io/gcd/malgorzata-zielinska) Dark Fantasy, Protagonist
+- [Marco Bellini](https://opengame.io/gcd/marco-bellini) Urban Emergency, Everyday NPC
+- [Marek Jankowski](https://opengame.io/gcd/marek-jankowski) Urban, Mentor
+- [Marek Rybak](https://opengame.io/gcd/marek-rybak) Cyberpunk, Rival
+- [Maren Halvorsen](https://opengame.io/gcd/maren-halvorsen) High Fantasy RPG, Quest Giver
+- [Maren Haugen](https://opengame.io/gcd/maren-haugen) Modern Tactical, Elite Enemy
+- [Marisol Lara](https://opengame.io/gcd/marisol-lara) Cyberpunk, Rival
+- [Marisol Quintero, Faultline](https://opengame.io/gcd/tectonic-siren-marisol) Supervillain, Villain
+- [Masahiro Tachibana](https://opengame.io/gcd/masahiro-tachibana) Historical Action, Boss
+- [Mateo Huaman](https://opengame.io/gcd/mateo-huaman) Adventure, Everyday NPC
+- [Mateo Navarro](https://opengame.io/gcd/mateo-navarro) Modern Tactical, Protagonist
+- [Mateo Salgado](https://opengame.io/gcd/mateo-salgado) Post-Apocalyptic, Protagonist
+- [Mateu Soldevila](https://opengame.io/gcd/mateu-soldevila) Dark Fantasy, Boss
+- [Mateus Pereira](https://opengame.io/gcd/mateus-pereira) Cyberpunk, Quest Giver
+- [Matlactli Nocheztli](https://opengame.io/gcd/matlactli-nocheztli) Historical Trade, Everyday NPC
+- [Matteo Rossi](https://opengame.io/gcd/matteo-rossi) Cyberpunk, Villain
+- [Matteo Valenti](https://opengame.io/gcd/matteo-valenti) High Fantasy RPG, Merchant
+- [Mavrik Dosh](https://opengame.io/gcd/mavrik-dosh) Sci-Fi Space Opera, Boss
+- [Meenakshi Sundaram](https://opengame.io/gcd/meenakshi-sundaram) Horror, Mentor
+- [Meera Iyer](https://opengame.io/gcd/meera-iyer) High Fantasy RPG, Everyday NPC
+- [Mei-Ling Zhou, Scarab-Jade](https://opengame.io/gcd/jade-beetle-sentai-mei) Tokusatsu, Protagonist
+- [Meryem Ozdemir](https://opengame.io/gcd/meryem-ozdemir) Dark Fantasy, Boss
+- [Mikael Soderberg, Lynx-White](https://opengame.io/gcd/arctic-tokusatsu-ranger-mikael) Tokusatsu, Protagonist
+- [Mikko Jarvinen](https://opengame.io/gcd/mikko-jarvinen) Motorsport, Protagonist
+- [Milena Petrovic](https://opengame.io/gcd/milena-petrovic) Cyberpunk, Villain
+- [Milo Cloverfoot](https://opengame.io/gcd/milo-cloverfoot) High Fantasy RPG, Merchant
+- [Mireille Archambault](https://opengame.io/gcd/mireille-archambault) Sci-Fi Space Opera, Boss
+- [Mireille Boudreau](https://opengame.io/gcd/mireille-boudreau) Cozy Life Sim, Mentor
+- [Miriam Goldfarb](https://opengame.io/gcd/miriam-goldfarb) Occult, Quest Giver
+- [Morag MacAllister](https://opengame.io/gcd/morag-macallister) Dark Fantasy, Boss
+- [Nadia Aitkaddour](https://opengame.io/gcd/nadia-aitkaddour) Dark Fantasy, Quest Giver
+- [Nadia Al-Mansoor](https://opengame.io/gcd/nadia-al-mansoor) Sci-Fi Space Opera, Protagonist
+- [Nadia El-Mansour](https://opengame.io/gcd/nadia-el-mansour) Sci-Fi Space Opera, Protagonist
+- [Nadia Pryce](https://opengame.io/gcd/nadia-pryce) Sports, Protagonist
+- [Nadia Zayed](https://opengame.io/gcd/nadia-zayed) High Fantasy RPG, Protagonist
+- [Nadine Desir](https://opengame.io/gcd/nadine-desir) Urban, Everyday NPC
+- [Naranbaatar Tuvshin](https://opengame.io/gcd/naranbaatar-tuvshin) High Fantasy RPG, Quest Giver
+- [Natsuko Urushibara](https://opengame.io/gcd/natsuko-urushibara) Historical Slice-of-Life, Everyday NPC
+- [Neeraj Dahiya](https://opengame.io/gcd/neeraj-dahiya) Sci-Fi Space Opera, Grunt/Mob
+- [Niamh Callahan](https://opengame.io/gcd/niamh-callahan) High Fantasy RPG, Protagonist
+- [Niamh Kavanagh](https://opengame.io/gcd/niamh-kavanagh) Action-Adventure, Quest Giver
+- [Nikodemos Georgiadis](https://opengame.io/gcd/nikodemos-georgiadis) Dark Fantasy, Quest Giver
+- [Nikos Laskaris](https://opengame.io/gcd/nikos-laskaris) Cyberpunk, Villain
+- [Nino Gelashvili](https://opengame.io/gcd/nino-gelashvili) Urban, Everyday NPC
+- [Noa Ben-David](https://opengame.io/gcd/noa-ben-david) Fighting, Companion
+- [Noelle Clockspring](https://opengame.io/gcd/photoreal-porcelain-knight-noelle) Platformer Mascot, Support
+- [Nomsa Dube](https://opengame.io/gcd/nomsa-dube) Sci-Fi Space Opera, Rival
+- [Noor Berisha](https://opengame.io/gcd/noor-berisha) Sci-Fi Space Opera, Companion
+- [Nurlan Kassymov](https://opengame.io/gcd/nurlan-kassymov) Post-Apocalyptic, Boss
+- [Nuvra Zek](https://opengame.io/gcd/nuvra-zek) Sci-Fi Space Opera, Elite Enemy
+- [Nyxara Duskweaver](https://opengame.io/gcd/nyxara-duskweaver) High Fantasy RPG, Merchant
+- [Oksana Kravchenko](https://opengame.io/gcd/oksana-kravchenko) Survival Horror, Protagonist
+- [Oluwaseun Ogunleye](https://opengame.io/gcd/oluwaseun-ogunleye) Dark Fantasy, Everyday NPC
+- [Ome Yaotl](https://opengame.io/gcd/ome-yaotl) Historical Action, Boss
+- [Orion-3 Fiduciary](https://opengame.io/gcd/orion-3-fiduciary) Sci-Fi Space Opera, Everyday NPC
+- [Orla Quinlan](https://opengame.io/gcd/orla-quinlan) Cyberpunk, Mentor
+- [Orra Cald](https://opengame.io/gcd/orra-cald) Sci-Fi Space Opera, Everyday NPC
+- [Osric Kettlewell](https://opengame.io/gcd/osric-kettlewell) Historical Drama, Villain
+- [Ossian Ribcage-Hulk](https://opengame.io/gcd/bone-golem-ossian) Dungeon Monster, Boss
+- [Oswald Sutcliffe](https://opengame.io/gcd/oswald-sutcliffe) Horror, Merchant
+- [Othryn Velkarr](https://opengame.io/gcd/othryn-velkarr) Dark Fantasy, Villain
+- [Otis Beauregard](https://opengame.io/gcd/otis-beauregard) Western Slice-of-Life, Everyday NPC
+- [Panos Briarhoof](https://opengame.io/gcd/panos-briarhoof) Dungeon Monsters & Bosses, Elite Enemy
+- [Pei Zhenhai](https://opengame.io/gcd/pei-zhenhai) Historical Action, Protagonist
+- [Piotr Mazur](https://opengame.io/gcd/piotr-mazur) Modern Crime, Support
+- [Puck Porcelain](https://opengame.io/gcd/porcelain-jester-puck) Platformer Mascot, Rival
+- [Quang-Huy Le](https://opengame.io/gcd/quang-huy-le) Post-Apocalyptic, Companion
+- [Qullqi Condori](https://opengame.io/gcd/qullqi-condori) High Fantasy RPG, Everyday NPC
+- [Radha Bhattacharya](https://opengame.io/gcd/radha-bhattacharya) High Fantasy RPG, Villain
+- [Rafael Delgado](https://opengame.io/gcd/rafael-delgado) Sci-Fi Space Opera, Boss
+- [Rafael Garcia](https://opengame.io/gcd/rafael-garcia) Sci-Fi Space Opera, Rival
+- [Rafael Lacerda](https://opengame.io/gcd/rafael-lacerda) Cyberpunk, Companion
+- [Rafael Ocampo](https://opengame.io/gcd/rafael-ocampo) Cyberpunk, Grunt/Mob
+- [Raffaele Querini](https://opengame.io/gcd/raffaele-querini) Renaissance Maritime, Everyday NPC
+- [Raghavendra Sisodia](https://opengame.io/gcd/raghavendra-sisodia) Historical Warfare, Boss
+- [Ragnhild Solvang](https://opengame.io/gcd/ragnhild-solvang) Survival Horror, Grunt/Mob
+- [Ramil Soriano](https://opengame.io/gcd/ramil-soriano) Dark Fantasy, Support
+- [Rani Lestari](https://opengame.io/gcd/rani-lestari) Cyberpunk, Protagonist
+- [Riku Aalto](https://opengame.io/gcd/riku-aalto) Sci-Fi Space Opera, Villain
+- [Roderic Montcada](https://opengame.io/gcd/roderic-montcada) Dark Fantasy, Boss
+- [Rodrigo Espinosa](https://opengame.io/gcd/rodrigo-espinosa) Modern Crime, Villain
+- [Rodrigo Valenzuela](https://opengame.io/gcd/rodrigo-valenzuela) Survival Horror, Mentor
+- [Rohan Kulkarni, Kilnshift](https://opengame.io/gcd/thermal-vigilante-rohan) Superhero, Protagonist
+- [Roisin Brennan](https://opengame.io/gcd/roisin-brennan) Dark Fantasy, Villain
+- [Ronan Fitzroy](https://opengame.io/gcd/ronan-fitzroy) Sports, Boss
+- [Ronan Gallagher](https://opengame.io/gcd/ronan-gallagher) Modern Tactical, Companion
+- [Rowan Bramblewick](https://opengame.io/gcd/rowan-bramblewick) Historical Slice-of-Life, Everyday NPC
+- [Rowan MacAlister](https://opengame.io/gcd/rowan-macalister) High Fantasy RPG, Companion
+- [Rustam Karimov](https://opengame.io/gcd/rustam-karimov) Urban, Everyday NPC
+- [Sable Korrigan](https://opengame.io/gcd/sable-korrigan) Dark Fantasy, Elite Enemy
+- [Saburoemon Kimura](https://opengame.io/gcd/saburoemon-kimura) Historical Sports, Everyday NPC
+- [Sacnicte Tun](https://opengame.io/gcd/sacnicte-tun) Coastal Exploration, Support
+- [Sade Ogunleye](https://opengame.io/gcd/sade-ogunleye) High Fantasy RPG, Companion
+- [Sadie Kincaid](https://opengame.io/gcd/sadie-kincaid) Survival Horror, Rival
+- [Sami Nassar](https://opengame.io/gcd/sami-nassar) Cyberpunk, Companion
+- [Samira Al-Jamil, Cinderbreak](https://opengame.io/gcd/pyro-paramedic-samira) Superhero, Support
+- [Samira Benali](https://opengame.io/gcd/samira-benali) High Fantasy RPG, Protagonist
+- [Samira Darwish](https://opengame.io/gcd/samira-darwish) Sci-Fi Space Opera, Companion
+- [Samira Farooq](https://opengame.io/gcd/samira-farooq) Sci-Fi Space Opera, Support
+- [Samira Mansoori](https://opengame.io/gcd/samira-mansoori) Modern Tactical, Boss
+- [Samiya Tempestveil](https://opengame.io/gcd/samiya-tempestveil) Dungeon Monsters & Bosses, Boss
+- [Samuel Adeyemi](https://opengame.io/gcd/samuel-adeyemi) Modern Crime, Protagonist
+- [Sargis Hakobyan](https://opengame.io/gcd/sargis-hakobyan) Dark Fantasy, Boss
+- [Sasha Dvorak](https://opengame.io/gcd/sasha-dvorak) Modern Tactical, Support
+- [Selam Tesfaye](https://opengame.io/gcd/selam-tesfaye) High Fantasy RPG, Quest Giver
+- [Selamawit Bekele](https://opengame.io/gcd/selamawit-bekele) Dark Fantasy, Quest Giver
+- [Selin Demirci](https://opengame.io/gcd/selin-demirci) Modern Tactical, Boss
+- [Seoyeon Ahn](https://opengame.io/gcd/seoyeon-ahn) Sci-Fi Space Opera, Rival
+- [Seoyeon Park](https://opengame.io/gcd/seoyeon-park) Cyberpunk, Boss
+- [Shufen Wu](https://opengame.io/gcd/shufen-wu) High Fantasy RPG, Villain
+- [Sienna Olsen](https://opengame.io/gcd/sienna-olsen) Cyberpunk, Villain
+- [Sigrun Stonehearth](https://opengame.io/gcd/sigrun-stonehearth) High Fantasy RPG, Quest Giver
+- [Sigurd Bjerke](https://opengame.io/gcd/sigurd-bjerke) Gothic Horror, Boss
+- [Sigurdur Hrafnsson](https://opengame.io/gcd/sigurdur-hrafnsson) Dark Fantasy, Mentor
+- [Siobhan Fitzgerald](https://opengame.io/gcd/siobhan-fitzgerald) Sci-Fi Space Opera, Elite Enemy
+- [Sir Barnaby Patchwork](https://opengame.io/gcd/plush-knight-barnaby) Platformer Mascot, Protagonist
+- [Sir Croakwell Bogplate](https://opengame.io/gcd/sir-croakwell-bogplate) Dungeon Monsters & Bosses, Elite Enemy
+- [Skivik Lorn](https://opengame.io/gcd/skivik-lorn) Sci-Fi Space Opera, Everyday NPC
+- [Sofia Duarte](https://opengame.io/gcd/sofia-duarte) Sci-Fi Space Opera, Companion
+- [Sokha Phan](https://opengame.io/gcd/sokha-phan) High Fantasy RPG, Quest Giver
+- [Solenne Goldleaf](https://opengame.io/gcd/solenne-goldleaf) High Fantasy RPG, Quest Giver
+- [Somsak Phumiphat](https://opengame.io/gcd/somsak-phumiphat) Fighting, Elite Enemy
+- [Sonam Gurung](https://opengame.io/gcd/sonam-gurung) Dark Fantasy, Mentor
+- [Sonam Sherpa](https://opengame.io/gcd/sonam-sherpa) High Fantasy RPG, Protagonist
+- [Soojin Hwang](https://opengame.io/gcd/soojin-hwang) Modern Tactical, Support
+- [Soraia Tiznit](https://opengame.io/gcd/soraia-tiznit) Dark Fantasy, Companion
+- [Soraya Nassar](https://opengame.io/gcd/soraya-nassar) Modern Crime, Villain
+- [Soraya Taleb](https://opengame.io/gcd/soraya-taleb) High Fantasy RPG, Support
+- [Sorin Dumitrescu](https://opengame.io/gcd/sorin-dumitrescu) Dark Fantasy, Grunt/Mob
+- [Soroush Rezaei](https://opengame.io/gcd/soroush-rezaei) Cyberpunk, Mentor
+- [Su Haolan](https://opengame.io/gcd/su-haolan) Maritime Exploration, Quest Giver
+- [Subrata Chatterjee](https://opengame.io/gcd/subrata-chatterjee) Urban, Support
+- [Tadesse Girma](https://opengame.io/gcd/tadesse-girma) Sports, Mentor
+- [Tahlia Kerr](https://opengame.io/gcd/tahlia-kerr) Sports, Protagonist
+- [Takeshi Oshiro, Iron-Daimyo](https://opengame.io/gcd/ferro-samurai-exo-takeshi) Mecha, Mentor
+- [Tala Alcaraz](https://opengame.io/gcd/tala-alcaraz) Sci-Fi Space Opera, Support
+- [Tama Vaai](https://opengame.io/gcd/tama-vaai) High Fantasy RPG, Everyday NPC
+- [Tamar Kapanadze](https://opengame.io/gcd/tamar-kapanadze) Dark Fantasy, Rival
+- [Tamas Horvath](https://opengame.io/gcd/tamas-horvath) Dark Fantasy, Quest Giver
+- [Taras Shevchuk](https://opengame.io/gcd/taras-shevchuk) Post-Apocalyptic, Protagonist
+- [Tarek Farouk](https://opengame.io/gcd/tarek-farouk) Urban, Everyday NPC
+- [Tarek Mansour, Khepri-Gold](https://opengame.io/gcd/solar-scarab-toku-amun) Tokusatsu, Protagonist
+- [Tariq Al-Khatib, Piezo](https://opengame.io/gcd/quartz-sentinel-tariq) Superhero, Protagonist
+- [Tariq Benali](https://opengame.io/gcd/tariq-benali) Modern Tactical, Rival
+- [Tariq Khoury](https://opengame.io/gcd/tariq-khoury) Shop Management, Merchant
+- [Tariq Malik](https://opengame.io/gcd/tariq-malik) Cyberpunk, Protagonist
+- [Tariq Mansour](https://opengame.io/gcd/tariq-mansour) Urban Emergency, Companion
+- [Tariq Qadir](https://opengame.io/gcd/tariq-qadir) Cyberpunk, Rival
+- [Tatyana Morozova, Valkyrie-9](https://opengame.io/gcd/exo-striker-tatyana) Mecha, Protagonist
+- [Tea-Kettle Otto](https://opengame.io/gcd/brass-robot-kettle) Platformer Mascot, Support
+- [Thabo Dlamini](https://opengame.io/gcd/thabo-dlamini) Sci-Fi Space Opera, Support
+- [Thabo Radebe](https://opengame.io/gcd/thabo-radebe) Cyberpunk, Support
+- [Thalassa Silvershore](https://opengame.io/gcd/thalassa-silvershore) High Fantasy RPG, Protagonist
+- [Thandiwe Khumalo](https://opengame.io/gcd/thandiwe-khumalo) High Fantasy RPG, Support
+- [Thanh Dinh](https://opengame.io/gcd/thanh-dinh) Sci-Fi Space Opera, Quest Giver
+- [Theodora Vlahos](https://opengame.io/gcd/theodora-vlahos) Modern Tactical, Protagonist
+- [Thrym Glaciermaw](https://opengame.io/gcd/thrym-glaciermaw) Dungeon Monsters & Bosses, Boss
+- [Titus Horatius Nerva](https://opengame.io/gcd/titus-horatius-nerva) Historical Sim, Everyday NPC
+- [Tlanextli Solis](https://opengame.io/gcd/tlanextli-solis) High Fantasy RPG, Support
+- [Toby Brackenridge](https://opengame.io/gcd/toby-brackenridge) High Fantasy RPG, Companion
+- [Toby Chrome-Toast](https://opengame.io/gcd/brass-robot-toaster-toby) Platformer Mascot, Companion
+- [Tomasz Abramowicz](https://opengame.io/gcd/tomasz-abramowicz) Sci-Fi Space Opera, Elite Enemy
+- [Tomasz Gorski](https://opengame.io/gcd/tomasz-gorski) Sci-Fi Space Opera, Quest Giver
+- [Torsten Lindholm, Hoarfrost](https://opengame.io/gcd/permafrost-marshal-torsten) Superhero, Support
+- [Toussaint Vasseur](https://opengame.io/gcd/toussaint-vasseur) Maritime Craft, Mentor
+- [Trevon Gaines](https://opengame.io/gcd/trevon-gaines) Sports, Rival
+- [Tullia Maxima Severa](https://opengame.io/gcd/tullia-maxima-severa) Historical Strategy, Mentor
+- [Tuulikki Heikkinen](https://opengame.io/gcd/tuulikki-heikkinen) Dark Fantasy, Quest Giver
+- [Umeko Isobe](https://opengame.io/gcd/umeko-isobe) Historical Coastal, Everyday NPC
+- [Unit Borealis-7](https://opengame.io/gcd/zero-kelvin-android-nora) Mecha, Companion
+- [Unit Nightjar-11](https://opengame.io/gcd/obsidian-mecha-scout-unit7) Mecha, Elite Enemy
+- [Unit Rampart-02](https://opengame.io/gcd/mecha-warden-kestrel-heavy) Mecha, Support
+- [Unit Sovereign-IX](https://opengame.io/gcd/alloy-monarch-mecha-vanguard) Mecha, Boss
+- [Urgasha Redtusk](https://opengame.io/gcd/urgasha-redtusk) Dungeon Monsters & Bosses, Boss
+- [Ursula Meier](https://opengame.io/gcd/ursula-meier) Survival Horror, Quest Giver
+- [Vaelora Emberhorn](https://opengame.io/gcd/vaelora-emberhorn) High Fantasy RPG, Protagonist
+- [Valentina Oyarzun](https://opengame.io/gcd/valentina-oyarzun) Modern Adventure, Companion
+- [Valeria Castellanos](https://opengame.io/gcd/valeria-castellanos) Urban Emergency, Mentor
+- [Valeria Mamani](https://opengame.io/gcd/valeria-mamani) Urban, Protagonist
+- [Valeria Reyes](https://opengame.io/gcd/valeria-reyes) Cyberpunk, Quest Giver
+- [Vasco Gouveia](https://opengame.io/gcd/vasco-gouveia) Horror, Elite Enemy
+- [Vesper Cloudstride](https://opengame.io/gcd/vesper-cloudstride) High Fantasy RPG, Quest Giver
+- [Vespera Boone](https://opengame.io/gcd/vespera-boone) Frontier Noir, Villain
+- [Vex-9 Ferrule](https://opengame.io/gcd/vex-9-ferrule) Sci-Fi Space Opera, Support
+- [Vexx Oilgrease](https://opengame.io/gcd/vexx-oilgrease) Dungeon Monsters & Bosses, Grunt/Mob
+- [Veyra Dolmen](https://opengame.io/gcd/veyra-dolmen) Dark Fantasy, Villain
+- [Vikram Singhania](https://opengame.io/gcd/vikram-singhania) High Fantasy RPG, Elite Enemy
+- [Viktor Draganov](https://opengame.io/gcd/viktor-draganov) Sci-Fi Space Opera, Elite Enemy
+- [Viktor Dragunov, Piston-Rex](https://opengame.io/gcd/diesel-tokusatsu-villain-victor) Tokusatsu, Boss
+- [Viktor Nemec](https://opengame.io/gcd/viktor-nemec) Cyberpunk, Boss
+- [Vira Nolk](https://opengame.io/gcd/vira-nolk) Sci-Fi Space Opera, Companion
+- [Wayra Mamani](https://opengame.io/gcd/wayra-mamani) High Fantasy RPG, Protagonist
+- [Wei-Lin Zhao](https://opengame.io/gcd/wei-lin-zhao) Historical Drama, Mentor
+- [Weilin Qian](https://opengame.io/gcd/weilin-qian) Cyberpunk, Villain
+- [Willem Kortrijk](https://opengame.io/gcd/willem-kortrijk) Historical Sim, Everyday NPC
+- [Wiremu Tamati](https://opengame.io/gcd/wiremu-tamati) Sports, Boss
+- [Yael Ben-Ari](https://opengame.io/gcd/yael-ben-ari) Sci-Fi Space Opera, Mentor
+- [Yonas Tadesse](https://opengame.io/gcd/yonas-tadesse) Medical Drama, Mentor
+- [Youssef Kettani](https://opengame.io/gcd/youssef-kettani) Cyberpunk, Merchant
+- [Yselda Durnek](https://opengame.io/gcd/yselda-durnek) Dark Fantasy, Villain
+- [Yumi Watanabe](https://opengame.io/gcd/yumi-watanabe) High Fantasy RPG, Protagonist
+- [Yuna Fukuda](https://opengame.io/gcd/yuna-fukuda) Sci-Fi Space Opera, Companion
+- [Yusuf El-Masri](https://opengame.io/gcd/yusuf-el-masri) Modern Crime, Everyday NPC
+- [Yusuf Karahan](https://opengame.io/gcd/yusuf-karahan) High Fantasy RPG, Companion
+- [Zahra Benali](https://opengame.io/gcd/zahra-benali) Cozy Life Sim, Merchant
+- [Zainab Maiga](https://opengame.io/gcd/zainab-maiga) Historical Trade RPG, Merchant
+- [Zazil Cocom](https://opengame.io/gcd/zazil-cocom) Historical Intrigue, Quest Giver
+- [Zephyra Gossamer](https://opengame.io/gcd/zephyra-gossamer) High Fantasy RPG, Quest Giver
+- [Zeynep Ozdemir](https://opengame.io/gcd/zeynep-ozdemir) Cyberpunk, Villain
+- [Zinnia Sparkstone](https://opengame.io/gcd/zinnia-sparkstone) High Fantasy RPG, Everyday NPC
+- [Zoltan Szekely](https://opengame.io/gcd/zoltan-szekely) Dark Fantasy, Boss
+- [Zyrith Ovm](https://opengame.io/gcd/zyrith-ovm) Sci-Fi Space Opera, Boss
+
+## Anime Cel-Shaded 3D (328)
+
+- [Adjoa Asante](https://opengame.io/gcd/adjoa-asante) High Fantasy RPG, Rival
+- [Aigul Kassymova](https://opengame.io/gcd/aigul-kassymova) Cyberpunk, Rival
+- [Aiko Nishimura, Silkmoth-V](https://opengame.io/gcd/chrome-moth-toku-aiko) Tokusatsu, Protagonist
+- [Aiko Shimada](https://opengame.io/gcd/aiko-shimada) Cozy Life Sim, Rival
+- [Aizhan Tulegenova](https://opengame.io/gcd/aizhan-tulegenova) Post-Apocalyptic, Support
+- [Akira Hayashi](https://opengame.io/gcd/akira-hayashi) High Fantasy RPG, Protagonist
+- [Akira Mori](https://opengame.io/gcd/akira-mori) Cyberpunk, Protagonist
+- [Alesya Kuznetsova](https://opengame.io/gcd/alesya-kuznetsova) Survival Horror, Companion
+- [Altantsetseg Dorj](https://opengame.io/gcd/altantsetseg-dorj) Post-Apocalyptic, Rival
+- [Amara Sow](https://opengame.io/gcd/amara-sow) Cyberpunk, Quest Giver
+- [Amihan Bautista](https://opengame.io/gcd/amihan-bautista) Dark Fantasy, Protagonist
+- [Amina Al-Hashimi](https://opengame.io/gcd/amina-al-hashimi) Urban, Protagonist
+- [Amina Al-Khatib](https://opengame.io/gcd/amina-al-khatib) Sci-Fi Space Opera, Support
+- [Ananya Ganguly](https://opengame.io/gcd/ananya-ganguly) Sci-Fi Space Opera, Quest Giver
+- [Ananya Kundu](https://opengame.io/gcd/ananya-kundu) Cyberpunk, Companion
+- [Ananya Majumdar](https://opengame.io/gcd/ananya-majumdar) Occult, Companion
+- [Ananya Patwardhan](https://opengame.io/gcd/ananya-patwardhan) Cozy Exploration, Companion
+- [Ari Wibowo](https://opengame.io/gcd/ari-wibowo) Medical Thriller, Support
+- [Arjun Deshmukh, Vajra-One](https://opengame.io/gcd/thunder-mecha-pilot-arjun) Mecha, Protagonist
+- [Aroha Leota](https://opengame.io/gcd/aroha-leota) Cyberpunk, Support
+- [Astrid Nystrom](https://opengame.io/gcd/astrid-nystrom) Cozy Exploration, Support
+- [Aurelia Quartzguard](https://opengame.io/gcd/aurelia-quartzguard) Dungeon Monsters & Bosses, Elite Enemy
+- [Aurex Fesk](https://opengame.io/gcd/aurex-fesk) Sci-Fi Space Opera, Protagonist
+- [Ayaan Kootznoowoo](https://opengame.io/gcd/ayaan-kootznoowoo) High Fantasy RPG, Rival
+- [Bastian Engler](https://opengame.io/gcd/bastian-engler) Sci-Fi Space Opera, Elite Enemy
+- [Bastian Keller](https://opengame.io/gcd/bastian-keller) High Fantasy RPG, Rival
+- [Benizakura Hornbreaker](https://opengame.io/gcd/oni-matriarch-benizakura) Dungeon Monster, Boss
+- [Bima Prakoso](https://opengame.io/gcd/bima-prakoso) Modern Tactical, Rival
+- [Binta Diabate](https://opengame.io/gcd/binta-diabate) Historical Exploration, Protagonist
+- [Caio Bezerra](https://opengame.io/gcd/caio-bezerra) Post-Apocalyptic, Companion
+- [Callum MacLeod](https://opengame.io/gcd/callum-macleod) Cozy Life Sim, Companion
+- [Camila Barrientos](https://opengame.io/gcd/camila-barrientos) Fighting, Protagonist
+- [Camille Dorleans](https://opengame.io/gcd/camille-dorleans) Gothic Horror, Villain
+- [Camille Rochefort](https://opengame.io/gcd/camille-rochefort) Cozy Life Sim, Merchant
+- [Caspian Dewglade](https://opengame.io/gcd/caspian-dewglade) High Fantasy RPG, Support
+- [Cassia Delphini](https://opengame.io/gcd/cassia-delphini) High Fantasy RPG, Support
+- [Celeste Broussard](https://opengame.io/gcd/celeste-broussard) Dark Fantasy, Support
+- [Celia Leapbrook](https://opengame.io/gcd/celia-leapbrook) High Fantasy RPG, Companion
+- [Channary Meas](https://opengame.io/gcd/channary-meas) Dark Fantasy, Protagonist
+- [Chaska Paredes](https://opengame.io/gcd/chaska-paredes) High Fantasy RPG, Companion
+- [Cheyenne Begay](https://opengame.io/gcd/cheyenne-begay) Cosmic Horror, Elite Enemy
+- [Chia-Ling Tsai](https://opengame.io/gcd/chia-ling-tsai) Urban, Support
+- [Chiharu Mizuno](https://opengame.io/gcd/chiharu-mizuno) Urban, Companion
+- [Chiyo Arakaki](https://opengame.io/gcd/chiyo-arakaki) Fighting, Mentor
+- [Chloe Deschamps](https://opengame.io/gcd/chloe-deschamps) Sports, Protagonist
+- [Choduraa Soyot](https://opengame.io/gcd/choduraa-soyot) Historical Music, Support
+- [Choux Creamstar](https://opengame.io/gcd/anime-magical-baker-choux) Platformer Mascot, Support
+- [Ciara Kavanagh](https://opengame.io/gcd/ciara-kavanagh) Cyberpunk, Companion
+- [Clara Bellamy](https://opengame.io/gcd/clara-bellamy) High Fantasy RPG, Support
+- [Clara Hildebrand](https://opengame.io/gcd/clara-hildebrand) Historical Mystery, Protagonist
+- [Clarisse Pelletier](https://opengame.io/gcd/clarisse-pelletier) Occult, Rival
+- [Colette Sabatier](https://opengame.io/gcd/colette-sabatier) Historical Adventure, Companion
+- [Cyrus Darvish](https://opengame.io/gcd/cyrus-darvish) High Fantasy RPG, Companion
+- [Daichi Okada](https://opengame.io/gcd/daichi-okada) Cyberpunk, Boss
+- [Daichi Ueda](https://opengame.io/gcd/daichi-ueda) Sports, Mentor
+- [Daiki Kabutofold](https://opengame.io/gcd/origami-hero-daiki) Platformer Mascot, Protagonist
+- [Daiki Morimoto](https://opengame.io/gcd/daiki-morimoto) Fighting, Rival
+- [Dante Bellini](https://opengame.io/gcd/dante-bellini) Sci-Fi Space Opera, Rival
+- [Dante Esposito](https://opengame.io/gcd/dante-esposito) Sci-Fi Space Opera, Villain
+- [Dario Montoya](https://opengame.io/gcd/dario-montoya) Cozy Life Sim, Mentor
+- [Devika Menon](https://opengame.io/gcd/devika-menon) Fighting, Protagonist
+- [Devon Takahashi, Decibel](https://opengame.io/gcd/resonant-striker-devon) Superhero, Protagonist
+- [Dewi Kartika](https://opengame.io/gcd/dewi-kartika) Survival Horror, Protagonist
+- [Dieudonne Beaubrun](https://opengame.io/gcd/dieudonne-beaubrun) Occult, Support
+- [Dorje Sherpa](https://opengame.io/gcd/dorje-sherpa) Dark Fantasy, Support
+- [Eilis Kavanagh](https://opengame.io/gcd/eilis-kavanagh) Dark Fantasy, Rival
+- [Elena Figueroa](https://opengame.io/gcd/elena-figueroa) Urban, Companion
+- [Eleni Papadakis](https://opengame.io/gcd/eleni-papadakis) Mystery, Quest Giver
+- [Eleri Gruffydd](https://opengame.io/gcd/eleri-gruffydd) Dark Fantasy, Companion
+- [Eloy Apaza](https://opengame.io/gcd/eloy-apaza) High Fantasy RPG, Companion
+- [Emre Karahan](https://opengame.io/gcd/emre-karahan) Dark Fantasy, Grunt/Mob
+- [Esther Rosenblatt](https://opengame.io/gcd/esther-rosenblatt) Occult, Merchant
+- [Eun-Jung Yoon](https://opengame.io/gcd/eun-jung-yoon) Urban, Merchant
+- [Ezra Solis](https://opengame.io/gcd/ezra-solis) Modern Crime, Support
+- [Facundo Salazar](https://opengame.io/gcd/facundo-salazar) Survival Horror, Rival
+- [Felix Vellum](https://opengame.io/gcd/felix-vellum) Cozy Crafting, Companion
+- [Florian Steinhauer](https://opengame.io/gcd/florian-steinhauer) Cyberpunk, Rival
+- [Freya Lindqvist](https://opengame.io/gcd/freya-lindqvist) High Fantasy RPG, Protagonist
+- [Fumiko Ribbonstar](https://opengame.io/gcd/magical-apprentice-fumiko) Platformer Mascot, Protagonist
+- [Fumiko Shirai](https://opengame.io/gcd/fumiko-shirai) Dark Fantasy, Companion
+- [Gergely Kovacs](https://opengame.io/gcd/gergely-kovacs) Dark Fantasy, Grunt/Mob
+- [Ginevra Rucellai](https://opengame.io/gcd/ginevra-rucellai) Renaissance Art, Companion
+- [Gopaldas Rathore](https://opengame.io/gcd/gopaldas-rathore) Historical Folklore, Everyday NPC
+- [Hana Kurosawa](https://opengame.io/gcd/hana-kurosawa) Medical Drama, Companion
+- [Hana Mizuno, Nova-Five](https://opengame.io/gcd/starlight-sentai-hana) Tokusatsu, Protagonist
+- [Hannah Freeman](https://opengame.io/gcd/hannah-freeman) Sci-Fi Space Opera, Mentor
+- [Hao Wu](https://opengame.io/gcd/hao-wu) Cyberpunk, Companion
+- [Haoran Deng](https://opengame.io/gcd/haoran-deng) Fighting, Rival
+- [Haruakira Kamo](https://opengame.io/gcd/haruakira-kamo) Historical Mystery, Support
+- [Haruka Akagi](https://opengame.io/gcd/haruka-akagi) Sci-Fi Space Opera, Protagonist
+- [Haruka Sato](https://opengame.io/gcd/haruka-sato) Cyberpunk, Protagonist
+- [Haruto Kanzaki, Shinden-II](https://opengame.io/gcd/kinetic-mecha-duelist-haruto) Mecha, Rival
+- [Haruto Kawanishi](https://opengame.io/gcd/haruto-kawanishi) Cozy Crafting, Mentor
+- [Haruto Mizuno](https://opengame.io/gcd/haruto-mizuno) Sports, Protagonist
+- [Haruto Morita](https://opengame.io/gcd/haruto-morita) Cozy Life Sim, Protagonist
+- [Henrik Sorensen](https://opengame.io/gcd/henrik-sorensen) Urban, Rival
+- [Hoshiko Prismbell](https://opengame.io/gcd/anime-magical-astronomer-celestia) Platformer Mascot, Support
+- [Hyeonwoo Nam](https://opengame.io/gcd/hyeonwoo-nam) Dark Fantasy, Elite Enemy
+- [Iker Urrutia](https://opengame.io/gcd/iker-urrutia) Dark Fantasy, Rival
+- [Iker Zubizarreta](https://opengame.io/gcd/iker-zubizarreta) Urban, Everyday NPC
+- [Ingrid Haugen](https://opengame.io/gcd/ingrid-haugen) Cozy Puzzle, Protagonist
+- [Iracema Cavalcanti](https://opengame.io/gcd/iracema-cavalcanti) Fighting, Protagonist
+- [Itzayana Balam](https://opengame.io/gcd/itzayana-balam) High Fantasy RPG, Protagonist
+- [Jaewon Cho](https://opengame.io/gcd/jaewon-cho) Fighting, Rival
+- [Jengo Mutua](https://opengame.io/gcd/jengo-mutua) High Fantasy RPG, Elite Enemy
+- [Ji-Won Choi, Tensile](https://opengame.io/gcd/kinetic-ribbon-hero-jiwon) Superhero, Protagonist
+- [Jihyun Bae](https://opengame.io/gcd/jihyun-bae) Dark Fantasy, Protagonist
+- [Jindrich Dvorak](https://opengame.io/gcd/jindrich-dvorak) Dark Fantasy, Protagonist
+- [Jiro Dizon](https://opengame.io/gcd/jiro-dizon) Urban, Merchant
+- [Jiwon Baek](https://opengame.io/gcd/jiwon-baek) Fighting, Protagonist
+- [Jiwon Han](https://opengame.io/gcd/jiwon-han) Sports, Rival
+- [Joon-ho Kang](https://opengame.io/gcd/joon-ho-kang) Urban, Everyday NPC
+- [Jovana Markovic](https://opengame.io/gcd/jovana-markovic) Pro-Wrestling, Protagonist
+- [Jules Peeters](https://opengame.io/gcd/jules-peeters) Esports, Support
+- [Julian Vermeer](https://opengame.io/gcd/julian-vermeer) High Fantasy RPG, Companion
+- [Jun-Ho Min](https://opengame.io/gcd/jun-ho-min) Cyberpunk, Rival
+- [Juno Park, Defib](https://opengame.io/gcd/pulse-medic-juno) Superhero, Support
+- [Juno-8 Gasket](https://opengame.io/gcd/juno-8-gasket) Sci-Fi Space Opera, Support
+- [Kaelen Atwater](https://opengame.io/gcd/kaelen-atwater) Sci-Fi Space Opera, Companion
+- [Kaia Manoa](https://opengame.io/gcd/kaia-manoa) High Fantasy RPG, Protagonist
+- [Kaisa Tammik](https://opengame.io/gcd/kaisa-tammik) Urban, Companion
+- [Kaito Akiyama](https://opengame.io/gcd/kaito-akiyama) Motorsport, Rival
+- [Kaito Suenaga](https://opengame.io/gcd/kaito-suenaga) Cyberpunk, Support
+- [Kaleb Girma](https://opengame.io/gcd/kaleb-girma) High Fantasy RPG, Support
+- [Kanya Srisai](https://opengame.io/gcd/kanya-srisai) Dark Fantasy, Rival
+- [Kaori Hayakawa](https://opengame.io/gcd/kaori-hayakawa) Heist, Companion
+- [Karma Thapa](https://opengame.io/gcd/karma-thapa) Dark Fantasy, Everyday NPC
+- [Kavi Sharma](https://opengame.io/gcd/kavi-sharma) High Fantasy RPG, Support
+- [Kavitha Natarajan](https://opengame.io/gcd/kavitha-natarajan) Gothic Horror, Rival
+- [Kazuha Fujibayashi](https://opengame.io/gcd/kazuha-fujibayashi) Stealth Action, Companion
+- [Kazuma Paperwing](https://opengame.io/gcd/anime-origami-crane-ren) Platformer Mascot, Rival
+- [Kazuma Yanagida](https://opengame.io/gcd/kazuma-yanagida) Dark Fantasy, Rival
+- [Kenjiro Kobayashi](https://opengame.io/gcd/kenjiro-kobayashi) Cozy Exploration, Mentor
+- [Kenjiro Shimabukuro](https://opengame.io/gcd/kenjiro-shimabukuro) Urban, Mentor
+- [Kenshin Oshiro](https://opengame.io/gcd/kenshin-oshiro) Dark Fantasy, Boss
+- [Kerokami Foldleap](https://opengame.io/gcd/anime-origami-frog-kero) Platformer Mascot, Companion
+- [Keti Lomidze](https://opengame.io/gcd/keti-lomidze) Dark Fantasy, Support
+- [Khanh Pham](https://opengame.io/gcd/khanh-pham) Cozy Exploration, Support
+- [Kieran Galloway](https://opengame.io/gcd/kieran-galloway) Sci-Fi Space Opera, Elite Enemy
+- [Kira Dombrowski](https://opengame.io/gcd/kira-dombrowski) Urban, Support
+- [Kittipong Suwannawat](https://opengame.io/gcd/kittipong-suwannawat) Fighting, Protagonist
+- [Klara Novakova](https://opengame.io/gcd/klara-novakova) Cyberpunk, Rival
+- [Klara Svobodova](https://opengame.io/gcd/klara-svobodova) Dark Fantasy, Protagonist
+- [Koda Maruyama](https://opengame.io/gcd/koda-maruyama) Action Sports, Rival
+- [Konomi Skyribbon](https://opengame.io/gcd/anime-cloud-dancer-konomi) Platformer Mascot, Protagonist
+- [Kwame Mensah Kofi](https://opengame.io/gcd/kwame-mensah-kofi) Cyberpunk, Quest Giver
+- [Kwok-Wing Leung](https://opengame.io/gcd/kwok-wing-leung) Post-Apocalyptic, Rival
+- [Lachie MacPherson](https://opengame.io/gcd/lachie-macpherson) Survival, Companion
+- [Lani Villanueva](https://opengame.io/gcd/lani-villanueva) Urban, Protagonist
+- [Lautaro Benitez](https://opengame.io/gcd/lautaro-benitez) Post-Apocalyptic, Everyday NPC
+- [Lavanya Thirumalai](https://opengame.io/gcd/lavanya-thirumalai) Gothic Horror, Elite Enemy
+- [Lazaro Echevarria](https://opengame.io/gcd/lazaro-echevarria) Fighting, Rival
+- [Leila Fakhri](https://opengame.io/gcd/leila-fakhri) Sci-Fi Space Opera, Protagonist
+- [Leticia Nogueira](https://opengame.io/gcd/leticia-nogueira) Post-Apocalyptic, Protagonist
+- [Lian Qingxue](https://opengame.io/gcd/lian-qingxue) Wuxia Martial Arts, Protagonist
+- [Lin Tzeng](https://opengame.io/gcd/lin-tzeng) Heist, Companion
+- [Linh Nguyen](https://opengame.io/gcd/linh-nguyen) Cozy Life Sim, Quest Giver
+- [Linh Pham](https://opengame.io/gcd/linh-pham) Cyberpunk, Companion
+- [Linnea Makinen](https://opengame.io/gcd/linnea-makinen) Nature, Support
+- [Linnea Yarnbrook](https://opengame.io/gcd/linnea-yarnbrook) Cozy Crafting, Support
+- [Livia Pellegrini](https://opengame.io/gcd/livia-pellegrini) Cyberpunk, Rival
+- [Ludo Glimmerstone](https://opengame.io/gcd/ludo-glimmerstone) High Fantasy RPG, Companion
+- [Lukas Brenner](https://opengame.io/gcd/lukas-brenner) High Fantasy RPG, Elite Enemy
+- [Lulu Starbreeze](https://opengame.io/gcd/magical-apprentice-lulu) Platformer Mascot, Protagonist
+- [Lumix Tresk](https://opengame.io/gcd/lumix-tresk) Sci-Fi Space Opera, Companion
+- [Lyra-7, Starlance](https://opengame.io/gcd/cosmic-herald-zephyr) Superhero, Mentor
+- [Maka Standingelk](https://opengame.io/gcd/maka-standingelk) High Fantasy RPG, Companion
+- [Malik Diop](https://opengame.io/gcd/malik-diop) High Fantasy RPG, Companion
+- [Malik Jefferson, Gridlock](https://opengame.io/gcd/kinetic-skater-malik) Superhero, Protagonist
+- [Marcelin Drouet](https://opengame.io/gcd/marcelin-drouet) Gothic Horror, Grunt/Mob
+- [Margaux Delacroix](https://opengame.io/gcd/margaux-delacroix) Fighting, Rival
+- [Marisol Pangilinan](https://opengame.io/gcd/marisol-pangilinan) Dark Fantasy, Companion
+- [Mateo Silva](https://opengame.io/gcd/mateo-silva) Cyberpunk, Companion
+- [Meenakshi Panicker](https://opengame.io/gcd/meenakshi-panicker) Martial Arts, Rival
+- [Mei-Ling Bai](https://opengame.io/gcd/mei-ling-bai) Sci-Fi Space Opera, Boss
+- [Mei-Ling Choy](https://opengame.io/gcd/mei-ling-choy) Occult, Protagonist
+- [Mei-Ling Chua](https://opengame.io/gcd/mei-ling-chua) Cozy Exploration, Companion
+- [Mei-Ling Fong](https://opengame.io/gcd/mei-ling-fong) Fighting, Protagonist
+- [Mei-Ling Ong](https://opengame.io/gcd/mei-ling-ong) Cyberpunk, Elite Enemy
+- [Mei-Ling Tsang](https://opengame.io/gcd/mei-ling-tsang) Cyberpunk, Merchant
+- [Meiling Tsai](https://opengame.io/gcd/meiling-tsai) Cozy Puzzle, Support
+- [Meiling Zhou](https://opengame.io/gcd/meiling-zhou) Action Sports, Protagonist
+- [Melodia Treble](https://opengame.io/gcd/anime-magical-musician-lyra) Platformer Mascot, Support
+- [Merric Breezehill](https://opengame.io/gcd/merric-breezehill) High Fantasy RPG, Support
+- [Mika Velvetpaw](https://opengame.io/gcd/mika-velvetpaw) High Fantasy RPG, Protagonist
+- [Mina Leung](https://opengame.io/gcd/mina-leung) Urban, Protagonist
+- [Minato Endo](https://opengame.io/gcd/hinata-endo) Sports, Companion
+- [Minh Quang Vu](https://opengame.io/gcd/minh-quang-vu) High Fantasy RPG, Rival
+- [Minji Choi](https://opengame.io/gcd/minji-choi) Cozy Life Sim, Merchant
+- [Minseo Kwon](https://opengame.io/gcd/minseo-kwon) Dark Fantasy, Support
+- [Mira Kovalenko, Prism-Pilot](https://opengame.io/gcd/crystal-mecha-pilot-mira) Mecha, Companion
+- [Mira-5 Filigree](https://opengame.io/gcd/mira-5-filigree) Sci-Fi Space Opera, Companion
+- [Miriel Duskrose](https://opengame.io/gcd/miriel-duskrose) High Fantasy RPG, Rival
+- [Miyako Cloudbeak](https://opengame.io/gcd/tengu-oracle-miyako) Dungeon Monster, Support
+- [Mochi Sakurazaka](https://opengame.io/gcd/magical-chef-apprentice-mochi) Platformer Mascot, Support
+- [Morra Hexbone](https://opengame.io/gcd/morra-hexbone) Dungeon Monsters & Bosses, Elite Enemy
+- [Nadia Qurbani](https://opengame.io/gcd/nadia-qurbani) Cyberpunk, Support
+- [Nadia Tadesse](https://opengame.io/gcd/nadia-tadesse) Cyberpunk, Rival
+- [Naomi Kuroda](https://opengame.io/gcd/naomi-kuroda) High Fantasy RPG, Support
+- [Naomi Sterling, Aegis-Pink](https://opengame.io/gcd/cyber-valkyrie-toku-naomi) Tokusatsu, Support
+- [Narek Karapetyan](https://opengame.io/gcd/narek-karapetyan) Cyberpunk, Support
+- [Narine Petrosyan](https://opengame.io/gcd/narine-petrosyan) Dark Fantasy, Protagonist
+- [Natsuki Okamoto](https://opengame.io/gcd/natsuki-okamoto) Fighting, Protagonist
+- [Nayra Yupanqui](https://opengame.io/gcd/nayra-yupanqui) Dark Fantasy, Rival
+- [Neferura Sitamun](https://opengame.io/gcd/neferura-sitamun) Historical Crafting, Merchant
+- [Nerissa Tidebloom](https://opengame.io/gcd/nerissa-tidebloom) High Fantasy RPG, Companion
+- [Ngoc-Lan Do](https://opengame.io/gcd/ngoc-lan-do) Survival Horror, Protagonist
+- [Ngozi Ezeoka](https://opengame.io/gcd/ngozi-ezeoka) Dark Fantasy, Companion
+- [Nia Abebe](https://opengame.io/gcd/nia-abebe) High Fantasy RPG, Protagonist
+- [Niloofar Kazemi](https://opengame.io/gcd/niloofar-kazemi) Dark Fantasy, Companion
+- [Nino Maisuradze](https://opengame.io/gcd/nino-maisuradze) Dark Fantasy, Everyday NPC
+- [Niran Kittisak](https://opengame.io/gcd/niran-kittisak) Cyberpunk, Everyday NPC
+- [Niran Wattana](https://opengame.io/gcd/niran-wattana) High Fantasy RPG, Elite Enemy
+- [Noa Matsuoka](https://opengame.io/gcd/noa-matsuoka) Cyberpunk, Companion
+- [Noor Youssef](https://opengame.io/gcd/noor-youssef) Cyberpunk, Quest Giver
+- [Nour Belkacem](https://opengame.io/gcd/nour-belkacem) Modern Tactical, Companion
+- [Nuka Kuptana](https://opengame.io/gcd/nuka-kuptana) High Fantasy RPG, Support
+- [Nyxara Kael, Maelstrom](https://opengame.io/gcd/storm-empress-villain-nyx) Supervillain, Boss
+- [Oddvar Grimkelsson](https://opengame.io/gcd/oddvar-grimkelsson) Historical Action, Rival
+- [Oliver Kowalski](https://opengame.io/gcd/oliver-kowalski) Cozy Exploration, Rival
+- [Omid Bahrami](https://opengame.io/gcd/omid-bahrami) High Fantasy RPG, Rival
+- [Oriko Swanfold](https://opengame.io/gcd/origami-paladin-oriko) Platformer Mascot, Protagonist
+- [Oskar Bergstrom](https://opengame.io/gcd/oskar-bergstrom) Sci-Fi Space Opera, Mentor
+- [Owen Llewelyn](https://opengame.io/gcd/owen-llewelyn) Travel, Companion
+- [Paloma Rosales](https://opengame.io/gcd/paloma-rosales) Cyberpunk, Merchant
+- [Pemba Sherpa](https://opengame.io/gcd/pemba-sherpa) Cozy Exploration, Everyday NPC
+- [Photini Makrides](https://opengame.io/gcd/photini-makrides) Dark Fantasy, Rival
+- [Pietro Salto](https://opengame.io/gcd/pietro-salto) Cozy Life Sim, Protagonist
+- [Pippa Trevelyan](https://opengame.io/gcd/pippa-trevelyan) High-Seas Adventure, Protagonist
+- [Pippa Turnstile](https://opengame.io/gcd/pippa-turnstile) Narrative Mystery, Quest Giver
+- [Poppy Dewdrop](https://opengame.io/gcd/magical-apprentice-poppy) Platformer Mascot, Protagonist
+- [Pranav Kulkarni](https://opengame.io/gcd/pranav-kulkarni) Sports, Rival
+- [Priya Subramanian](https://opengame.io/gcd/priya-subramanian) High Fantasy RPG, Protagonist
+- [Puck Flickerwing](https://opengame.io/gcd/puck-flickerwing) High Fantasy RPG, Support
+- [Qamar Tidestrider](https://opengame.io/gcd/qamar-tidestrider) Dungeon Monsters & Bosses, Elite Enemy
+- [Qi Lingfeng](https://opengame.io/gcd/qi-lingfeng) Historical Action, Rival
+- [Quoc-Anh Tran](https://opengame.io/gcd/quoc-anh-tran) Fighting, Protagonist
+- [Rafael Nogueira](https://opengame.io/gcd/rafael-nogueira) Cozy Life Sim, Companion
+- [Rajesh Kulkarni](https://opengame.io/gcd/rajesh-kulkarni) Cozy Life Sim, Merchant
+- [Ratri Kusuma](https://opengame.io/gcd/ratri-kusuma) Fighting, Protagonist
+- [Remy Lavelle](https://opengame.io/gcd/remy-lavelle) Cozy Life Sim, Protagonist
+- [Ren Takahashi](https://opengame.io/gcd/ren-takahashi) Cozy Life Sim, Everyday NPC
+- [Renji Fujita](https://opengame.io/gcd/renji-fujita) Fighting, Rival
+- [Renji Kasumi](https://opengame.io/gcd/renji-kasumi) Stealth Action, Rival
+- [Renji Wakabayashi](https://opengame.io/gcd/renji-wakabayashi) Cyberpunk, Protagonist
+- [Renzo Avelar](https://opengame.io/gcd/renzo-avelar) Sci-Fi Space Opera, Rival
+- [Renzo Nakanishi](https://opengame.io/gcd/renzo-nakanishi) Cyberpunk, Protagonist
+- [Rhiannon Pritchard](https://opengame.io/gcd/rhiannon-pritchard) Dark Fantasy, Rival
+- [Rhodonite Geode-Queen](https://opengame.io/gcd/crystal-titan-rhodonite) Dungeon Monster, Boss
+- [Rikuo Higashino](https://opengame.io/gcd/rikuo-higashino) Historical Mystery, Quest Giver
+- [Rina Yamazaki](https://opengame.io/gcd/rina-yamazaki) Motorsport, Companion
+- [Rohan Kapoor](https://opengame.io/gcd/rohan-kapoor) High Fantasy RPG, Companion
+- [Rohan Singh](https://opengame.io/gcd/rohan-singh) Cyberpunk, Boss
+- [Sadie Quintana](https://opengame.io/gcd/sadie-quintana) Western Racing, Rival
+- [Saffi Mossbell](https://opengame.io/gcd/saffi-mossbell) High Fantasy RPG, Companion
+- [Salma Haddad](https://opengame.io/gcd/salma-haddad) High Fantasy RPG, Quest Giver
+- [Samira Mansour](https://opengame.io/gcd/samira-mansour) Occult, Villain
+- [Saruul Khori](https://opengame.io/gcd/saruul-khori) Historical Mysticism, Mentor
+- [Senna Wijaya](https://opengame.io/gcd/senna-wijaya) Urban, Support
+- [Seojun Kang](https://opengame.io/gcd/seojun-kang) High Fantasy RPG, Rival
+- [Seoyeon Kwon](https://opengame.io/gcd/seoyeon-kwon) Sports, Support
+- [Seraphina Valmont](https://opengame.io/gcd/seraphina-valmont) High Fantasy RPG, Protagonist
+- [Seraphis Nebula-Crest](https://opengame.io/gcd/astral-phoenix-knight-celene) Dungeon Monster, Boss
+- [Serena Amethysthorn](https://opengame.io/gcd/serena-amethysthorn) High Fantasy RPG, Rival
+- [Shiori Takahashi](https://opengame.io/gcd/shiori-takahashi) Fighting, Rival
+- [Shirin Tehrani](https://opengame.io/gcd/shirin-tehrani) Dark Fantasy, Companion
+- [Sienna Mendoza, Baro](https://opengame.io/gcd/storm-acrobat-sienna) Superhero, Protagonist
+- [Siew-Lan Lim](https://opengame.io/gcd/siew-lan-lim) Occult, Quest Giver
+- [Silas Pendelton](https://opengame.io/gcd/silas-pendelton) Urban, Everyday NPC
+- [Simone Delacroix](https://opengame.io/gcd/simone-delacroix) Occult, Quest Giver
+- [Siti Liyana](https://opengame.io/gcd/siti-liyana) Cyberpunk, Villain
+- [Somchai Wattana](https://opengame.io/gcd/somchai-wattana) Shop Management, Merchant
+- [Sora Kurosawa](https://opengame.io/gcd/sora-kurosawa) Cyberpunk, Protagonist
+- [Soraia Bento](https://opengame.io/gcd/soraia-bento) Sci-Fi Space Opera, Companion
+- [Soraia Mendes](https://opengame.io/gcd/soraia-mendes) Fighting, Rival
+- [Soraia Palette](https://opengame.io/gcd/anime-magical-painter-soraia) Platformer Mascot, Protagonist
+- [Soraia Vaz](https://opengame.io/gcd/soraia-vaz) Cyberpunk, Rival
+- [Soraya Bahrami](https://opengame.io/gcd/soraya-bahrami) Dark Fantasy, Protagonist
+- [Soren Alder](https://opengame.io/gcd/soren-alder) High Fantasy RPG, Companion
+- [Sovannara Chhim](https://opengame.io/gcd/sovannara-chhim) Dark Fantasy, Support
+- [Strato Breezeweaver](https://opengame.io/gcd/cloud-prince-strato) Platformer Mascot, Rival
+- [Suzume Ashplume](https://opengame.io/gcd/tengu-windsmith-suzume) Dungeon Monster, Rival
+- [Tala Navarro](https://opengame.io/gcd/tala-navarro) Cyberpunk, Support
+- [Tarek Mansour Khalil](https://opengame.io/gcd/tarek-mansour-khalil) Cyberpunk, Elite Enemy
+- [Tarik Yalcin](https://opengame.io/gcd/tarik-yalcin) Dark Fantasy, Rival
+- [Tat-Ming Fung](https://opengame.io/gcd/tat-ming-fung) Horror, Support
+- [Tayo Bamidele](https://opengame.io/gcd/tayo-bamidele) High Fantasy RPG, Companion
+- [Tessa Flanders](https://opengame.io/gcd/tessa-flanders) Sci-Fi Space Opera, Companion
+- [Tessa Szabo](https://opengame.io/gcd/tessa-szabo) Cyberpunk, Support
+- [Tessa Zimmerman](https://opengame.io/gcd/tessa-zimmerman) Cyberpunk, Everyday NPC
+- [Thao-Vy Pham](https://opengame.io/gcd/thao-vy-pham) Survival Horror, Companion
+- [Thiago Leal](https://opengame.io/gcd/thiago-leal) Cyberpunk, Everyday NPC
+- [Toby Craddock](https://opengame.io/gcd/toby-craddock) Steampunk Parkour, Companion
+- [Tockley Chimewell](https://opengame.io/gcd/anime-magical-clock-apprentice-tock) Platformer Mascot, Companion
+- [Tomoe Kurosaka](https://opengame.io/gcd/tomoe-kurosaka) Dark Fantasy, Protagonist
+- [Trix Amberfang](https://opengame.io/gcd/trix-amberfang) Dungeon Monsters & Bosses, Grunt/Mob
+- [Tsuruko Foldwing](https://opengame.io/gcd/origami-hero-tsuru) Platformer Mascot, Protagonist
+- [Unit Hayabusa-X](https://opengame.io/gcd/neon-samurai-mecha-akira) Mecha, Rival
+- [Vahan Melkonyan](https://opengame.io/gcd/vahan-melkonyan) Dark Fantasy, Rival
+- [Valen Sunspire](https://opengame.io/gcd/valen-sunspire) High Fantasy RPG, Elite Enemy
+- [Valentina Luz](https://opengame.io/gcd/valentina-luz) Cyberpunk, Mentor
+- [Valkyra Froststride](https://opengame.io/gcd/valkyra-froststride) Dungeon Monsters & Bosses, Boss
+- [Wei-Chen Lin](https://opengame.io/gcd/wei-chen-lin) Survival Horror, Boss
+- [Weronika Szymanska](https://opengame.io/gcd/weronika-szymanska) Dark Fantasy, Companion
+- [Wren Shih](https://opengame.io/gcd/wren-shih) Urban, Merchant
+- [Wrenna Loomshire](https://opengame.io/gcd/wrenna-loomshire) Cozy Crafting, Companion
+- [Wyatt Holloway](https://opengame.io/gcd/wyatt-holloway) Modern Tactical, Protagonist
+- [Xiaolan Zhao](https://opengame.io/gcd/xiaolan-zhao) High Fantasy RPG, Companion
+- [Xiaoyan Sun](https://opengame.io/gcd/xiaoyan-sun) Sports, Protagonist
+- [Xie Yunzhi](https://opengame.io/gcd/xie-yunzhi) Wuxia, Support
+- [Yangchen Dolma](https://opengame.io/gcd/yangchen-dolma) Dark Fantasy, Protagonist
+- [Yaroslav Kaczmarek](https://opengame.io/gcd/yaroslav-kaczmarek) Dark Fantasy, Support
+- [Yasmin Al-Qadir](https://opengame.io/gcd/yasmin-al-qadir) High Fantasy RPG, Protagonist
+- [Yifan Du](https://opengame.io/gcd/yifan-du) High Fantasy RPG, Companion
+- [Yonas Kebede](https://opengame.io/gcd/yonas-kebede) Urban, Support
+- [Yuki Moonletter](https://opengame.io/gcd/yuki-moonletter) Slice of Life, Everyday NPC
+- [Yuki Ueno](https://opengame.io/gcd/yuki-ueno) Cyberpunk, Rival
+- [Yumi Hasegawa, Crescendo](https://opengame.io/gcd/sonic-diva-mecha-yumi) Superhero, Protagonist
+- [Yuna Choe](https://opengame.io/gcd/yuna-choe) Dark Fantasy, Support
+- [Yuna Park](https://opengame.io/gcd/yuna-park) Cozy Life Sim, Companion
+- [Yuna Shin](https://opengame.io/gcd/yuna-shin) Cyberpunk, Protagonist
+- [Yuzu Citrusbloom](https://opengame.io/gcd/magical-botanist-apprentice-yuzu) Platformer Mascot, Protagonist
+- [Zain Barakat](https://opengame.io/gcd/zain-barakat) High Fantasy RPG, Companion
+- [Zayn Ghazal](https://opengame.io/gcd/zayn-ghazal) Sci-Fi Space Opera, Rival
+- [Zelix Quor](https://opengame.io/gcd/zelix-quor) Sci-Fi Space Opera, Protagonist
+- [Zhenwei Gao](https://opengame.io/gcd/zhenwei-gao) Fighting, Elite Enemy
+- [Zizzi Sparktrap](https://opengame.io/gcd/zizzi-sparktrap) Dungeon Monsters & Bosses, Rival
+- [Zola Mokoena](https://opengame.io/gcd/zola-mokoena) High Fantasy RPG, Protagonist
+
+## Photoreal (181)
+
+- [Ansel Kiln](https://opengame.io/gcd/ansel-kiln) Horror, Scout
+- [Brann Moth](https://opengame.io/gcd/brann-moth) Dark fantasy, Knight
+- [Brin Caliper](https://opengame.io/gcd/brin-caliper) Military fiction, Support
+- [Cato Relay](https://opengame.io/gcd/cato-relay) Military fiction, Support
+- [Daniel Quay](https://opengame.io/gcd/daniel-quay) Cyberpunk, Civilian
+- [Dario Marsh](https://opengame.io/gcd/dario-marsh) Cyberpunk, Civilian
+- [Dex Cinder](https://opengame.io/gcd/dex-cinder) Horror, Scout
+- [Hollis Basin](https://opengame.io/gcd/hollis-basin) Cyberpunk, Civilian
+- [Istra Echo of Caldera](https://opengame.io/gcd/istra-echo-of-caldera) Cyberpunk, Civilian
+- [Istra Echo of Cistern](https://opengame.io/gcd/istra-echo-of-cistern) Cyberpunk, Civilian
+- [Istra Echo of Glasshouse](https://opengame.io/gcd/istra-echo-of-glasshouse) Cyberpunk, Civilian
+- [Istra Echo of Observatory](https://opengame.io/gcd/istra-echo-of-observatory) Cyberpunk, Civilian
+- [Istra Echo of Orchard](https://opengame.io/gcd/istra-echo-of-orchard) Cyberpunk, Civilian
+- [Istra Echo of Quarry](https://opengame.io/gcd/istra-echo-of-quarry) Cyberpunk, Civilian
+- [Istra Echo of Switchyard](https://opengame.io/gcd/istra-echo-of-switchyard) Cyberpunk, Civilian
+- [Istra Echo of Tideland](https://opengame.io/gcd/istra-echo-of-tideland) Cyberpunk, Civilian
+- [Istra Flint of Caldera](https://opengame.io/gcd/istra-flint-of-caldera) Military fiction, Support
+- [Istra Flint of Cistern](https://opengame.io/gcd/istra-flint-of-cistern) Military fiction, Support
+- [Istra Flint of Glasshouse](https://opengame.io/gcd/istra-flint-of-glasshouse) Military fiction, Support
+- [Istra Flint of Observatory](https://opengame.io/gcd/istra-flint-of-observatory) Military fiction, Support
+- [Istra Flint of Orchard](https://opengame.io/gcd/istra-flint-of-orchard) Military fiction, Support
+- [Istra Flint of Quarry](https://opengame.io/gcd/istra-flint-of-quarry) Military fiction, Support
+- [Istra Flint of Switchyard](https://opengame.io/gcd/istra-flint-of-switchyard) Military fiction, Support
+- [Istra Flint of Tideland](https://opengame.io/gcd/istra-flint-of-tideland) Military fiction, Support
+- [Istra Relay of Caldera](https://opengame.io/gcd/istra-relay-of-caldera) Military fiction, Rescue specialist
+- [Istra Relay of Cistern](https://opengame.io/gcd/istra-relay-of-cistern) Military fiction, Rescue specialist
+- [Istra Relay of Observatory](https://opengame.io/gcd/istra-relay-of-observatory) Military fiction, Rescue specialist
+- [Istra Relay of Orchard](https://opengame.io/gcd/istra-relay-of-orchard) Military fiction, Rescue specialist
+- [Istra Relay of Quarry](https://opengame.io/gcd/istra-relay-of-quarry) Military fiction, Rescue specialist
+- [Istra Relay of Switchyard](https://opengame.io/gcd/istra-relay-of-switchyard) Military fiction, Rescue specialist
+- [Istra Relay of Tideland](https://opengame.io/gcd/istra-relay-of-tideland) Military fiction, Rescue specialist
+- [Istra Sable of Caldera](https://opengame.io/gcd/istra-sable-of-caldera) Horror, Scout
+- [Istra Sable of Cistern](https://opengame.io/gcd/istra-sable-of-cistern) Horror, Scout
+- [Istra Sable of Glasshouse](https://opengame.io/gcd/istra-sable-of-glasshouse) Horror, Scout
+- [Istra Sable of Observatory](https://opengame.io/gcd/istra-sable-of-observatory) Horror, Scout
+- [Istra Sable of Orchard](https://opengame.io/gcd/istra-sable-of-orchard) Horror, Scout
+- [Istra Sable of Quarry](https://opengame.io/gcd/istra-sable-of-quarry) Horror, Scout
+- [Istra Sable of Switchyard](https://opengame.io/gcd/istra-sable-of-switchyard) Horror, Scout
+- [Istra Sable of Tideland](https://opengame.io/gcd/istra-sable-of-tideland) Horror, Scout
+- [Ivo Reed](https://opengame.io/gcd/ivo-reed) Horror, Scout
+- [Joss Alloy](https://opengame.io/gcd/joss-alloy) Military fiction, Support
+- [Kellan Bay](https://opengame.io/gcd/kellan-bay) Military fiction, Rescue specialist
+- [Lina Grit](https://opengame.io/gcd/lina-grit) Military fiction, Rescue specialist
+- [Mara Silt](https://opengame.io/gcd/mara-silt) Military fiction, Rescue specialist
+- [Mira Burrow](https://opengame.io/gcd/mira-burrow) Horror, Scout
+- [Miro Lock](https://opengame.io/gcd/miro-lock) Cyberpunk, Civilian
+- [Neri Echo of Caldera](https://opengame.io/gcd/neri-echo-of-caldera) Cyberpunk, Civilian
+- [Neri Echo of Cistern](https://opengame.io/gcd/neri-echo-of-cistern) Cyberpunk, Civilian
+- [Neri Echo of Glasshouse](https://opengame.io/gcd/neri-echo-of-glasshouse) Cyberpunk, Civilian
+- [Neri Echo of Observatory](https://opengame.io/gcd/neri-echo-of-observatory) Cyberpunk, Civilian
+- [Neri Echo of Orchard](https://opengame.io/gcd/neri-echo-of-orchard) Cyberpunk, Civilian
+- [Neri Echo of Quarry](https://opengame.io/gcd/neri-echo-of-quarry) Cyberpunk, Civilian
+- [Neri Echo of Switchyard](https://opengame.io/gcd/neri-echo-of-switchyard) Cyberpunk, Civilian
+- [Neri Echo of Tideland](https://opengame.io/gcd/neri-echo-of-tideland) Cyberpunk, Civilian
+- [Neri Flint of Caldera](https://opengame.io/gcd/neri-flint-of-caldera) Military fiction, Support
+- [Neri Flint of Cistern](https://opengame.io/gcd/neri-flint-of-cistern) Military fiction, Support
+- [Neri Flint of Glasshouse](https://opengame.io/gcd/neri-flint-of-glasshouse) Military fiction, Support
+- [Neri Flint of Observatory](https://opengame.io/gcd/neri-flint-of-observatory) Military fiction, Support
+- [Neri Flint of Orchard](https://opengame.io/gcd/neri-flint-of-orchard) Military fiction, Support
+- [Neri Flint of Quarry](https://opengame.io/gcd/neri-flint-of-quarry) Military fiction, Support
+- [Neri Flint of Switchyard](https://opengame.io/gcd/neri-flint-of-switchyard) Military fiction, Support
+- [Neri Flint of Tideland](https://opengame.io/gcd/neri-flint-of-tideland) Military fiction, Support
+- [Neri Relay of Caldera](https://opengame.io/gcd/neri-relay-of-caldera) Military fiction, Rescue specialist
+- [Neri Relay of Cistern](https://opengame.io/gcd/neri-relay-of-cistern) Military fiction, Rescue specialist
+- [Neri Relay of Glasshouse](https://opengame.io/gcd/neri-relay-of-glasshouse) Military fiction, Rescue specialist
+- [Neri Relay of Observatory](https://opengame.io/gcd/neri-relay-of-observatory) Military fiction, Rescue specialist
+- [Neri Relay of Orchard](https://opengame.io/gcd/neri-relay-of-orchard) Military fiction, Rescue specialist
+- [Neri Relay of Quarry](https://opengame.io/gcd/neri-relay-of-quarry) Military fiction, Rescue specialist
+- [Neri Relay of Switchyard](https://opengame.io/gcd/neri-relay-of-switchyard) Military fiction, Rescue specialist
+- [Neri Relay of Tideland](https://opengame.io/gcd/neri-relay-of-tideland) Military fiction, Rescue specialist
+- [Neri Sable of Caldera](https://opengame.io/gcd/neri-sable-of-caldera) Horror, Scout
+- [Neri Sable of Cistern](https://opengame.io/gcd/neri-sable-of-cistern) Horror, Scout
+- [Neri Sable of Glasshouse](https://opengame.io/gcd/neri-sable-of-glasshouse) Horror, Scout
+- [Neri Sable of Observatory](https://opengame.io/gcd/neri-sable-of-observatory) Horror, Scout
+- [Neri Sable of Orchard](https://opengame.io/gcd/neri-sable-of-orchard) Horror, Scout
+- [Neri Sable of Quarry](https://opengame.io/gcd/neri-sable-of-quarry) Horror, Scout
+- [Neri Sable of Switchyard](https://opengame.io/gcd/neri-sable-of-switchyard) Horror, Scout
+- [Neri Sable of Tideland](https://opengame.io/gcd/neri-sable-of-tideland) Horror, Scout
+- [Nolan Spur](https://opengame.io/gcd/nolan-spur) Military fiction, Rescue specialist
+- [Oda Transit](https://opengame.io/gcd/oda-transit) Cyberpunk, Civilian
+- [Rhea Bracket](https://opengame.io/gcd/rhea-bracket) Military fiction, Rescue specialist
+- [Ruth Oxbow](https://opengame.io/gcd/ruth-oxbow) Cyberpunk, Civilian
+- [Sorel Echo of Caldera](https://opengame.io/gcd/sorel-echo-of-caldera) Cyberpunk, Civilian
+- [Sorel Echo of Cistern](https://opengame.io/gcd/sorel-echo-of-cistern) Cyberpunk, Civilian
+- [Sorel Echo of Glasshouse](https://opengame.io/gcd/sorel-echo-of-glasshouse) Cyberpunk, Civilian
+- [Sorel Echo of Observatory](https://opengame.io/gcd/sorel-echo-of-observatory) Cyberpunk, Civilian
+- [Sorel Echo of Orchard](https://opengame.io/gcd/sorel-echo-of-orchard) Cyberpunk, Civilian
+- [Sorel Echo of Quarry](https://opengame.io/gcd/sorel-echo-of-quarry) Cyberpunk, Civilian
+- [Sorel Echo of Switchyard](https://opengame.io/gcd/sorel-echo-of-switchyard) Cyberpunk, Civilian
+- [Sorel Echo of Tideland](https://opengame.io/gcd/sorel-echo-of-tideland) Cyberpunk, Civilian
+- [Sorel Flint of Caldera](https://opengame.io/gcd/sorel-flint-of-caldera) Military fiction, Support
+- [Sorel Flint of Cistern](https://opengame.io/gcd/sorel-flint-of-cistern) Military fiction, Support
+- [Sorel Flint of Glasshouse](https://opengame.io/gcd/sorel-flint-of-glasshouse) Military fiction, Support
+- [Sorel Flint of Observatory](https://opengame.io/gcd/sorel-flint-of-observatory) Military fiction, Support
+- [Sorel Flint of Orchard](https://opengame.io/gcd/sorel-flint-of-orchard) Military fiction, Support
+- [Sorel Flint of Quarry](https://opengame.io/gcd/sorel-flint-of-quarry) Military fiction, Support
+- [Sorel Flint of Switchyard](https://opengame.io/gcd/sorel-flint-of-switchyard) Military fiction, Support
+- [Sorel Flint of Tideland](https://opengame.io/gcd/sorel-flint-of-tideland) Military fiction, Support
+- [Sorel Relay of Caldera](https://opengame.io/gcd/sorel-relay-of-caldera) Military fiction, Rescue specialist
+- [Sorel Relay of Cistern](https://opengame.io/gcd/sorel-relay-of-cistern) Military fiction, Rescue specialist
+- [Sorel Relay of Glasshouse](https://opengame.io/gcd/sorel-relay-of-glasshouse) Military fiction, Rescue specialist
+- [Sorel Relay of Observatory](https://opengame.io/gcd/sorel-relay-of-observatory) Military fiction, Rescue specialist
+- [Sorel Relay of Orchard](https://opengame.io/gcd/sorel-relay-of-orchard) Military fiction, Rescue specialist
+- [Sorel Relay of Quarry](https://opengame.io/gcd/sorel-relay-of-quarry) Military fiction, Rescue specialist
+- [Sorel Relay of Switchyard](https://opengame.io/gcd/sorel-relay-of-switchyard) Military fiction, Rescue specialist
+- [Sorel Relay of Tideland](https://opengame.io/gcd/sorel-relay-of-tideland) Military fiction, Rescue specialist
+- [Sorel Sable of Caldera](https://opengame.io/gcd/sorel-sable-of-caldera) Horror, Scout
+- [Sorel Sable of Cistern](https://opengame.io/gcd/sorel-sable-of-cistern) Horror, Scout
+- [Sorel Sable of Glasshouse](https://opengame.io/gcd/sorel-sable-of-glasshouse) Horror, Scout
+- [Sorel Sable of Observatory](https://opengame.io/gcd/sorel-sable-of-observatory) Horror, Scout
+- [Sorel Sable of Orchard](https://opengame.io/gcd/sorel-sable-of-orchard) Horror, Scout
+- [Sorel Sable of Quarry](https://opengame.io/gcd/sorel-sable-of-quarry) Horror, Scout
+- [Sorel Sable of Switchyard](https://opengame.io/gcd/sorel-sable-of-switchyard) Horror, Scout
+- [Sorel Sable of Tideland](https://opengame.io/gcd/sorel-sable-of-tideland) Horror, Scout
+- [Teo Mantle](https://opengame.io/gcd/teo-mantle) Military fiction, Support
+- [Tovan Echo of Caldera](https://opengame.io/gcd/tovan-echo-of-caldera) Cyberpunk, Civilian
+- [Tovan Echo of Cistern](https://opengame.io/gcd/tovan-echo-of-cistern) Cyberpunk, Civilian
+- [Tovan Echo of Glasshouse](https://opengame.io/gcd/tovan-echo-of-glasshouse) Cyberpunk, Civilian
+- [Tovan Echo of Observatory](https://opengame.io/gcd/tovan-echo-of-observatory) Cyberpunk, Civilian
+- [Tovan Echo of Orchard](https://opengame.io/gcd/tovan-echo-of-orchard) Cyberpunk, Civilian
+- [Tovan Echo of Quarry](https://opengame.io/gcd/tovan-echo-of-quarry) Cyberpunk, Civilian
+- [Tovan Echo of Switchyard](https://opengame.io/gcd/tovan-echo-of-switchyard) Cyberpunk, Civilian
+- [Tovan Echo of Tideland](https://opengame.io/gcd/tovan-echo-of-tideland) Cyberpunk, Civilian
+- [Tovan Flint of Caldera](https://opengame.io/gcd/tovan-flint-of-caldera) Military fiction, Support
+- [Tovan Flint of Cistern](https://opengame.io/gcd/tovan-flint-of-cistern) Military fiction, Support
+- [Tovan Flint of Glasshouse](https://opengame.io/gcd/tovan-flint-of-glasshouse) Military fiction, Support
+- [Tovan Flint of Observatory](https://opengame.io/gcd/tovan-flint-of-observatory) Military fiction, Support
+- [Tovan Flint of Orchard](https://opengame.io/gcd/tovan-flint-of-orchard) Military fiction, Support
+- [Tovan Flint of Quarry](https://opengame.io/gcd/tovan-flint-of-quarry) Military fiction, Support
+- [Tovan Flint of Switchyard](https://opengame.io/gcd/tovan-flint-of-switchyard) Military fiction, Support
+- [Tovan Flint of Tideland](https://opengame.io/gcd/tovan-flint-of-tideland) Military fiction, Support
+- [Tovan Relay of Caldera](https://opengame.io/gcd/tovan-relay-of-caldera) Military fiction, Rescue specialist
+- [Tovan Relay of Cistern](https://opengame.io/gcd/tovan-relay-of-cistern) Military fiction, Rescue specialist
+- [Tovan Relay of Glasshouse](https://opengame.io/gcd/tovan-relay-of-glasshouse) Military fiction, Rescue specialist
+- [Tovan Relay of Observatory](https://opengame.io/gcd/tovan-relay-of-observatory) Military fiction, Rescue specialist
+- [Tovan Relay of Orchard](https://opengame.io/gcd/tovan-relay-of-orchard) Military fiction, Rescue specialist
+- [Tovan Relay of Quarry](https://opengame.io/gcd/tovan-relay-of-quarry) Military fiction, Rescue specialist
+- [Tovan Relay of Switchyard](https://opengame.io/gcd/tovan-relay-of-switchyard) Military fiction, Rescue specialist
+- [Tovan Relay of Tideland](https://opengame.io/gcd/tovan-relay-of-tideland) Military fiction, Rescue specialist
+- [Tovan Sable of Caldera](https://opengame.io/gcd/tovan-sable-of-caldera) Horror, Scout
+- [Tovan Sable of Cistern](https://opengame.io/gcd/tovan-sable-of-cistern) Horror, Scout
+- [Tovan Sable of Glasshouse](https://opengame.io/gcd/tovan-sable-of-glasshouse) Horror, Scout
+- [Tovan Sable of Observatory](https://opengame.io/gcd/tovan-sable-of-observatory) Horror, Scout
+- [Tovan Sable of Orchard](https://opengame.io/gcd/tovan-sable-of-orchard) Horror, Scout
+- [Tovan Sable of Quarry](https://opengame.io/gcd/tovan-sable-of-quarry) Horror, Scout
+- [Tovan Sable of Switchyard](https://opengame.io/gcd/tovan-sable-of-switchyard) Horror, Scout
+- [Tovan Sable of Tideland](https://opengame.io/gcd/tovan-sable-of-tideland) Horror, Scout
+- [Tressa Pin](https://opengame.io/gcd/tressa-pin) Military fiction, Rescue specialist
+- [Venn Echo of Caldera](https://opengame.io/gcd/venn-echo-of-caldera) Cyberpunk, Civilian
+- [Venn Echo of Cistern](https://opengame.io/gcd/venn-echo-of-cistern) Cyberpunk, Civilian
+- [Venn Echo of Glasshouse](https://opengame.io/gcd/venn-echo-of-glasshouse) Cyberpunk, Civilian
+- [Venn Echo of Observatory](https://opengame.io/gcd/venn-echo-of-observatory) Cyberpunk, Civilian
+- [Venn Echo of Orchard](https://opengame.io/gcd/venn-echo-of-orchard) Cyberpunk, Civilian
+- [Venn Echo of Quarry](https://opengame.io/gcd/venn-echo-of-quarry) Cyberpunk, Civilian
+- [Venn Echo of Switchyard](https://opengame.io/gcd/venn-echo-of-switchyard) Cyberpunk, Civilian
+- [Venn Echo of Tideland](https://opengame.io/gcd/venn-echo-of-tideland) Cyberpunk, Civilian
+- [Venn Flint of Caldera](https://opengame.io/gcd/venn-flint-of-caldera) Military fiction, Support
+- [Venn Flint of Cistern](https://opengame.io/gcd/venn-flint-of-cistern) Military fiction, Support
+- [Venn Flint of Glasshouse](https://opengame.io/gcd/venn-flint-of-glasshouse) Military fiction, Support
+- [Venn Flint of Observatory](https://opengame.io/gcd/venn-flint-of-observatory) Military fiction, Support
+- [Venn Flint of Orchard](https://opengame.io/gcd/venn-flint-of-orchard) Military fiction, Support
+- [Venn Flint of Quarry](https://opengame.io/gcd/venn-flint-of-quarry) Military fiction, Support
+- [Venn Flint of Switchyard](https://opengame.io/gcd/venn-flint-of-switchyard) Military fiction, Support
+- [Venn Flint of Tideland](https://opengame.io/gcd/venn-flint-of-tideland) Military fiction, Support
+- [Venn Relay of Caldera](https://opengame.io/gcd/venn-relay-of-caldera) Military fiction, Rescue specialist
+- [Venn Relay of Cistern](https://opengame.io/gcd/venn-relay-of-cistern) Military fiction, Rescue specialist
+- [Venn Relay of Glasshouse](https://opengame.io/gcd/venn-relay-of-glasshouse) Military fiction, Rescue specialist
+- [Venn Relay of Observatory](https://opengame.io/gcd/venn-relay-of-observatory) Military fiction, Rescue specialist
+- [Venn Relay of Orchard](https://opengame.io/gcd/venn-relay-of-orchard) Military fiction, Rescue specialist
+- [Venn Relay of Quarry](https://opengame.io/gcd/venn-relay-of-quarry) Military fiction, Rescue specialist
+- [Venn Relay of Switchyard](https://opengame.io/gcd/venn-relay-of-switchyard) Military fiction, Rescue specialist
+- [Venn Relay of Tideland](https://opengame.io/gcd/venn-relay-of-tideland) Military fiction, Rescue specialist
+- [Venn Sable of Caldera](https://opengame.io/gcd/venn-sable-of-caldera) Horror, Scout
+- [Venn Sable of Cistern](https://opengame.io/gcd/venn-sable-of-cistern) Horror, Scout
+- [Venn Sable of Glasshouse](https://opengame.io/gcd/venn-sable-of-glasshouse) Horror, Scout
+- [Venn Sable of Observatory](https://opengame.io/gcd/venn-sable-of-observatory) Horror, Scout
+- [Venn Sable of Orchard](https://opengame.io/gcd/venn-sable-of-orchard) Horror, Scout
+- [Venn Sable of Quarry](https://opengame.io/gcd/venn-sable-of-quarry) Horror, Scout
+- [Venn Sable of Switchyard](https://opengame.io/gcd/venn-sable-of-switchyard) Horror, Scout
+- [Venn Sable of Tideland](https://opengame.io/gcd/venn-sable-of-tideland) Horror, Scout
+- [Yara Cinder](https://opengame.io/gcd/yara-cinder) Cyberpunk, Civilian
+
+## Hand-Painted Stylized PBR (175)
+
+- [Abena Owusu](https://opengame.io/gcd/abena-owusu) High Fantasy RPG, Support
+- [Akane Tusk-Breaker](https://opengame.io/gcd/oni-duelist-akane) Dungeon Monster, Rival
+- [Akosua Appiah](https://opengame.io/gcd/akosua-appiah) Urban, Mentor
+- [Altantsetseg Batbayar](https://opengame.io/gcd/altantsetseg-batbayar) Fighting, Companion
+- [Amaya Silang](https://opengame.io/gcd/amaya-silang) High Fantasy RPG, Quest Giver
+- [Anahit Vardanyan](https://opengame.io/gcd/anahit-vardanyan) Dark Fantasy, Boss
+- [Anja Lindner](https://opengame.io/gcd/anja-lindner) Sports, Support
+- [Anneliese Vanderberg](https://opengame.io/gcd/anneliese-vanderberg) Cozy Life Sim, Quest Giver
+- [Aurelion Dawnstride](https://opengame.io/gcd/aurelion-dawnstride) High Fantasy RPG, Companion
+- [Balthazar Brimhorn](https://opengame.io/gcd/balthazar-brimhorn) High Fantasy RPG, Merchant
+- [Bao Xiong](https://opengame.io/gcd/bao-xiong) Cyberpunk, Merchant
+- [Barnabas Finchley](https://opengame.io/gcd/barnabas-finchley) Cozy Life Sim, Mentor
+- [Barney Turnipseed](https://opengame.io/gcd/barney-turnipseed) High Fantasy RPG, Quest Giver
+- [Batzorig Enkhbat](https://opengame.io/gcd/batzorig-enkhbat) Science, Mentor
+- [Beatriz Figueroa](https://opengame.io/gcd/beatriz-figueroa) Sci-Fi Space Opera, Quest Giver
+- [Benedito Santana](https://opengame.io/gcd/benedito-santana) Fighting, Mentor
+- [Bhima Patel](https://opengame.io/gcd/bhima-patel) High Fantasy RPG, Boss
+- [Bianca Gritti](https://opengame.io/gcd/bianca-gritti) Renaissance Scholarship, Everyday NPC
+- [Bikram Chanda](https://opengame.io/gcd/bikram-chanda) Sci-Fi Space Opera, Elite Enemy
+- [Bogdana Kravchuk](https://opengame.io/gcd/bogdana-kravchuk) Dark Fantasy, Everyday NPC
+- [Boon-Huat Tan](https://opengame.io/gcd/boon-huat-tan) Survival Horror, Merchant
+- [Briarbark Rootstride](https://opengame.io/gcd/briarbark-rootstride) Dungeon Monsters & Bosses, Mentor
+- [Brigid Kavanagh](https://opengame.io/gcd/brigid-kavanagh) High Fantasy RPG, Mentor
+- [Bruno Bernasconi](https://opengame.io/gcd/bruno-bernasconi) Slice of Life, Merchant
+- [Budi Santoso](https://opengame.io/gcd/budi-santoso) Cozy Exploration, Everyday NPC
+- [Caleb Stringwell](https://opengame.io/gcd/caleb-stringwell) Musical Adventure, Mentor
+- [Camila Restrepo](https://opengame.io/gcd/camila-restrepo) Shop Management, Rival
+- [Catalina Fuentes](https://opengame.io/gcd/catalina-fuentes) Post-Apocalyptic, Merchant
+- [Cevra Vorn](https://opengame.io/gcd/cevra-vorn) Sci-Fi Space Opera, Quest Giver
+- [Charis Loizou](https://opengame.io/gcd/charis-loizou) Dark Fantasy, Quest Giver
+- [Chiamaka Obi](https://opengame.io/gcd/chiamaka-obi) Dark Fantasy, Mentor
+- [Cinder-Hoot Flicker](https://opengame.io/gcd/handpainted-lantern-owl-vesper) Platformer Mascot, Mentor
+- [Cindra Yelm](https://opengame.io/gcd/cindra-yelm) Sci-Fi Space Opera, Merchant
+- [Clara Buhler](https://opengame.io/gcd/clara-buhler) Occult, Support
+- [Cormac Donovan](https://opengame.io/gcd/cormac-donovan) Beat-em-up, Elite Enemy
+- [Costas Vlahos](https://opengame.io/gcd/costas-vlahos) High Fantasy RPG, Quest Giver
+- [Dalia Antoun](https://opengame.io/gcd/dalia-antoun) High Fantasy RPG, Support
+- [Dara Sovan](https://opengame.io/gcd/dara-sovan) High Fantasy RPG, Companion
+- [Declan Fogarty](https://opengame.io/gcd/declan-fogarty) Sports, Everyday NPC
+- [Delia Quirino](https://opengame.io/gcd/delia-quirino) Cyberpunk, Everyday NPC
+- [Delphine Boudreaux](https://opengame.io/gcd/delphine-boudreaux) Dark Fantasy, Protagonist
+- [Desmond Hylton](https://opengame.io/gcd/desmond-hylton) Urban, Merchant
+- [Desta Alemayehu](https://opengame.io/gcd/desta-alemayehu) Dark Fantasy, Merchant
+- [Diego Giraldo](https://opengame.io/gcd/diego-giraldo) Urban, Companion
+- [Donato Trevino](https://opengame.io/gcd/donato-trevino) Pro-Wrestling, Mentor
+- [Dralok Senn](https://opengame.io/gcd/dralok-senn) Sci-Fi Space Opera, Mentor
+- [Duc-Minh Tran](https://opengame.io/gcd/duc-minh-tran) Post-Apocalyptic, Merchant
+- [Eleni Christodoulou](https://opengame.io/gcd/eleni-christodoulou) Urban, Merchant
+- [Esme Jourdain](https://opengame.io/gcd/esme-jourdain) Sci-Fi Space Opera, Mentor
+- [Faeriel Blossomloom](https://opengame.io/gcd/faeriel-blossomloom) High Fantasy RPG, Merchant
+- [Fanta Kouyate](https://opengame.io/gcd/fanta-kouyate) Historical RPG, Companion
+- [Farah Jafari](https://opengame.io/gcd/farah-jafari) High Fantasy RPG, Merchant
+- [Farid Razak](https://opengame.io/gcd/farid-razak) Urban, Merchant
+- [Fidget Soothorn](https://opengame.io/gcd/horned-imp-fidget) Platformer Mascot, Rival
+- [Fiona Morelcap](https://opengame.io/gcd/fiona-morelcap) High Fantasy RPG, Support
+- [Gabor Farkas](https://opengame.io/gcd/gabor-farkas) Cozy Life Sim, Everyday NPC
+- [Gaspard Thibault](https://opengame.io/gcd/gaspard-thibault) Dark Fantasy, Rival
+- [Gavin Whitaker](https://opengame.io/gcd/gavin-whitaker) Sports, Mentor
+- [Gideon Hawthorne](https://opengame.io/gcd/gideon-hawthorne) Sci-Fi Space Opera, Mentor
+- [Gobby Brassbell](https://opengame.io/gcd/handpainted-imp-bellhop-gobby) Platformer Mascot, Everyday NPC
+- [Greta Rubyforge](https://opengame.io/gcd/greta-rubyforge) High Fantasy RPG, Merchant
+- [Grok Ironmaw](https://opengame.io/gcd/grok-ironmaw) Dungeon Monsters & Bosses, Elite Enemy
+- [Gunnar Skallagrim](https://opengame.io/gcd/gunnar-skallagrim) Dark Fantasy, Mentor
+- [Hallow-Mae Thistle](https://opengame.io/gcd/cursed-scarecrow-vesperhay) Dungeon Monster, Elite Enemy
+- [Halvard Skjold](https://opengame.io/gcd/halvard-skjold) High Fantasy RPG, Boss
+- [Hendrik Visser](https://opengame.io/gcd/hendrik-visser) Modern Crime, Support
+- [Henrique Almeida](https://opengame.io/gcd/henrique-almeida) Modern Tactical, Everyday NPC
+- [Henuttawy Baketamun](https://opengame.io/gcd/henuttawy-baketamun) Historical Trade RPG, Merchant
+- [Ifeoma Eze](https://opengame.io/gcd/ifeoma-eze) High Fantasy RPG, Quest Giver
+- [Imani Efiong](https://opengame.io/gcd/imani-efiong) Sci-Fi Space Opera, Merchant
+- [Ines Cabrera](https://opengame.io/gcd/ines-cabrera) Sci-Fi Space Opera, Mentor
+- [Inti Chambi](https://opengame.io/gcd/inti-chambi) Cozy Life Sim, Mentor
+- [Iris Raincatcher](https://opengame.io/gcd/handpainted-cloud-alchemist-iris) Platformer Mascot, Support
+- [Iskandar Halim](https://opengame.io/gcd/iskandar-halim) Horror, Rival
+- [Istvan Balogh](https://opengame.io/gcd/istvan-balogh) Dark Fantasy, Mentor
+- [Jasper Holloway](https://opengame.io/gcd/jasper-holloway) Cozy Life Sim, Quest Giver
+- [Joaquin Cisneros](https://opengame.io/gcd/joaquin-cisneros) Mystery, Support
+- [Juma Odhiambo](https://opengame.io/gcd/juma-odhiambo) Cozy Exploration, Merchant
+- [Kaelen Ostrov](https://opengame.io/gcd/kaelen-ostrov) Dark Fantasy, Grunt/Mob
+- [Karasuma Forgebeak](https://opengame.io/gcd/tengu-bladesmith-karasuma) Dungeon Monster, Elite Enemy
+- [Katrin Gruber](https://opengame.io/gcd/katrin-gruber) Modern Tactical, Mentor
+- [Kheper-Set Dunewarden](https://opengame.io/gcd/jackal-guardian-anpu) Dungeon Monster, Elite Enemy
+- [Klara Dziedzic](https://opengame.io/gcd/klara-dziedzic) Sci-Fi Space Opera, Protagonist
+- [Kofi Quaye](https://opengame.io/gcd/kofi-quaye) Cyberpunk, Everyday NPC
+- [Kotoe Kitagawa](https://opengame.io/gcd/kotoe-kitagawa) Historical Art, Quest Giver
+- [Kwame Ibe](https://opengame.io/gcd/kwame-ibe) Sci-Fi Space Opera, Companion
+- [Kwame Owusu](https://opengame.io/gcd/kwame-owusu) Medical Drama, Everyday NPC
+- [Leila Hashemi](https://opengame.io/gcd/leila-hashemi) Sci-Fi Space Opera, Protagonist
+- [Linnea Bogaert](https://opengame.io/gcd/linnea-bogaert) Occult, Merchant
+- [Loretta McClure](https://opengame.io/gcd/loretta-mcclure) Occult, Mentor
+- [Lukas Gruber](https://opengame.io/gcd/lukas-gruber) Mystery, Quest Giver
+- [Malik Ghanim](https://opengame.io/gcd/malik-ghanim) Sci-Fi Space Opera, Rival
+- [Maren Dahl](https://opengame.io/gcd/maren-dahl) Beat-em-up, Boss
+- [Maren Eide](https://opengame.io/gcd/maren-eide) Outdoor, Support
+- [Maren Halstead](https://opengame.io/gcd/maren-halstead) Naval Mystery, Quest Giver
+- [Marisol Pimentel](https://opengame.io/gcd/marisol-pimentel) Cyberpunk, Quest Giver
+- [Marrow-Bride Sepulchra](https://opengame.io/gcd/bone-golem-marrow) Dungeon Monster, Elite Enemy
+- [Milo Halloway](https://opengame.io/gcd/milo-halloway) Sci-Fi Space Opera, Companion
+- [Mira Popescu](https://opengame.io/gcd/mira-popescu) Modern Crime, Companion
+- [Mirex Gosh](https://opengame.io/gcd/mirex-gosh) Sci-Fi Space Opera, Support
+- [Morel Sporestep](https://opengame.io/gcd/handpainted-mushroom-bard-morel) Platformer Mascot, Support
+- [Morgane LeGac](https://opengame.io/gcd/morgane-legac) Urban, Companion
+- [Musa Sankara](https://opengame.io/gcd/musa-sankara) High Fantasy RPG, Mentor
+- [Narumon Chanthaboon](https://opengame.io/gcd/narumon-chanthaboon) Fighting, Mentor
+- [Nerea Zubizarreta](https://opengame.io/gcd/nerea-zubizarreta) Dark Fantasy, Support
+- [Nikolai Ivanov](https://opengame.io/gcd/nikolai-ivanov) Sci-Fi Space Opera, Support
+- [Nikos Papadakis](https://opengame.io/gcd/nikos-papadakis) Coastal, Mentor
+- [Nino Kapanadze](https://opengame.io/gcd/nino-kapanadze) Sports, Boss
+- [Noemi Quezada](https://opengame.io/gcd/noemi-quezada) Cyberpunk, Villain
+- [Nora Emberhearth](https://opengame.io/gcd/nora-emberhearth) Whimsical Exploration, Protagonist
+- [Opal Brasslens](https://opengame.io/gcd/opal-brasslens) Whimsical Exploration, Mentor
+- [Orlaith Skarn](https://opengame.io/gcd/orlaith-skarn) Dark Fantasy, Mentor
+- [Orsolya Farkas](https://opengame.io/gcd/orsolya-farkas) Dark Fantasy, Elite Enemy
+- [Oswald Grimmond](https://opengame.io/gcd/oswald-grimmond) High Fantasy RPG, Quest Giver
+- [Ousmane Ndiaye](https://opengame.io/gcd/ousmane-ndiaye) Heist, Mentor
+- [Oyuna Batbayar](https://opengame.io/gcd/oyuna-batbayar) Crafting Sim, Support
+- [Ozgur Aydin](https://opengame.io/gcd/ozgur-aydin) Dark Fantasy, Everyday NPC
+- [Patchy Strawbreeze](https://opengame.io/gcd/handpainted-scarecrow-kid-pip) Platformer Mascot, Companion
+- [Philemon Clough](https://opengame.io/gcd/philemon-clough) Gothic Horror, Merchant
+- [Pipkin Lutehorn](https://opengame.io/gcd/handpainted-goblin-bard-snaggle) Platformer Mascot, Companion
+- [Priya Deshmukh](https://opengame.io/gcd/priya-deshmukh) Cozy Life Sim, Support
+- [Qorath Belm](https://opengame.io/gcd/qorath-belm) Sci-Fi Space Opera, Mentor
+- [Quinn Fennell](https://opengame.io/gcd/quinn-fennell) Sci-Fi Space Opera, Companion
+- [Rafael Mendes](https://opengame.io/gcd/rafael-mendes) Cozy Life Sim, Everyday NPC
+- [Rafael Teixeira](https://opengame.io/gcd/rafael-teixeira) Post-Apocalyptic, Merchant
+- [Ramiro Jarquin](https://opengame.io/gcd/ramiro-jarquin) Urban, Merchant
+- [Remy Fontenot](https://opengame.io/gcd/remy-fontenot) Dark Fantasy, Mentor
+- [Renata Cavalcanti](https://opengame.io/gcd/renata-cavalcanti) Post-Apocalyptic, Merchant
+- [Renee Cloutier](https://opengame.io/gcd/renee-cloutier) Sci-Fi Space Opera, Rival
+- [Rohan Chavan](https://opengame.io/gcd/rohan-chavan) Sci-Fi Space Opera, Everyday NPC
+- [Rohan Iyer](https://opengame.io/gcd/rohan-iyer) Sci-Fi Space Opera, Everyday NPC
+- [Rowan Deschamps](https://opengame.io/gcd/rowan-deschamps) Cozy Exploration, Companion
+- [Rowan Talahytewa](https://opengame.io/gcd/rowan-talahytewa) Occult, Support
+- [Rowanbell Willowisp](https://opengame.io/gcd/rowanbell-willowisp) High Fantasy RPG, Quest Giver
+- [Seulgi Cho](https://opengame.io/gcd/seulgi-cho) High Fantasy RPG, Companion
+- [Severin Quintero](https://opengame.io/gcd/severin-quintero) Cozy Life Sim, Support
+- [Sibusiso Khumalo](https://opengame.io/gcd/sibusiso-khumalo) Post-Apocalyptic, Mentor
+- [Snicket Fizzwick](https://opengame.io/gcd/imp-alchemist-sneeze) Platformer Mascot, Villain
+- [Solange Bellegarde](https://opengame.io/gcd/solange-bellegarde) Gothic Horror, Support
+- [Solveig Bakke](https://opengame.io/gcd/solveig-bakke) Cozy Exploration, Mentor
+- [Soraya Karamanlis](https://opengame.io/gcd/soraya-karamanlis) Urban, Rival
+- [Sorenne Guennec](https://opengame.io/gcd/sorenne-guennec) Occult, Everyday NPC
+- [Sorrak Thim](https://opengame.io/gcd/sorrak-thim) Sci-Fi Space Opera, Merchant
+- [Sushmita Banerjee](https://opengame.io/gcd/sushmita-banerjee) Occult, Boss
+- [Sylvie Marchand](https://opengame.io/gcd/sylvie-marchand) Cozy Life Sim, Everyday NPC
+- [Taina Marajo](https://opengame.io/gcd/taina-marajo) High Fantasy RPG, Companion
+- [Takeshi Yamaguchi](https://opengame.io/gcd/takeshi-yamaguchi) High Fantasy RPG, Boss
+- [Tala Bautista](https://opengame.io/gcd/tala-bautista) Cozy Exploration, Protagonist
+- [Talia Johansson](https://opengame.io/gcd/talia-johansson) Sci-Fi Space Opera, Quest Giver
+- [Tamsin Waverly](https://opengame.io/gcd/tamsin-waverly) High Fantasy RPG, Companion
+- [Tane Rangi](https://opengame.io/gcd/tane-rangi) High Fantasy RPG, Mentor
+- [Tatevik Hovhannisyan](https://opengame.io/gcd/tatevik-hovhannisyan) Urban, Companion
+- [Tessa Calloway](https://opengame.io/gcd/tessa-calloway) Sci-Fi Space Opera, Companion
+- [Thao Vu](https://opengame.io/gcd/thao-vu) Cyberpunk, Merchant
+- [Tobias Alvarez](https://opengame.io/gcd/tobias-alvarez) Cozy Life Sim, Companion
+- [Toby Engstrom](https://opengame.io/gcd/toby-engstrom) Urban, Merchant
+- [Toma Paperflame](https://opengame.io/gcd/handpainted-lantern-fox-toma) Platformer Mascot, Support
+- [Tomek Wisniewski](https://opengame.io/gcd/tomek-wisniewski) Slice of Life, Everyday NPC
+- [Urpi Ccahuana](https://opengame.io/gcd/urpi-ccahuana) High Fantasy RPG, Mentor
+- [Valeria Acosta](https://opengame.io/gcd/valeria-acosta) Horror, Mentor
+- [Vartan Sarkisian](https://opengame.io/gcd/vartan-sarkisian) Urban, Mentor
+- [Vasco Ferreira](https://opengame.io/gcd/vasco-ferreira) Cozy Exploration, Merchant
+- [Viktor Volkov](https://opengame.io/gcd/viktor-volkov) Cyberpunk, Mentor
+- [Xochitl Amantlan](https://opengame.io/gcd/xochitl-amantlan) Historical Slice-of-Life, Support
+- [Yan Feiyan](https://opengame.io/gcd/yan-feiyan) Historical Adventure, Companion
+- [Yohannes Kebede](https://opengame.io/gcd/yohannes-kebede) Dark Fantasy, Companion
+- [Youssef Idrissi](https://opengame.io/gcd/youssef-idrissi) Dark Fantasy, Mentor
+- [Yueling Su](https://opengame.io/gcd/yueling-su) High Fantasy RPG, Quest Giver
+- [Yuen-Kei Tam](https://opengame.io/gcd/yuen-kei-tam) Fighting, Mentor
+- [Yvette Marchand](https://opengame.io/gcd/yvette-marchand) Occult, Quest Giver
+- [Zanele Dlamini](https://opengame.io/gcd/zanele-dlamini) Post-Apocalyptic, Everyday NPC
+- [Zephyra Nimbus](https://opengame.io/gcd/cloud-shepherd-zephyra) Platformer Mascot, Support
+- [Zibble Cinderfoot](https://opengame.io/gcd/horned-imp-zibble) Platformer Mascot, Rival
+- [Zofia Pasternak](https://opengame.io/gcd/zofia-pasternak) Cyberpunk, Mentor
+- [Zurab Lomidze](https://opengame.io/gcd/zurab-lomidze) Fighting, Companion
+
+## Anime (145)
+
+- [Istra Coral of Caldera](https://opengame.io/gcd/istra-coral-of-caldera) Life sim, Support
+- [Istra Coral of Cistern](https://opengame.io/gcd/istra-coral-of-cistern) Life sim, Support
+- [Istra Coral of Glasshouse](https://opengame.io/gcd/istra-coral-of-glasshouse) Life sim, Support
+- [Istra Coral of Observatory](https://opengame.io/gcd/istra-coral-of-observatory) Life sim, Support
+- [Istra Coral of Orchard](https://opengame.io/gcd/istra-coral-of-orchard) Life sim, Support
+- [Istra Coral of Quarry](https://opengame.io/gcd/istra-coral-of-quarry) Life sim, Support
+- [Istra Coral of Switchyard](https://opengame.io/gcd/istra-coral-of-switchyard) Life sim, Support
+- [Istra Coral of Tideland](https://opengame.io/gcd/istra-coral-of-tideland) Life sim, Support
+- [Istra Ember of Caldera](https://opengame.io/gcd/istra-ember-of-caldera) Adventure, Hero
+- [Istra Ember of Cistern](https://opengame.io/gcd/istra-ember-of-cistern) Adventure, Hero
+- [Istra Ember of Glasshouse](https://opengame.io/gcd/istra-ember-of-glasshouse) Adventure, Hero
+- [Istra Ember of Observatory](https://opengame.io/gcd/istra-ember-of-observatory) Adventure, Hero
+- [Istra Ember of Orchard](https://opengame.io/gcd/istra-ember-of-orchard) Adventure, Hero
+- [Istra Ember of Quarry](https://opengame.io/gcd/istra-ember-of-quarry) Adventure, Hero
+- [Istra Ember of Switchyard](https://opengame.io/gcd/istra-ember-of-switchyard) Adventure, Hero
+- [Istra Ember of Tideland](https://opengame.io/gcd/istra-ember-of-tideland) Adventure, Hero
+- [Istra Kite of Cistern](https://opengame.io/gcd/istra-kite-of-cistern) Adventure, Hero
+- [Istra Kite of Glasshouse](https://opengame.io/gcd/istra-kite-of-glasshouse) Adventure, Hero
+- [Istra Kite of Observatory](https://opengame.io/gcd/istra-kite-of-observatory) Adventure, Hero
+- [Istra Kite of Orchard](https://opengame.io/gcd/istra-kite-of-orchard) Adventure, Hero
+- [Istra Kite of Switchyard](https://opengame.io/gcd/istra-kite-of-switchyard) Adventure, Hero
+- [Istra Kite of Tideland](https://opengame.io/gcd/istra-kite-of-tideland) Adventure, Hero
+- [Istra Rook of Caldera](https://opengame.io/gcd/istra-rook-of-caldera) Cyberpunk, Antagonist
+- [Istra Rook of Cistern](https://opengame.io/gcd/istra-rook-of-cistern) Cyberpunk, Antagonist
+- [Istra Rook of Glasshouse](https://opengame.io/gcd/istra-rook-of-glasshouse) Cyberpunk, Antagonist
+- [Istra Rook of Observatory](https://opengame.io/gcd/istra-rook-of-observatory) Cyberpunk, Antagonist
+- [Istra Rook of Orchard](https://opengame.io/gcd/istra-rook-of-orchard) Cyberpunk, Antagonist
+- [Istra Rook of Quarry](https://opengame.io/gcd/istra-rook-of-quarry) Cyberpunk, Antagonist
+- [Istra Rook of Switchyard](https://opengame.io/gcd/istra-rook-of-switchyard) Cyberpunk, Antagonist
+- [Istra Rook of Tideland](https://opengame.io/gcd/istra-rook-of-tideland) Cyberpunk, Antagonist
+- [Neri Coral of Caldera](https://opengame.io/gcd/neri-coral-of-caldera) Life sim, Support
+- [Neri Coral of Glasshouse](https://opengame.io/gcd/neri-coral-of-glasshouse) Life sim, Support
+- [Neri Coral of Observatory](https://opengame.io/gcd/neri-coral-of-observatory) Life sim, Support
+- [Neri Coral of Orchard](https://opengame.io/gcd/neri-coral-of-orchard) Life sim, Support
+- [Neri Coral of Quarry](https://opengame.io/gcd/neri-coral-of-quarry) Life sim, Support
+- [Neri Coral of Switchyard](https://opengame.io/gcd/neri-coral-of-switchyard) Life sim, Support
+- [Neri Coral of Tideland](https://opengame.io/gcd/neri-coral-of-tideland) Life sim, Support
+- [Neri Ember of Caldera](https://opengame.io/gcd/neri-ember-of-caldera) Adventure, Hero
+- [Neri Ember of Cistern](https://opengame.io/gcd/neri-ember-of-cistern) Adventure, Hero
+- [Neri Ember of Glasshouse](https://opengame.io/gcd/neri-ember-of-glasshouse) Adventure, Hero
+- [Neri Ember of Observatory](https://opengame.io/gcd/neri-ember-of-observatory) Adventure, Hero
+- [Neri Ember of Orchard](https://opengame.io/gcd/neri-ember-of-orchard) Adventure, Hero
+- [Neri Ember of Quarry](https://opengame.io/gcd/neri-ember-of-quarry) Adventure, Hero
+- [Neri Ember of Switchyard](https://opengame.io/gcd/neri-ember-of-switchyard) Adventure, Hero
+- [Neri Ember of Tideland](https://opengame.io/gcd/neri-ember-of-tideland) Adventure, Hero
+- [Neri Kite of Glasshouse](https://opengame.io/gcd/neri-kite-of-glasshouse) Adventure, Hero
+- [Neri Kite of Observatory](https://opengame.io/gcd/neri-kite-of-observatory) Adventure, Hero
+- [Neri Kite of Switchyard](https://opengame.io/gcd/neri-kite-of-switchyard) Adventure, Hero
+- [Neri Rook of Caldera](https://opengame.io/gcd/neri-rook-of-caldera) Cyberpunk, Antagonist
+- [Neri Rook of Cistern](https://opengame.io/gcd/neri-rook-of-cistern) Cyberpunk, Antagonist
+- [Neri Rook of Glasshouse](https://opengame.io/gcd/neri-rook-of-glasshouse) Cyberpunk, Antagonist
+- [Neri Rook of Observatory](https://opengame.io/gcd/neri-rook-of-observatory) Cyberpunk, Antagonist
+- [Neri Rook of Orchard](https://opengame.io/gcd/neri-rook-of-orchard) Cyberpunk, Antagonist
+- [Neri Rook of Quarry](https://opengame.io/gcd/neri-rook-of-quarry) Cyberpunk, Antagonist
+- [Neri Rook of Switchyard](https://opengame.io/gcd/neri-rook-of-switchyard) Cyberpunk, Antagonist
+- [Neri Rook of Tideland](https://opengame.io/gcd/neri-rook-of-tideland) Cyberpunk, Antagonist
+- [Ran Kurogane](https://opengame.io/gcd/ran-kurogane) Adventure, Hero
+- [Sorel Coral of Caldera](https://opengame.io/gcd/sorel-coral-of-caldera) Life sim, Support
+- [Sorel Coral of Cistern](https://opengame.io/gcd/sorel-coral-of-cistern) Life sim, Support
+- [Sorel Coral of Glasshouse](https://opengame.io/gcd/sorel-coral-of-glasshouse) Life sim, Support
+- [Sorel Coral of Observatory](https://opengame.io/gcd/sorel-coral-of-observatory) Life sim, Support
+- [Sorel Coral of Orchard](https://opengame.io/gcd/sorel-coral-of-orchard) Life sim, Support
+- [Sorel Coral of Quarry](https://opengame.io/gcd/sorel-coral-of-quarry) Life sim, Support
+- [Sorel Coral of Switchyard](https://opengame.io/gcd/sorel-coral-of-switchyard) Life sim, Support
+- [Sorel Coral of Tideland](https://opengame.io/gcd/sorel-coral-of-tideland) Life sim, Support
+- [Sorel Ember of Caldera](https://opengame.io/gcd/sorel-ember-of-caldera) Adventure, Hero
+- [Sorel Ember of Cistern](https://opengame.io/gcd/sorel-ember-of-cistern) Adventure, Hero
+- [Sorel Ember of Glasshouse](https://opengame.io/gcd/sorel-ember-of-glasshouse) Adventure, Hero
+- [Sorel Ember of Observatory](https://opengame.io/gcd/sorel-ember-of-observatory) Adventure, Hero
+- [Sorel Ember of Orchard](https://opengame.io/gcd/sorel-ember-of-orchard) Adventure, Hero
+- [Sorel Ember of Quarry](https://opengame.io/gcd/sorel-ember-of-quarry) Adventure, Hero
+- [Sorel Ember of Switchyard](https://opengame.io/gcd/sorel-ember-of-switchyard) Adventure, Hero
+- [Sorel Ember of Tideland](https://opengame.io/gcd/sorel-ember-of-tideland) Adventure, Hero
+- [Sorel Kite of Caldera](https://opengame.io/gcd/sorel-kite-of-caldera) Adventure, Hero
+- [Sorel Kite of Glasshouse](https://opengame.io/gcd/sorel-kite-of-glasshouse) Adventure, Hero
+- [Sorel Kite of Orchard](https://opengame.io/gcd/sorel-kite-of-orchard) Adventure, Hero
+- [Sorel Kite of Quarry](https://opengame.io/gcd/sorel-kite-of-quarry) Adventure, Hero
+- [Sorel Rook of Caldera](https://opengame.io/gcd/sorel-rook-of-caldera) Cyberpunk, Antagonist
+- [Sorel Rook of Cistern](https://opengame.io/gcd/sorel-rook-of-cistern) Cyberpunk, Antagonist
+- [Sorel Rook of Glasshouse](https://opengame.io/gcd/sorel-rook-of-glasshouse) Cyberpunk, Antagonist
+- [Sorel Rook of Observatory](https://opengame.io/gcd/sorel-rook-of-observatory) Cyberpunk, Antagonist
+- [Sorel Rook of Orchard](https://opengame.io/gcd/sorel-rook-of-orchard) Cyberpunk, Antagonist
+- [Sorel Rook of Quarry](https://opengame.io/gcd/sorel-rook-of-quarry) Cyberpunk, Antagonist
+- [Sorel Rook of Switchyard](https://opengame.io/gcd/sorel-rook-of-switchyard) Cyberpunk, Antagonist
+- [Sorel Rook of Tideland](https://opengame.io/gcd/sorel-rook-of-tideland) Cyberpunk, Antagonist
+- [Tess Tempo](https://opengame.io/gcd/tess-tempo) Adventure, Hero
+- [Tovan Coral of Caldera](https://opengame.io/gcd/tovan-coral-of-caldera) Life sim, Support
+- [Tovan Coral of Cistern](https://opengame.io/gcd/tovan-coral-of-cistern) Life sim, Support
+- [Tovan Coral of Glasshouse](https://opengame.io/gcd/tovan-coral-of-glasshouse) Life sim, Support
+- [Tovan Coral of Observatory](https://opengame.io/gcd/tovan-coral-of-observatory) Life sim, Support
+- [Tovan Coral of Orchard](https://opengame.io/gcd/tovan-coral-of-orchard) Life sim, Support
+- [Tovan Coral of Quarry](https://opengame.io/gcd/tovan-coral-of-quarry) Life sim, Support
+- [Tovan Coral of Switchyard](https://opengame.io/gcd/tovan-coral-of-switchyard) Life sim, Support
+- [Tovan Coral of Tideland](https://opengame.io/gcd/tovan-coral-of-tideland) Life sim, Support
+- [Tovan Ember of Caldera](https://opengame.io/gcd/tovan-ember-of-caldera) Adventure, Hero
+- [Tovan Ember of Cistern](https://opengame.io/gcd/tovan-ember-of-cistern) Adventure, Hero
+- [Tovan Ember of Glasshouse](https://opengame.io/gcd/tovan-ember-of-glasshouse) Adventure, Hero
+- [Tovan Ember of Observatory](https://opengame.io/gcd/tovan-ember-of-observatory) Adventure, Hero
+- [Tovan Ember of Orchard](https://opengame.io/gcd/tovan-ember-of-orchard) Adventure, Hero
+- [Tovan Ember of Quarry](https://opengame.io/gcd/tovan-ember-of-quarry) Adventure, Hero
+- [Tovan Ember of Switchyard](https://opengame.io/gcd/tovan-ember-of-switchyard) Adventure, Hero
+- [Tovan Ember of Tideland](https://opengame.io/gcd/tovan-ember-of-tideland) Adventure, Hero
+- [Tovan Kite of Caldera](https://opengame.io/gcd/tovan-kite-of-caldera) Adventure, Hero
+- [Tovan Kite of Glasshouse](https://opengame.io/gcd/tovan-kite-of-glasshouse) Adventure, Hero
+- [Tovan Kite of Observatory](https://opengame.io/gcd/tovan-kite-of-observatory) Adventure, Hero
+- [Tovan Kite of Orchard](https://opengame.io/gcd/tovan-kite-of-orchard) Adventure, Hero
+- [Tovan Kite of Tideland](https://opengame.io/gcd/tovan-kite-of-tideland) Adventure, Hero
+- [Tovan Rook of Caldera](https://opengame.io/gcd/tovan-rook-of-caldera) Cyberpunk, Antagonist
+- [Tovan Rook of Cistern](https://opengame.io/gcd/tovan-rook-of-cistern) Cyberpunk, Antagonist
+- [Tovan Rook of Glasshouse](https://opengame.io/gcd/tovan-rook-of-glasshouse) Cyberpunk, Antagonist
+- [Tovan Rook of Observatory](https://opengame.io/gcd/tovan-rook-of-observatory) Cyberpunk, Antagonist
+- [Tovan Rook of Orchard](https://opengame.io/gcd/tovan-rook-of-orchard) Cyberpunk, Antagonist
+- [Tovan Rook of Quarry](https://opengame.io/gcd/tovan-rook-of-quarry) Cyberpunk, Antagonist
+- [Tovan Rook of Switchyard](https://opengame.io/gcd/tovan-rook-of-switchyard) Cyberpunk, Antagonist
+- [Tovan Rook of Tideland](https://opengame.io/gcd/tovan-rook-of-tideland) Cyberpunk, Antagonist
+- [Venn Coral of Caldera](https://opengame.io/gcd/venn-coral-of-caldera) Life sim, Support
+- [Venn Coral of Cistern](https://opengame.io/gcd/venn-coral-of-cistern) Life sim, Support
+- [Venn Coral of Glasshouse](https://opengame.io/gcd/venn-coral-of-glasshouse) Life sim, Support
+- [Venn Coral of Observatory](https://opengame.io/gcd/venn-coral-of-observatory) Life sim, Support
+- [Venn Coral of Orchard](https://opengame.io/gcd/venn-coral-of-orchard) Life sim, Support
+- [Venn Coral of Quarry](https://opengame.io/gcd/venn-coral-of-quarry) Life sim, Support
+- [Venn Coral of Switchyard](https://opengame.io/gcd/venn-coral-of-switchyard) Life sim, Support
+- [Venn Coral of Tideland](https://opengame.io/gcd/venn-coral-of-tideland) Life sim, Support
+- [Venn Ember of Caldera](https://opengame.io/gcd/venn-ember-of-caldera) Adventure, Hero
+- [Venn Ember of Cistern](https://opengame.io/gcd/venn-ember-of-cistern) Adventure, Hero
+- [Venn Ember of Glasshouse](https://opengame.io/gcd/venn-ember-of-glasshouse) Adventure, Hero
+- [Venn Ember of Observatory](https://opengame.io/gcd/venn-ember-of-observatory) Adventure, Hero
+- [Venn Ember of Orchard](https://opengame.io/gcd/venn-ember-of-orchard) Adventure, Hero
+- [Venn Ember of Quarry](https://opengame.io/gcd/venn-ember-of-quarry) Adventure, Hero
+- [Venn Ember of Switchyard](https://opengame.io/gcd/venn-ember-of-switchyard) Adventure, Hero
+- [Venn Ember of Tideland](https://opengame.io/gcd/venn-ember-of-tideland) Adventure, Hero
+- [Venn Kite of Caldera](https://opengame.io/gcd/venn-kite-of-caldera) Adventure, Hero
+- [Venn Kite of Cistern](https://opengame.io/gcd/venn-kite-of-cistern) Adventure, Hero
+- [Venn Kite of Glasshouse](https://opengame.io/gcd/venn-kite-of-glasshouse) Adventure, Hero
+- [Venn Kite of Observatory](https://opengame.io/gcd/venn-kite-of-observatory) Adventure, Hero
+- [Venn Kite of Orchard](https://opengame.io/gcd/venn-kite-of-orchard) Adventure, Hero
+- [Venn Kite of Quarry](https://opengame.io/gcd/venn-kite-of-quarry) Adventure, Hero
+- [Venn Kite of Switchyard](https://opengame.io/gcd/venn-kite-of-switchyard) Adventure, Hero
+- [Venn Rook of Caldera](https://opengame.io/gcd/venn-rook-of-caldera) Cyberpunk, Antagonist
+- [Venn Rook of Glasshouse](https://opengame.io/gcd/venn-rook-of-glasshouse) Cyberpunk, Antagonist
+- [Venn Rook of Observatory](https://opengame.io/gcd/venn-rook-of-observatory) Cyberpunk, Antagonist
+- [Venn Rook of Orchard](https://opengame.io/gcd/venn-rook-of-orchard) Cyberpunk, Antagonist
+- [Venn Rook of Quarry](https://opengame.io/gcd/venn-rook-of-quarry) Cyberpunk, Antagonist
+- [Venn Rook of Switchyard](https://opengame.io/gcd/venn-rook-of-switchyard) Cyberpunk, Antagonist
+- [Venn Rook of Tideland](https://opengame.io/gcd/venn-rook-of-tideland) Cyberpunk, Antagonist
+
+## Cel shaded (114)
+
+- [Ander Keel](https://opengame.io/gcd/ander-keel) Science fiction, Pilot
+- [Anika Bank](https://opengame.io/gcd/anika-bank) Military fiction, Scout
+- [Bex Hopper](https://opengame.io/gcd/bex-hopper) Science fiction, Pilot
+- [Brass Current](https://opengame.io/gcd/brass-current) Dark fantasy, Mage
+- [Irie Dusk](https://opengame.io/gcd/irie-dusk) Adventure, Scout
+- [Istra Gale of Caldera](https://opengame.io/gcd/istra-gale-of-caldera) Military fiction, Scout
+- [Istra Gale of Cistern](https://opengame.io/gcd/istra-gale-of-cistern) Military fiction, Scout
+- [Istra Gale of Glasshouse](https://opengame.io/gcd/istra-gale-of-glasshouse) Military fiction, Scout
+- [Istra Gale of Observatory](https://opengame.io/gcd/istra-gale-of-observatory) Military fiction, Scout
+- [Istra Gale of Orchard](https://opengame.io/gcd/istra-gale-of-orchard) Military fiction, Scout
+- [Istra Gale of Switchyard](https://opengame.io/gcd/istra-gale-of-switchyard) Military fiction, Scout
+- [Istra Gale of Tideland](https://opengame.io/gcd/istra-gale-of-tideland) Military fiction, Scout
+- [Istra Lumen of Cistern](https://opengame.io/gcd/istra-lumen-of-cistern) Cyberpunk, Technician
+- [Istra Lumen of Glasshouse](https://opengame.io/gcd/istra-lumen-of-glasshouse) Cyberpunk, Technician
+- [Istra Lumen of Observatory](https://opengame.io/gcd/istra-lumen-of-observatory) Cyberpunk, Technician
+- [Istra Lumen of Orchard](https://opengame.io/gcd/istra-lumen-of-orchard) Cyberpunk, Technician
+- [Istra Lumen of Quarry](https://opengame.io/gcd/istra-lumen-of-quarry) Cyberpunk, Technician
+- [Istra Lumen of Switchyard](https://opengame.io/gcd/istra-lumen-of-switchyard) Cyberpunk, Technician
+- [Istra Lumen of Tideland](https://opengame.io/gcd/istra-lumen-of-tideland) Cyberpunk, Technician
+- [Istra Orbit of Caldera](https://opengame.io/gcd/istra-orbit-of-caldera) Science fiction, Pilot
+- [Istra Orbit of Cistern](https://opengame.io/gcd/istra-orbit-of-cistern) Science fiction, Pilot
+- [Istra Orbit of Glasshouse](https://opengame.io/gcd/istra-orbit-of-glasshouse) Science fiction, Pilot
+- [Istra Orbit of Orchard](https://opengame.io/gcd/istra-orbit-of-orchard) Science fiction, Pilot
+- [Istra Orbit of Switchyard](https://opengame.io/gcd/istra-orbit-of-switchyard) Science fiction, Pilot
+- [Istra Vesper of Glasshouse](https://opengame.io/gcd/istra-vesper-of-glasshouse) Dark fantasy, Mage
+- [Istra Vesper of Observatory](https://opengame.io/gcd/istra-vesper-of-observatory) Dark fantasy, Mage
+- [Neri Gale of Caldera](https://opengame.io/gcd/neri-gale-of-caldera) Military fiction, Scout
+- [Neri Gale of Cistern](https://opengame.io/gcd/neri-gale-of-cistern) Military fiction, Scout
+- [Neri Gale of Glasshouse](https://opengame.io/gcd/neri-gale-of-glasshouse) Military fiction, Scout
+- [Neri Gale of Observatory](https://opengame.io/gcd/neri-gale-of-observatory) Military fiction, Scout
+- [Neri Gale of Orchard](https://opengame.io/gcd/neri-gale-of-orchard) Military fiction, Scout
+- [Neri Gale of Switchyard](https://opengame.io/gcd/neri-gale-of-switchyard) Military fiction, Scout
+- [Neri Gale of Tideland](https://opengame.io/gcd/neri-gale-of-tideland) Military fiction, Scout
+- [Neri Lumen of Cistern](https://opengame.io/gcd/neri-lumen-of-cistern) Cyberpunk, Technician
+- [Neri Lumen of Glasshouse](https://opengame.io/gcd/neri-lumen-of-glasshouse) Cyberpunk, Technician
+- [Neri Lumen of Observatory](https://opengame.io/gcd/neri-lumen-of-observatory) Cyberpunk, Technician
+- [Neri Lumen of Orchard](https://opengame.io/gcd/neri-lumen-of-orchard) Cyberpunk, Technician
+- [Neri Lumen of Quarry](https://opengame.io/gcd/neri-lumen-of-quarry) Cyberpunk, Technician
+- [Neri Lumen of Switchyard](https://opengame.io/gcd/neri-lumen-of-switchyard) Cyberpunk, Technician
+- [Neri Lumen of Tideland](https://opengame.io/gcd/neri-lumen-of-tideland) Cyberpunk, Technician
+- [Neri Orbit of Caldera](https://opengame.io/gcd/neri-orbit-of-caldera) Science fiction, Pilot
+- [Neri Orbit of Cistern](https://opengame.io/gcd/neri-orbit-of-cistern) Science fiction, Pilot
+- [Neri Orbit of Glasshouse](https://opengame.io/gcd/neri-orbit-of-glasshouse) Science fiction, Pilot
+- [Neri Orbit of Observatory](https://opengame.io/gcd/neri-orbit-of-observatory) Science fiction, Pilot
+- [Neri Orbit of Quarry](https://opengame.io/gcd/neri-orbit-of-quarry) Science fiction, Pilot
+- [Neri Orbit of Switchyard](https://opengame.io/gcd/neri-orbit-of-switchyard) Science fiction, Pilot
+- [Neri Orbit of Tideland](https://opengame.io/gcd/neri-orbit-of-tideland) Science fiction, Pilot
+- [Neri Vesper of Glasshouse](https://opengame.io/gcd/neri-vesper-of-glasshouse) Dark fantasy, Mage
+- [Noor Apex](https://opengame.io/gcd/noor-apex) Science fiction, Pilot
+- [Slate Nimbus](https://opengame.io/gcd/slate-nimbus) Dark fantasy, Mage
+- [Sorel Gale of Caldera](https://opengame.io/gcd/sorel-gale-of-caldera) Military fiction, Scout
+- [Sorel Gale of Cistern](https://opengame.io/gcd/sorel-gale-of-cistern) Military fiction, Scout
+- [Sorel Gale of Glasshouse](https://opengame.io/gcd/sorel-gale-of-glasshouse) Military fiction, Scout
+- [Sorel Gale of Observatory](https://opengame.io/gcd/sorel-gale-of-observatory) Military fiction, Scout
+- [Sorel Gale of Orchard](https://opengame.io/gcd/sorel-gale-of-orchard) Military fiction, Scout
+- [Sorel Gale of Quarry](https://opengame.io/gcd/sorel-gale-of-quarry) Military fiction, Scout
+- [Sorel Gale of Switchyard](https://opengame.io/gcd/sorel-gale-of-switchyard) Military fiction, Scout
+- [Sorel Lumen of Caldera](https://opengame.io/gcd/sorel-lumen-of-caldera) Cyberpunk, Technician
+- [Sorel Lumen of Cistern](https://opengame.io/gcd/sorel-lumen-of-cistern) Cyberpunk, Technician
+- [Sorel Lumen of Glasshouse](https://opengame.io/gcd/sorel-lumen-of-glasshouse) Cyberpunk, Technician
+- [Sorel Lumen of Orchard](https://opengame.io/gcd/sorel-lumen-of-orchard) Cyberpunk, Technician
+- [Sorel Lumen of Quarry](https://opengame.io/gcd/sorel-lumen-of-quarry) Cyberpunk, Technician
+- [Sorel Lumen of Switchyard](https://opengame.io/gcd/sorel-lumen-of-switchyard) Cyberpunk, Technician
+- [Sorel Lumen of Tideland](https://opengame.io/gcd/sorel-lumen-of-tideland) Cyberpunk, Technician
+- [Sorel Orbit of Caldera](https://opengame.io/gcd/sorel-orbit-of-caldera) Science fiction, Pilot
+- [Sorel Orbit of Cistern](https://opengame.io/gcd/sorel-orbit-of-cistern) Science fiction, Pilot
+- [Sorel Orbit of Glasshouse](https://opengame.io/gcd/sorel-orbit-of-glasshouse) Science fiction, Pilot
+- [Sorel Orbit of Observatory](https://opengame.io/gcd/sorel-orbit-of-observatory) Science fiction, Pilot
+- [Sorel Orbit of Orchard](https://opengame.io/gcd/sorel-orbit-of-orchard) Science fiction, Pilot
+- [Sorel Orbit of Quarry](https://opengame.io/gcd/sorel-orbit-of-quarry) Science fiction, Pilot
+- [Sorel Orbit of Switchyard](https://opengame.io/gcd/sorel-orbit-of-switchyard) Science fiction, Pilot
+- [Sorel Orbit of Tideland](https://opengame.io/gcd/sorel-orbit-of-tideland) Science fiction, Pilot
+- [Sorel Vesper of Cistern](https://opengame.io/gcd/sorel-vesper-of-cistern) Dark fantasy, Mage
+- [Tovan Gale of Caldera](https://opengame.io/gcd/tovan-gale-of-caldera) Military fiction, Scout
+- [Tovan Gale of Cistern](https://opengame.io/gcd/tovan-gale-of-cistern) Military fiction, Scout
+- [Tovan Gale of Glasshouse](https://opengame.io/gcd/tovan-gale-of-glasshouse) Military fiction, Scout
+- [Tovan Gale of Observatory](https://opengame.io/gcd/tovan-gale-of-observatory) Military fiction, Scout
+- [Tovan Gale of Orchard](https://opengame.io/gcd/tovan-gale-of-orchard) Military fiction, Scout
+- [Tovan Gale of Quarry](https://opengame.io/gcd/tovan-gale-of-quarry) Military fiction, Scout
+- [Tovan Gale of Switchyard](https://opengame.io/gcd/tovan-gale-of-switchyard) Military fiction, Scout
+- [Tovan Gale of Tideland](https://opengame.io/gcd/tovan-gale-of-tideland) Military fiction, Scout
+- [Tovan Lumen of Caldera](https://opengame.io/gcd/tovan-lumen-of-caldera) Cyberpunk, Technician
+- [Tovan Lumen of Cistern](https://opengame.io/gcd/tovan-lumen-of-cistern) Cyberpunk, Technician
+- [Tovan Lumen of Glasshouse](https://opengame.io/gcd/tovan-lumen-of-glasshouse) Cyberpunk, Technician
+- [Tovan Lumen of Quarry](https://opengame.io/gcd/tovan-lumen-of-quarry) Cyberpunk, Technician
+- [Tovan Lumen of Tideland](https://opengame.io/gcd/tovan-lumen-of-tideland) Cyberpunk, Technician
+- [Tovan Orbit of Caldera](https://opengame.io/gcd/tovan-orbit-of-caldera) Science fiction, Pilot
+- [Tovan Orbit of Cistern](https://opengame.io/gcd/tovan-orbit-of-cistern) Science fiction, Pilot
+- [Tovan Orbit of Glasshouse](https://opengame.io/gcd/tovan-orbit-of-glasshouse) Science fiction, Pilot
+- [Tovan Orbit of Quarry](https://opengame.io/gcd/tovan-orbit-of-quarry) Science fiction, Pilot
+- [Tovan Orbit of Switchyard](https://opengame.io/gcd/tovan-orbit-of-switchyard) Science fiction, Pilot
+- [Tovan Orbit of Tideland](https://opengame.io/gcd/tovan-orbit-of-tideland) Science fiction, Pilot
+- [Venn Gale of Caldera](https://opengame.io/gcd/venn-gale-of-caldera) Military fiction, Scout
+- [Venn Gale of Cistern](https://opengame.io/gcd/venn-gale-of-cistern) Military fiction, Scout
+- [Venn Gale of Observatory](https://opengame.io/gcd/venn-gale-of-observatory) Military fiction, Scout
+- [Venn Gale of Orchard](https://opengame.io/gcd/venn-gale-of-orchard) Military fiction, Scout
+- [Venn Gale of Quarry](https://opengame.io/gcd/venn-gale-of-quarry) Military fiction, Scout
+- [Venn Gale of Switchyard](https://opengame.io/gcd/venn-gale-of-switchyard) Military fiction, Scout
+- [Venn Gale of Tideland](https://opengame.io/gcd/venn-gale-of-tideland) Military fiction, Scout
+- [Venn Lumen of Caldera](https://opengame.io/gcd/venn-lumen-of-caldera) Cyberpunk, Technician
+- [Venn Lumen of Cistern](https://opengame.io/gcd/venn-lumen-of-cistern) Cyberpunk, Technician
+- [Venn Lumen of Glasshouse](https://opengame.io/gcd/venn-lumen-of-glasshouse) Cyberpunk, Technician
+- [Venn Lumen of Observatory](https://opengame.io/gcd/venn-lumen-of-observatory) Cyberpunk, Technician
+- [Venn Lumen of Orchard](https://opengame.io/gcd/venn-lumen-of-orchard) Cyberpunk, Technician
+- [Venn Lumen of Quarry](https://opengame.io/gcd/venn-lumen-of-quarry) Cyberpunk, Technician
+- [Venn Lumen of Switchyard](https://opengame.io/gcd/venn-lumen-of-switchyard) Cyberpunk, Technician
+- [Venn Lumen of Tideland](https://opengame.io/gcd/venn-lumen-of-tideland) Cyberpunk, Technician
+- [Venn Orbit of Caldera](https://opengame.io/gcd/venn-orbit-of-caldera) Science fiction, Pilot
+- [Venn Orbit of Cistern](https://opengame.io/gcd/venn-orbit-of-cistern) Science fiction, Pilot
+- [Venn Orbit of Observatory](https://opengame.io/gcd/venn-orbit-of-observatory) Science fiction, Pilot
+- [Venn Orbit of Orchard](https://opengame.io/gcd/venn-orbit-of-orchard) Science fiction, Pilot
+- [Venn Orbit of Quarry](https://opengame.io/gcd/venn-orbit-of-quarry) Science fiction, Pilot
+- [Venn Orbit of Switchyard](https://opengame.io/gcd/venn-orbit-of-switchyard) Science fiction, Pilot
+- [Venn Orbit of Tideland](https://opengame.io/gcd/venn-orbit-of-tideland) Science fiction, Pilot
+
+## Cozy Storybook 3D (113)
+
+- [Amara Wanjiku](https://opengame.io/gcd/amara-wanjiku) Cyberpunk, Support
+- [Amina Jallow](https://opengame.io/gcd/amina-jallow) Sci-Fi Space Opera, Merchant
+- [Ananya Joshi](https://opengame.io/gcd/ananya-joshi) Sci-Fi Space Opera, Rival
+- [Apolline Rochefort](https://opengame.io/gcd/apolline-rochefort) Gothic Horror, Everyday NPC
+- [Arthur Pendelton](https://opengame.io/gcd/arthur-pendelton) Sports, Mentor
+- [Aziza Mansour](https://opengame.io/gcd/aziza-mansour) High Fantasy RPG, Support
+- [Bagas Pratama](https://opengame.io/gcd/bagas-pratama) Cozy Life Sim, Everyday NPC
+- [Barnaby Polglase](https://opengame.io/gcd/barnaby-polglase) Gothic Horror, Companion
+- [Bindi Cavanagh](https://opengame.io/gcd/bindi-cavanagh) Post-Apocalyptic, Everyday NPC
+- [Bo Liang](https://opengame.io/gcd/bo-liang) High Fantasy RPG, Merchant
+- [Bramblekin Nutmeg](https://opengame.io/gcd/bramblekin-nutmeg) High Fantasy RPG, Support
+- [Bruno Honeypaw](https://opengame.io/gcd/bruno-honeypaw) High Fantasy RPG, Merchant
+- [Budi Prasetio](https://opengame.io/gcd/budi-prasetio) High Fantasy RPG, Merchant
+- [Burl Stormlamp](https://opengame.io/gcd/lantern-spirit-burl) Platformer Mascot, Mentor
+- [Byung-ho Jang](https://opengame.io/gcd/byung-ho-jang) Fighting, Mentor
+- [Chamomile Teaspout](https://opengame.io/gcd/cozy-teapot-fairy-chamomile) Platformer Mascot, Everyday NPC
+- [Chidinma Idowu](https://opengame.io/gcd/chidinma-idowu) Sci-Fi Space Opera, Mentor
+- [Choden Tamang](https://opengame.io/gcd/choden-tamang) Dark Fantasy, Support
+- [Clover Bramblett](https://opengame.io/gcd/clover-bramblett) Cozy Life Sim, Companion
+- [Clover Dewpetal](https://opengame.io/gcd/clover-dewpetal) High Fantasy RPG, Everyday NPC
+- [Clover Thimbleguard](https://opengame.io/gcd/storybook-button-knight-clover) Platformer Mascot, Protagonist
+- [Cormac ODonnell](https://opengame.io/gcd/cormac-odonnell) Cozy Life Sim, Merchant
+- [Crankbox Junior](https://opengame.io/gcd/box-robot-crank) Platformer Mascot, Companion
+- [Darius Jafari](https://opengame.io/gcd/darius-jafari) Sci-Fi Space Opera, Quest Giver
+- [Defne Yilmaz](https://opengame.io/gcd/defne-yilmaz) Urban, Everyday NPC
+- [Duchess Bonbon Swirl](https://opengame.io/gcd/candy-warrior-bonbon) Platformer Mascot, Support
+- [Elena Ionescu](https://opengame.io/gcd/elena-ionescu) Sci-Fi Space Opera, Quest Giver
+- [Eleni Papadopoulos](https://opengame.io/gcd/eleni-papadopoulos) Cozy Exploration, Companion
+- [Evelyn Okonkwo](https://opengame.io/gcd/evelyn-okonkwo) Outdoor, Support
+- [Ewan Galloway](https://opengame.io/gcd/ewan-galloway) Dark Fantasy, Merchant
+- [Florian Chardin](https://opengame.io/gcd/florian-chardin) Horror, Protagonist
+- [Folake Ogunleye](https://opengame.io/gcd/folake-ogunleye) Urban, Everyday NPC
+- [Freja Jensen](https://opengame.io/gcd/freja-jensen) Sci-Fi Space Opera, Protagonist
+- [Freja Madsen](https://opengame.io/gcd/freja-madsen) Action Sports, Companion
+- [Gretel Hofstatter](https://opengame.io/gcd/gretel-hofstatter) Cozy, Mentor
+- [Halvor Bakke](https://opengame.io/gcd/halvor-bakke) Urban, Mentor
+- [Harriet Bickford](https://opengame.io/gcd/harriet-bickford) Occult, Companion
+- [Haruka Hayashi](https://opengame.io/gcd/haruka-hayashi) Sci-Fi Space Opera, Quest Giver
+- [Haruka Shimizu](https://opengame.io/gcd/haruka-shimizu) Fighting, Mentor
+- [Haruo Watanabe](https://opengame.io/gcd/haruo-watanabe) Urban, Everyday NPC
+- [Hazel Copperpot](https://opengame.io/gcd/hazel-cobblepot) High Fantasy RPG, Support
+- [Helena Ferreira](https://opengame.io/gcd/helena-ferreira) Urban, Merchant
+- [Henrik Pinepeg](https://opengame.io/gcd/clockwork-wood-sailor-henrik) Platformer Mascot, Protagonist
+- [Ioana Dumitrescu](https://opengame.io/gcd/ioana-dumitrescu) Narrative Adventure, Rival
+- [Javiera Rojas](https://opengame.io/gcd/javiera-rojas) Cozy Exploration, Quest Giver
+- [Joris Vermeulen](https://opengame.io/gcd/joris-vermeulen) Cozy Exploration, Quest Giver
+- [Kareem El-Masry](https://opengame.io/gcd/kareem-el-masry) Cozy, Everyday NPC
+- [Kavya Joshi](https://opengame.io/gcd/kavya-joshi) High Fantasy RPG, Support
+- [Kenji Fujimoto](https://opengame.io/gcd/kenji-fujimoto) Cozy Life Sim, Mentor
+- [Kenji Ito](https://opengame.io/gcd/kenji-ito) Sci-Fi Space Opera, Merchant
+- [Kerttu Makinen](https://opengame.io/gcd/kerttu-makinen) Dark Fantasy, Companion
+- [Killa Mamani](https://opengame.io/gcd/killa-mamani) Dark Fantasy, Everyday NPC
+- [Kofi Hammond](https://opengame.io/gcd/kofi-hammond) Sci-Fi Space Opera, Support
+- [Kojo Appiah](https://opengame.io/gcd/kojo-appiah) High Fantasy RPG, Merchant
+- [Kojo Asante](https://opengame.io/gcd/kojo-asante) Cozy, Mentor
+- [Liesel Gruber](https://opengame.io/gcd/liesel-gruber) Post-Apocalyptic, Everyday NPC
+- [Linden Mossbloom](https://opengame.io/gcd/linden-mossbloom) High Fantasy RPG, Merchant
+- [Linh Ho](https://opengame.io/gcd/linh-ho) Sci-Fi Space Opera, Companion
+- [Lucia Morales](https://opengame.io/gcd/lucia-morales) Cozy Life Sim, Protagonist
+- [Lulu Kagame](https://opengame.io/gcd/lulu-kagame) High Fantasy RPG, Support
+- [Lumina Tallow](https://opengame.io/gcd/lantern-spirit-luma) Platformer Mascot, Support
+- [Lupita Morales](https://opengame.io/gcd/lupita-morales) High Fantasy RPG, Everyday NPC
+- [Maarja Tamm](https://opengame.io/gcd/maarja-tamm) Dark Fantasy, Everyday NPC
+- [Madalena Raposo](https://opengame.io/gcd/madalena-raposo) Horror, Everyday NPC
+- [Mako Pule](https://opengame.io/gcd/mako-pule) High Fantasy RPG, Support
+- [Marigold Fenwick](https://opengame.io/gcd/marigold-fenwick) Cozy Life Sim, Support
+- [Marisol Quintero](https://opengame.io/gcd/marisol-quintero) Cozy, Mentor
+- [Marwa Al-Attar](https://opengame.io/gcd/marwa-al-attar) High Fantasy RPG, Everyday NPC
+- [Mateo Hernandez](https://opengame.io/gcd/mateo-hernandez) Sci-Fi Space Opera, Everyday NPC
+- [Mateo Zamora](https://opengame.io/gcd/mateo-zamora) Cyberpunk, Companion
+- [Maylin Thura](https://opengame.io/gcd/maylin-thura) Cozy, Merchant
+- [Meiling Chow](https://opengame.io/gcd/meiling-chow) Urban, Mentor
+- [Mikko Holm](https://opengame.io/gcd/mikko-holm) Sci-Fi Space Opera, Quest Giver
+- [Milena Vukovic](https://opengame.io/gcd/milena-vukovic) Dark Fantasy, Everyday NPC
+- [Nadia Haddad](https://opengame.io/gcd/nadia-haddad) Sci-Fi Space Opera, Merchant
+- [Nadia Mansour](https://opengame.io/gcd/nadia-mansour) Cozy Life Sim, Protagonist
+- [Nadia Vargas](https://opengame.io/gcd/nadia-vargas) Cyberpunk, Merchant
+- [Paco Vilca](https://opengame.io/gcd/paco-vilca) High Fantasy RPG, Merchant
+- [Paloma Naranjo](https://opengame.io/gcd/paloma-naranjo) Cozy Life Sim, Quest Giver
+- [Paloma Quispe](https://opengame.io/gcd/paloma-quispe) Cozy Life Sim, Quest Giver
+- [Paloma Restrepo](https://opengame.io/gcd/paloma-restrepo) Urban, Merchant
+- [Paolo Bellini](https://opengame.io/gcd/paolo-bellini) Cozy Life Sim, Merchant
+- [Pebble Misket](https://opengame.io/gcd/pebble-misket) Dark Fantasy, Companion
+- [Pebble Riverwhisker](https://opengame.io/gcd/pebble-riverwhisker) High Fantasy RPG, Everyday NPC
+- [Pepper Woolshield](https://opengame.io/gcd/cozy-ginger-cat-knight-pepper) Platformer Mascot, Protagonist
+- [Percival Puddlehop](https://opengame.io/gcd/percival-puddlehop) Dungeon Monsters & Bosses, Companion
+- [Pia Barbarigo](https://opengame.io/gcd/pia-barbarigo) Dark Fantasy, Everyday NPC
+- [Pip Hebert](https://opengame.io/gcd/pip-hebert) Occult, Protagonist
+- [Pippa Kilpatrick](https://opengame.io/gcd/pippa-kilpatrick) Post-Apocalyptic, Everyday NPC
+- [Pippa Meadowcroft](https://opengame.io/gcd/pippa-meadowcroft) High Fantasy RPG, Everyday NPC
+- [Pippik Azoth](https://opengame.io/gcd/pippik-azoth) Dark Fantasy, Everyday NPC
+- [Pippin Belldark](https://opengame.io/gcd/pippin-belldark) Dark Fantasy, Quest Giver
+- [Pippin Timberjoint](https://opengame.io/gcd/clockwork-puppet-pippin) Platformer Mascot, Protagonist
+- [Priya Mukherjee](https://opengame.io/gcd/priya-mukherjee) Urban, Support
+- [Rafael Mendoza](https://opengame.io/gcd/rafael-mendoza) Travel, Companion
+- [Rafaela Iglesias](https://opengame.io/gcd/rafaela-iglesias) Sci-Fi Space Opera, Merchant
+- [Rowan Abernathy](https://opengame.io/gcd/rowan-abernathy) Cozy Life Sim, Everyday NPC
+- [Rowan Fraser](https://opengame.io/gcd/rowan-fraser) Sports, Support
+- [Sami Hakimi](https://opengame.io/gcd/sami-hakimi) Sci-Fi Space Opera, Support
+- [Sir Earl Teacup](https://opengame.io/gcd/storybook-teacup-knight-earl) Platformer Mascot, Support
+- [Snuggly Feltwing](https://opengame.io/gcd/cozy-plush-dragon-snug) Platformer Mascot, Companion
+- [Sora Watanabe](https://opengame.io/gcd/sora-watanabe) Cyberpunk, Protagonist
+- [Soren Halvorsen](https://opengame.io/gcd/soren-halvorsen) Sci-Fi Space Opera, Mentor
+- [Tama-Nui Potaka](https://opengame.io/gcd/tama-nui-potaka) Horror, Companion
+- [Tariq Ibrahim](https://opengame.io/gcd/tariq-ibrahim) Sci-Fi Space Opera, Everyday NPC
+- [Thao Dang](https://opengame.io/gcd/thao-dang) Urban, Merchant
+- [Toby Inkster](https://opengame.io/gcd/toby-inkster) Sci-Fi Space Opera, Companion
+- [Twiglet Sproutwood](https://opengame.io/gcd/twiglet-sproutwood) Dungeon Monsters & Bosses, Support
+- [Wickley Glowcap](https://opengame.io/gcd/lantern-spirit-wispwick) Platformer Mascot, Companion
+- [Winona Cedarbrook](https://opengame.io/gcd/winona-cedarbrook) High Fantasy RPG, Support
+- [Yuna Im](https://opengame.io/gcd/yuna-im) Sci-Fi Space Opera, Everyday NPC
+- [Zoraida Juarez](https://opengame.io/gcd/zoraida-juarez) Sci-Fi Space Opera, Quest Giver
+- [Zoya Morozova](https://opengame.io/gcd/zoya-morozova) Post-Apocalyptic, Support
+
+## Bold Comic Inked 3D (91)
+
+- [Aiko Tanimoto](https://opengame.io/gcd/aiko-tanimoto) Cyberpunk, Companion
+- [Alembir Calx](https://opengame.io/gcd/alembir-calx) Dark Fantasy, Villain
+- [Anahit Grigoryan](https://opengame.io/gcd/anahit-grigoryan) Cozy Life Sim, Everyday NPC
+- [Beatriz Oliveira](https://opengame.io/gcd/beatriz-oliveira) Cyberpunk, Elite Enemy
+- [Brokk Halver](https://opengame.io/gcd/brokk-halver) Dark Fantasy, Elite Enemy
+- [Caleb Hargrove](https://opengame.io/gcd/caleb-hargrove) Naval Combat, Boss
+- [Camille Laurent, Passepartout](https://opengame.io/gcd/velvet-bandit-camille) Supervillain, Rival
+- [Caua Teixeira](https://opengame.io/gcd/caua-teixeira) Fighting, Companion
+- [Celia Medina](https://opengame.io/gcd/celia-medina) Cyberpunk, Rival
+- [Cheyenne Callahan](https://opengame.io/gcd/cheyenne-callahan) Modern Crime, Rival
+- [Chidinma Eze](https://opengame.io/gcd/chidinma-eze) Modern Tactical, Boss
+- [Chloe Sauvage](https://opengame.io/gcd/chloe-sauvage) Cyberpunk, Rival
+- [Dante Cattaneo](https://opengame.io/gcd/dante-cattaneo) Cozy Life Sim, Companion
+- [Dante Ferretti, Vitriol](https://opengame.io/gcd/caustic-alchemist-dante) Supervillain, Villain
+- [Darius Booker](https://opengame.io/gcd/darius-booker) Sports, Protagonist
+- [Dawit Bekele](https://opengame.io/gcd/dawit-bekele) Crafting Sim, Protagonist
+- [Declan Ironwood](https://opengame.io/gcd/declan-ironwood) High Fantasy RPG, Rival
+- [Devon Gayle](https://opengame.io/gcd/devon-gayle) Action Sports, Protagonist
+- [Devon Sinclair](https://opengame.io/gcd/devon-sinclair) Cyberpunk, Companion
+- [Dieter Hofmann](https://opengame.io/gcd/dieter-hofmann) Horror, Elite Enemy
+- [Dragos Ionescu](https://opengame.io/gcd/dragos-ionescu) Dark Fantasy, Rival
+- [Esteban Cienfuegos](https://opengame.io/gcd/esteban-cienfuegos) Fighting, Boss
+- [Farah Darwish, Rebound](https://opengame.io/gcd/kinetic-duelist-farah) Superhero, Protagonist
+- [Finnley Compass](https://opengame.io/gcd/cartoon-explorer-finnley) Platformer Mascot, Protagonist
+- [Gareth Pembridge](https://opengame.io/gcd/gareth-pembridge) Fighting, Villain
+- [Garrett Blackwood](https://opengame.io/gcd/garrett-blackwood) Action-Adventure, Villain
+- [Gideon Calloway](https://opengame.io/gcd/gideon-calloway) Noir Horror, Rival
+- [Gideon Sarpong](https://opengame.io/gcd/gideon-sarpong) Cyberpunk, Support
+- [Hamish MacAllister](https://opengame.io/gcd/hamish-macallister) Spaghetti Western, Elite Enemy
+- [Imani Darko](https://opengame.io/gcd/imani-darko) Sports, Protagonist
+- [Imogen Trowbridge](https://opengame.io/gcd/imogen-trowbridge) Steampunk Racing, Rival
+- [Jalal Sabbagh](https://opengame.io/gcd/jalal-sabbagh) High Fantasy RPG, Villain
+- [Jihee Song](https://opengame.io/gcd/jihee-song) High Fantasy RPG, Rival
+- [Joaquin Sepulveda](https://opengame.io/gcd/joaquin-sepulveda) Action-Adventure, Companion
+- [Joon-Ho Seo](https://opengame.io/gcd/joon-ho-seo) Cyberpunk, Rival
+- [Jules Bonsu](https://opengame.io/gcd/jules-bonsu) Fighting, Elite Enemy
+- [Kanya Sawatdee](https://opengame.io/gcd/kanya-sawatdee) High Fantasy RPG, Rival
+- [Kazi Mbeki](https://opengame.io/gcd/kazi-mbeki) High Fantasy RPG, Villain
+- [Kenji Watanabe, Foldline](https://opengame.io/gcd/paper-samurai-vigilante-kenji) Superhero, Protagonist
+- [Khang Bui](https://opengame.io/gcd/khang-bui) Urban, Protagonist
+- [Kirsten Ekstrom](https://opengame.io/gcd/kirsten-ekstrom) Fighting, Elite Enemy
+- [Kofi Mensah](https://opengame.io/gcd/kofi-mensah) Cozy Life Sim, Quest Giver
+- [Krag Slagfist](https://opengame.io/gcd/krag-slagfist) High Fantasy RPG, Villain
+- [Kura Leftraru](https://opengame.io/gcd/kura-leftraru) High Fantasy RPG, Rival
+- [Kylie Bannon](https://opengame.io/gcd/kylie-bannon) Post-Apocalyptic, Villain
+- [Lorenzo Dandolo](https://opengame.io/gcd/lorenzo-dandolo) Dark Fantasy, Villain
+- [Lydia Kassiani](https://opengame.io/gcd/lydia-kassiani) High Fantasy RPG, Rival
+- [Malakor Nightthorn](https://opengame.io/gcd/malakor-nightthorn) High Fantasy RPG, Villain
+- [Maren Skjolden](https://opengame.io/gcd/maren-skjolden) Cozy Life Sim, Rival
+- [Margaux Delacroix, Kilovolt](https://opengame.io/gcd/velvet-static-villain-margaux) Supervillain, Villain
+- [Marisol Delgado](https://opengame.io/gcd/marisol-delgado) Modern Crime, Elite Enemy
+- [Matteo Conti](https://opengame.io/gcd/matteo-conti) Modern Tactical, Elite Enemy
+- [Miles Abernathy, Pendulum](https://opengame.io/gcd/clockwork-vigilante-miles) Superhero, Protagonist
+- [Miroslav Horvat](https://opengame.io/gcd/miroslav-horvat) Dark Fantasy, Grunt/Mob
+- [Morwenna Blackthorn](https://opengame.io/gcd/morwenna-blackthorn) High Fantasy RPG, Villain
+- [Nia Toussaint](https://opengame.io/gcd/nia-toussaint) Cyberpunk, Mentor
+- [Paloma Trujillo](https://opengame.io/gcd/paloma-trujillo) Cyberpunk, Protagonist
+- [Piper MacAllister, Wildcard](https://opengame.io/gcd/comic-trickster-piper) Supervillain, Rival
+- [Razz Fusegrinder](https://opengame.io/gcd/razz-fusegrinder) Dungeon Monsters & Bosses, Villain
+- [Rico Mendoza](https://opengame.io/gcd/rico-mendoza) Cyberpunk, Boss
+- [Riley Morales, Feedback](https://opengame.io/gcd/static-punk-vigilante-riley) Superhero, Protagonist
+- [Roderick Hepworth](https://opengame.io/gcd/roderick-hepworth) Gothic Horror, Elite Enemy
+- [Rory Byrne](https://opengame.io/gcd/rory-byrne) Urban, Protagonist
+- [Roxy Zambrano](https://opengame.io/gcd/roxy-zambrano) Beat-em-up, Protagonist
+- [Sage Orozco](https://opengame.io/gcd/sage-orozco) Cyberpunk, Support
+- [Sasha Volkov, Tether](https://opengame.io/gcd/neon-grappler-sasha) Superhero, Protagonist
+- [Shazza McAllister](https://opengame.io/gcd/shazza-mcallister) Post-Apocalyptic, Quest Giver
+- [Sybil Sparkthorn](https://opengame.io/gcd/sybil-sparkthorn) High Fantasy RPG, Rival
+- [Tariq El-Idrissi](https://opengame.io/gcd/tariq-el-idrissi) Urban, Protagonist
+- [Tariq Ouarzazi](https://opengame.io/gcd/tariq-ouarzazi) Dark Fantasy, Elite Enemy
+- [Tariq Saeed](https://opengame.io/gcd/tariq-saeed) Cyberpunk, Everyday NPC
+- [Tessa Quinn](https://opengame.io/gcd/tessa-quinn) Modern Crime, Protagonist
+- [Tezca Mendoza](https://opengame.io/gcd/tezca-mendoza) High Fantasy RPG, Villain
+- [Thiago Moreira](https://opengame.io/gcd/thiago-moreira) Fighting, Protagonist
+- [Thibodeaux Landry](https://opengame.io/gcd/thibodeaux-landry) Dark Fantasy, Villain
+- [Tiago Bettencourt](https://opengame.io/gcd/tiago-bettencourt) Gothic Horror, Villain
+- [Trixie Emberhorn](https://opengame.io/gcd/horned-imp-bramble-spark) Platformer Mascot, Rival
+- [Vaska Mordrin](https://opengame.io/gcd/vaska-mordrin) Dark Fantasy, Villain
+- [Vex Takeda](https://opengame.io/gcd/vex-takeda) Cyberpunk, Boss
+- [Vexa Cinderwink](https://opengame.io/gcd/vexa-cinderwink) High Fantasy RPG, Rival
+- [Viktor Svoboda](https://opengame.io/gcd/viktor-svoboda) Cyberpunk, Quest Giver
+- [Voktar Swampgrin](https://opengame.io/gcd/voktar-swampgrin) Dungeon Monsters & Bosses, Boss
+- [Vytautas Stankevicius](https://opengame.io/gcd/vytautas-stankevicius) Dark Fantasy, Villain
+- [Wanjiku Kamau](https://opengame.io/gcd/wanjiku-kamau) Cozy Exploration, Quest Giver
+- [Winfred Halcyon](https://opengame.io/gcd/winfred-halcyon) Cozy Life Sim, Rival
+- [Yemi Folorunsho](https://opengame.io/gcd/yemi-folorunsho) High Fantasy RPG, Rival
+- [Zara Nwachukwu](https://opengame.io/gcd/zara-nwachukwu) Cyberpunk, Protagonist
+- [Zara Torres](https://opengame.io/gcd/zara-torres) Cyberpunk, Protagonist
+- [Zdenek Prochazka](https://opengame.io/gcd/zdenek-prochazka) Dark Fantasy, Boss
+- [Zoraida Vespera](https://opengame.io/gcd/zoraida-vespera) Cozy Life Sim, Merchant
+- [Zuleika Stormfist](https://opengame.io/gcd/zuleika-stormfist) Dungeon Monsters & Bosses, Boss
+
+## Painterly realism (71)
+
+- [Alba Thorn](https://opengame.io/gcd/alba-thorn) Dark fantasy, Knight
+- [Istra Bastion of Caldera](https://opengame.io/gcd/istra-bastion-of-caldera) Dark fantasy, Knight
+- [Istra Bastion of Cistern](https://opengame.io/gcd/istra-bastion-of-cistern) Dark fantasy, Knight
+- [Istra Bastion of Glasshouse](https://opengame.io/gcd/istra-bastion-of-glasshouse) Dark fantasy, Knight
+- [Istra Bastion of Observatory](https://opengame.io/gcd/istra-bastion-of-observatory) Dark fantasy, Knight
+- [Istra Bastion of Quarry](https://opengame.io/gcd/istra-bastion-of-quarry) Dark fantasy, Knight
+- [Istra Bastion of Switchyard](https://opengame.io/gcd/istra-bastion-of-switchyard) Dark fantasy, Knight
+- [Istra Bastion of Tideland](https://opengame.io/gcd/istra-bastion-of-tideland) Dark fantasy, Knight
+- [Istra Graft of Caldera](https://opengame.io/gcd/istra-graft-of-caldera) Horror, Antagonist
+- [Istra Graft of Glasshouse](https://opengame.io/gcd/istra-graft-of-glasshouse) Horror, Antagonist
+- [Istra Graft of Observatory](https://opengame.io/gcd/istra-graft-of-observatory) Horror, Antagonist
+- [Istra Graft of Orchard](https://opengame.io/gcd/istra-graft-of-orchard) Horror, Antagonist
+- [Istra Graft of Quarry](https://opengame.io/gcd/istra-graft-of-quarry) Horror, Antagonist
+- [Istra Graft of Switchyard](https://opengame.io/gcd/istra-graft-of-switchyard) Horror, Antagonist
+- [Istra Graft of Tideland](https://opengame.io/gcd/istra-graft-of-tideland) Horror, Antagonist
+- [Istra Vale of Caldera](https://opengame.io/gcd/istra-vale-of-caldera) Dark fantasy, Healer
+- [Istra Vale of Glasshouse](https://opengame.io/gcd/istra-vale-of-glasshouse) Dark fantasy, Healer
+- [Istra Vale of Observatory](https://opengame.io/gcd/istra-vale-of-observatory) Dark fantasy, Healer
+- [Istra Vale of Switchyard](https://opengame.io/gcd/istra-vale-of-switchyard) Dark fantasy, Healer
+- [Neri Bastion of Cistern](https://opengame.io/gcd/neri-bastion-of-cistern) Dark fantasy, Knight
+- [Neri Bastion of Observatory](https://opengame.io/gcd/neri-bastion-of-observatory) Dark fantasy, Knight
+- [Neri Bastion of Orchard](https://opengame.io/gcd/neri-bastion-of-orchard) Dark fantasy, Knight
+- [Neri Bastion of Quarry](https://opengame.io/gcd/neri-bastion-of-quarry) Dark fantasy, Knight
+- [Neri Bastion of Switchyard](https://opengame.io/gcd/neri-bastion-of-switchyard) Dark fantasy, Knight
+- [Neri Bastion of Tideland](https://opengame.io/gcd/neri-bastion-of-tideland) Dark fantasy, Knight
+- [Neri Graft of Caldera](https://opengame.io/gcd/neri-graft-of-caldera) Horror, Antagonist
+- [Neri Graft of Cistern](https://opengame.io/gcd/neri-graft-of-cistern) Horror, Antagonist
+- [Neri Graft of Glasshouse](https://opengame.io/gcd/neri-graft-of-glasshouse) Horror, Antagonist
+- [Neri Graft of Observatory](https://opengame.io/gcd/neri-graft-of-observatory) Horror, Antagonist
+- [Neri Graft of Orchard](https://opengame.io/gcd/neri-graft-of-orchard) Horror, Antagonist
+- [Neri Graft of Switchyard](https://opengame.io/gcd/neri-graft-of-switchyard) Horror, Antagonist
+- [Neri Graft of Tideland](https://opengame.io/gcd/neri-graft-of-tideland) Horror, Antagonist
+- [Sorel Bastion of Cistern](https://opengame.io/gcd/sorel-bastion-of-cistern) Dark fantasy, Knight
+- [Sorel Bastion of Glasshouse](https://opengame.io/gcd/sorel-bastion-of-glasshouse) Dark fantasy, Knight
+- [Sorel Bastion of Observatory](https://opengame.io/gcd/sorel-bastion-of-observatory) Dark fantasy, Knight
+- [Sorel Bastion of Orchard](https://opengame.io/gcd/sorel-bastion-of-orchard) Dark fantasy, Knight
+- [Sorel Bastion of Quarry](https://opengame.io/gcd/sorel-bastion-of-quarry) Dark fantasy, Knight
+- [Sorel Bastion of Switchyard](https://opengame.io/gcd/sorel-bastion-of-switchyard) Dark fantasy, Knight
+- [Sorel Graft of Caldera](https://opengame.io/gcd/sorel-graft-of-caldera) Horror, Antagonist
+- [Sorel Graft of Cistern](https://opengame.io/gcd/sorel-graft-of-cistern) Horror, Antagonist
+- [Sorel Graft of Glasshouse](https://opengame.io/gcd/sorel-graft-of-glasshouse) Horror, Antagonist
+- [Sorel Graft of Orchard](https://opengame.io/gcd/sorel-graft-of-orchard) Horror, Antagonist
+- [Sorel Graft of Switchyard](https://opengame.io/gcd/sorel-graft-of-switchyard) Horror, Antagonist
+- [Sorel Graft of Tideland](https://opengame.io/gcd/sorel-graft-of-tideland) Horror, Antagonist
+- [Tovan Bastion of Caldera](https://opengame.io/gcd/tovan-bastion-of-caldera) Dark fantasy, Knight
+- [Tovan Bastion of Glasshouse](https://opengame.io/gcd/tovan-bastion-of-glasshouse) Dark fantasy, Knight
+- [Tovan Bastion of Observatory](https://opengame.io/gcd/tovan-bastion-of-observatory) Dark fantasy, Knight
+- [Tovan Bastion of Switchyard](https://opengame.io/gcd/tovan-bastion-of-switchyard) Dark fantasy, Knight
+- [Tovan Bastion of Tideland](https://opengame.io/gcd/tovan-bastion-of-tideland) Dark fantasy, Knight
+- [Tovan Graft of Caldera](https://opengame.io/gcd/tovan-graft-of-caldera) Horror, Antagonist
+- [Tovan Graft of Cistern](https://opengame.io/gcd/tovan-graft-of-cistern) Horror, Antagonist
+- [Tovan Graft of Glasshouse](https://opengame.io/gcd/tovan-graft-of-glasshouse) Horror, Antagonist
+- [Tovan Graft of Orchard](https://opengame.io/gcd/tovan-graft-of-orchard) Horror, Antagonist
+- [Tovan Graft of Quarry](https://opengame.io/gcd/tovan-graft-of-quarry) Horror, Antagonist
+- [Tovan Graft of Switchyard](https://opengame.io/gcd/tovan-graft-of-switchyard) Horror, Antagonist
+- [Tovan Graft of Tideland](https://opengame.io/gcd/tovan-graft-of-tideland) Horror, Antagonist
+- [Venn Bastion of Caldera](https://opengame.io/gcd/venn-bastion-of-caldera) Dark fantasy, Knight
+- [Venn Bastion of Cistern](https://opengame.io/gcd/venn-bastion-of-cistern) Dark fantasy, Knight
+- [Venn Bastion of Glasshouse](https://opengame.io/gcd/venn-bastion-of-glasshouse) Dark fantasy, Knight
+- [Venn Bastion of Observatory](https://opengame.io/gcd/venn-bastion-of-observatory) Dark fantasy, Knight
+- [Venn Bastion of Orchard](https://opengame.io/gcd/venn-bastion-of-orchard) Dark fantasy, Knight
+- [Venn Bastion of Quarry](https://opengame.io/gcd/venn-bastion-of-quarry) Dark fantasy, Knight
+- [Venn Bastion of Switchyard](https://opengame.io/gcd/venn-bastion-of-switchyard) Dark fantasy, Knight
+- [Venn Graft of Caldera](https://opengame.io/gcd/venn-graft-of-caldera) Horror, Antagonist
+- [Venn Graft of Cistern](https://opengame.io/gcd/venn-graft-of-cistern) Horror, Antagonist
+- [Venn Graft of Glasshouse](https://opengame.io/gcd/venn-graft-of-glasshouse) Horror, Antagonist
+- [Venn Graft of Observatory](https://opengame.io/gcd/venn-graft-of-observatory) Horror, Antagonist
+- [Venn Graft of Orchard](https://opengame.io/gcd/venn-graft-of-orchard) Horror, Antagonist
+- [Venn Graft of Switchyard](https://opengame.io/gcd/venn-graft-of-switchyard) Horror, Antagonist
+- [Venn Vale of Glasshouse](https://opengame.io/gcd/venn-vale-of-glasshouse) Dark fantasy, Healer
+- [Venn Vale of Switchyard](https://opengame.io/gcd/venn-vale-of-switchyard) Dark fantasy, Healer
+
+## Retro low poly (69)
+
+- [Istra Morrow of Cistern](https://opengame.io/gcd/istra-morrow-of-cistern) Horror, Boss
+- [Istra Morrow of Orchard](https://opengame.io/gcd/istra-morrow-of-orchard) Horror, Boss
+- [Istra Morrow of Tideland](https://opengame.io/gcd/istra-morrow-of-tideland) Horror, Boss
+- [Istra Needle of Cistern](https://opengame.io/gcd/istra-needle-of-cistern) Science fiction, Technician
+- [Istra Needle of Glasshouse](https://opengame.io/gcd/istra-needle-of-glasshouse) Science fiction, Technician
+- [Istra Needle of Observatory](https://opengame.io/gcd/istra-needle-of-observatory) Science fiction, Technician
+- [Istra Needle of Orchard](https://opengame.io/gcd/istra-needle-of-orchard) Science fiction, Technician
+- [Istra Needle of Switchyard](https://opengame.io/gcd/istra-needle-of-switchyard) Science fiction, Technician
+- [Istra Wake of Caldera](https://opengame.io/gcd/istra-wake-of-caldera) Adventure, Scout
+- [Istra Wake of Cistern](https://opengame.io/gcd/istra-wake-of-cistern) Adventure, Scout
+- [Istra Wake of Glasshouse](https://opengame.io/gcd/istra-wake-of-glasshouse) Adventure, Scout
+- [Istra Wake of Observatory](https://opengame.io/gcd/istra-wake-of-observatory) Adventure, Scout
+- [Istra Wake of Quarry](https://opengame.io/gcd/istra-wake-of-quarry) Adventure, Scout
+- [Istra Wake of Switchyard](https://opengame.io/gcd/istra-wake-of-switchyard) Adventure, Scout
+- [Istra Wake of Tideland](https://opengame.io/gcd/istra-wake-of-tideland) Adventure, Scout
+- [Neri Morrow of Glasshouse](https://opengame.io/gcd/neri-morrow-of-glasshouse) Horror, Boss
+- [Neri Needle of Caldera](https://opengame.io/gcd/neri-needle-of-caldera) Science fiction, Technician
+- [Neri Needle of Cistern](https://opengame.io/gcd/neri-needle-of-cistern) Science fiction, Technician
+- [Neri Needle of Glasshouse](https://opengame.io/gcd/neri-needle-of-glasshouse) Science fiction, Technician
+- [Neri Needle of Switchyard](https://opengame.io/gcd/neri-needle-of-switchyard) Science fiction, Technician
+- [Neri Wake of Caldera](https://opengame.io/gcd/neri-wake-of-caldera) Adventure, Scout
+- [Neri Wake of Cistern](https://opengame.io/gcd/neri-wake-of-cistern) Adventure, Scout
+- [Neri Wake of Glasshouse](https://opengame.io/gcd/neri-wake-of-glasshouse) Adventure, Scout
+- [Neri Wake of Observatory](https://opengame.io/gcd/neri-wake-of-observatory) Adventure, Scout
+- [Neri Wake of Orchard](https://opengame.io/gcd/neri-wake-of-orchard) Adventure, Scout
+- [Neri Wake of Quarry](https://opengame.io/gcd/neri-wake-of-quarry) Adventure, Scout
+- [Neri Wake of Switchyard](https://opengame.io/gcd/neri-wake-of-switchyard) Adventure, Scout
+- [Neri Wake of Tideland](https://opengame.io/gcd/neri-wake-of-tideland) Adventure, Scout
+- [Sorel Needle of Caldera](https://opengame.io/gcd/sorel-needle-of-caldera) Science fiction, Technician
+- [Sorel Needle of Cistern](https://opengame.io/gcd/sorel-needle-of-cistern) Science fiction, Technician
+- [Sorel Needle of Glasshouse](https://opengame.io/gcd/sorel-needle-of-glasshouse) Science fiction, Technician
+- [Sorel Needle of Observatory](https://opengame.io/gcd/sorel-needle-of-observatory) Science fiction, Technician
+- [Sorel Needle of Quarry](https://opengame.io/gcd/sorel-needle-of-quarry) Science fiction, Technician
+- [Sorel Needle of Switchyard](https://opengame.io/gcd/sorel-needle-of-switchyard) Science fiction, Technician
+- [Sorel Needle of Tideland](https://opengame.io/gcd/sorel-needle-of-tideland) Science fiction, Technician
+- [Sorel Wake of Caldera](https://opengame.io/gcd/sorel-wake-of-caldera) Adventure, Scout
+- [Sorel Wake of Cistern](https://opengame.io/gcd/sorel-wake-of-cistern) Adventure, Scout
+- [Sorel Wake of Glasshouse](https://opengame.io/gcd/sorel-wake-of-glasshouse) Adventure, Scout
+- [Sorel Wake of Observatory](https://opengame.io/gcd/sorel-wake-of-observatory) Adventure, Scout
+- [Sorel Wake of Orchard](https://opengame.io/gcd/sorel-wake-of-orchard) Adventure, Scout
+- [Sorel Wake of Quarry](https://opengame.io/gcd/sorel-wake-of-quarry) Adventure, Scout
+- [Sorel Wake of Switchyard](https://opengame.io/gcd/sorel-wake-of-switchyard) Adventure, Scout
+- [Sorel Wake of Tideland](https://opengame.io/gcd/sorel-wake-of-tideland) Adventure, Scout
+- [Tovan Needle of Caldera](https://opengame.io/gcd/tovan-needle-of-caldera) Science fiction, Technician
+- [Tovan Needle of Cistern](https://opengame.io/gcd/tovan-needle-of-cistern) Science fiction, Technician
+- [Tovan Needle of Glasshouse](https://opengame.io/gcd/tovan-needle-of-glasshouse) Science fiction, Technician
+- [Tovan Needle of Orchard](https://opengame.io/gcd/tovan-needle-of-orchard) Science fiction, Technician
+- [Tovan Needle of Quarry](https://opengame.io/gcd/tovan-needle-of-quarry) Science fiction, Technician
+- [Tovan Needle of Switchyard](https://opengame.io/gcd/tovan-needle-of-switchyard) Science fiction, Technician
+- [Tovan Wake of Caldera](https://opengame.io/gcd/tovan-wake-of-caldera) Adventure, Scout
+- [Tovan Wake of Cistern](https://opengame.io/gcd/tovan-wake-of-cistern) Adventure, Scout
+- [Tovan Wake of Observatory](https://opengame.io/gcd/tovan-wake-of-observatory) Adventure, Scout
+- [Tovan Wake of Orchard](https://opengame.io/gcd/tovan-wake-of-orchard) Adventure, Scout
+- [Tovan Wake of Quarry](https://opengame.io/gcd/tovan-wake-of-quarry) Adventure, Scout
+- [Tovan Wake of Switchyard](https://opengame.io/gcd/tovan-wake-of-switchyard) Adventure, Scout
+- [Tovan Wake of Tideland](https://opengame.io/gcd/tovan-wake-of-tideland) Adventure, Scout
+- [Venn Morrow of Caldera](https://opengame.io/gcd/venn-morrow-of-caldera) Horror, Boss
+- [Venn Morrow of Switchyard](https://opengame.io/gcd/venn-morrow-of-switchyard) Horror, Boss
+- [Venn Needle of Cistern](https://opengame.io/gcd/venn-needle-of-cistern) Science fiction, Technician
+- [Venn Needle of Orchard](https://opengame.io/gcd/venn-needle-of-orchard) Science fiction, Technician
+- [Venn Needle of Tideland](https://opengame.io/gcd/venn-needle-of-tideland) Science fiction, Technician
+- [Venn Wake of Caldera](https://opengame.io/gcd/venn-wake-of-caldera) Adventure, Scout
+- [Venn Wake of Cistern](https://opengame.io/gcd/venn-wake-of-cistern) Adventure, Scout
+- [Venn Wake of Glasshouse](https://opengame.io/gcd/venn-wake-of-glasshouse) Adventure, Scout
+- [Venn Wake of Observatory](https://opengame.io/gcd/venn-wake-of-observatory) Adventure, Scout
+- [Venn Wake of Orchard](https://opengame.io/gcd/venn-wake-of-orchard) Adventure, Scout
+- [Venn Wake of Quarry](https://opengame.io/gcd/venn-wake-of-quarry) Adventure, Scout
+- [Venn Wake of Switchyard](https://opengame.io/gcd/venn-wake-of-switchyard) Adventure, Scout
+- [Venn Wake of Tideland](https://opengame.io/gcd/venn-wake-of-tideland) Adventure, Scout
+
+## Modern Stylized Toy-Vinyl (48)
+
+- [Aurelia Kyrie](https://opengame.io/gcd/aurelia-kyrie) Dark Fantasy, Grunt/Mob
+- [Baraka Mwangi](https://opengame.io/gcd/baraka-mwangi) Post-Apocalyptic, Support
+- [Bloop Tejada](https://opengame.io/gcd/bloop-tejada) Cyberpunk, Merchant
+- [Bram Voxel](https://opengame.io/gcd/bram-voxel) Cyberpunk, Protagonist
+- [Buzzy Cathode](https://opengame.io/gcd/crt-robot-buzzy) Platformer Mascot, Companion
+- [Caio Alencar](https://opengame.io/gcd/caio-alencar) Urban, Merchant
+- [Chipo Moyo](https://opengame.io/gcd/chipo-moyo) High Fantasy RPG, Protagonist
+- [Chloe Huynh](https://opengame.io/gcd/chloe-huynh) Urban, Everyday NPC
+- [Dawa Gyatso](https://opengame.io/gcd/dawa-gyatso) High Fantasy RPG, Companion
+- [Elfi Starbough](https://opengame.io/gcd/elfi-starbough) High Fantasy RPG, Protagonist
+- [Jiwon Bae](https://opengame.io/gcd/jiwon-bae) Urban, Everyday NPC
+- [Kaito Shimizu](https://opengame.io/gcd/kaito-shimizu) High Fantasy RPG, Protagonist
+- [Karim Al-Fayed](https://opengame.io/gcd/karim-al-fayed) High Fantasy RPG, Protagonist
+- [Katriina Salonen](https://opengame.io/gcd/katriina-salonen) Cozy Life Sim, Support
+- [Kiana Makai](https://opengame.io/gcd/kiana-makai) Cozy Exploration, Everyday NPC
+- [Kiki Hendrick](https://opengame.io/gcd/kiki-hendrick) Sci-Fi Space Opera, Merchant
+- [Kiki Taniguchi](https://opengame.io/gcd/kiki-taniguchi) Cyberpunk, Support
+- [Kiko-7 Voltage](https://opengame.io/gcd/kiko-7-voltage) Cyberpunk, Companion
+- [Malika Saffar](https://opengame.io/gcd/malika-saffar) High Fantasy RPG, Companion
+- [Marek Kowalczyk](https://opengame.io/gcd/marek-kowalczyk) Cozy Puzzle, Rival
+- [Mina Kurosawa](https://opengame.io/gcd/mina-kurosawa) Esports, Everyday NPC
+- [Minh Vo](https://opengame.io/gcd/minh-vo) Urban, Protagonist
+- [Mirell Durnak](https://opengame.io/gcd/mirell-durnak) Dark Fantasy, Protagonist
+- [Momo Hoshino](https://opengame.io/gcd/momo-hoshino) Sci-Fi Space Opera, Protagonist
+- [Momo Suzuki](https://opengame.io/gcd/momo-suzuki) Cyberpunk, Companion
+- [Nadia Abdi](https://opengame.io/gcd/nadia-abdi) Urban, Companion
+- [Nikos Drakopoulos](https://opengame.io/gcd/nikos-drakopoulos) Sci-Fi Space Opera, Merchant
+- [Noor Brouwer](https://opengame.io/gcd/noor-brouwer) Motorsport, Protagonist
+- [Nori Ishida](https://opengame.io/gcd/nori-ishida) Sci-Fi Space Opera, Companion
+- [Ollin Tlaloc](https://opengame.io/gcd/ollin-tlaloc) High Fantasy RPG, Protagonist
+- [Orin Tschudi](https://opengame.io/gcd/orin-tschudi) Cosmic Horror, Elite Enemy
+- [Paco Jara](https://opengame.io/gcd/paco-jara) Sci-Fi Space Opera, Everyday NPC
+- [Pixelia Scanline](https://opengame.io/gcd/crt-tv-girl-pixelia) Platformer Mascot, Protagonist
+- [Qiaoyun Xue](https://opengame.io/gcd/qiaoyun-xue) Fighting, Companion
+- [Ramen-8 Udon](https://opengame.io/gcd/ramen-8-udon) Cyberpunk, Merchant
+- [Robin Bogaert](https://opengame.io/gcd/robin-bogaert) Shop Management, Merchant
+- [Salma Elmasry](https://opengame.io/gcd/salma-elmasry) Crafting Sim, Support
+- [Tala Macapagal](https://opengame.io/gcd/tala-macapagal) High Fantasy RPG, Protagonist
+- [Tallowin Boscawen](https://opengame.io/gcd/tallowin-boscawen) Occult, Merchant
+- [Tamsin Abernethy](https://opengame.io/gcd/tamsin-abernethy) Dark Fantasy, Everyday NPC
+- [Tasha Osei](https://opengame.io/gcd/tasha-osei) Urban, Everyday NPC
+- [Tobias Pennywhistle](https://opengame.io/gcd/tobias-pennywhistle) High Fantasy RPG, Protagonist
+- [Toby Benitez](https://opengame.io/gcd/toby-benitez) Action Sports, Everyday NPC
+- [Tunde Balogun](https://opengame.io/gcd/tunde-balogun) Urban, Mentor
+- [Vexi Starhorn](https://opengame.io/gcd/vexi-starhorn) High Fantasy RPG, Companion
+- [Willem Janssens](https://opengame.io/gcd/willem-janssens) Occult, Grunt/Mob
+- [Wimble Acornpop](https://opengame.io/gcd/wimble-acornpop) High Fantasy RPG, Companion
+- [Ximena Cisneros](https://opengame.io/gcd/ximena-cisneros) Survival, Everyday NPC
+
+## Creature realism (38)
+
+- [Istra Oxbow of Caldera](https://opengame.io/gcd/istra-oxbow-of-caldera) Dark fantasy, Companion
+- [Istra Oxbow of Quarry](https://opengame.io/gcd/istra-oxbow-of-quarry) Dark fantasy, Companion
+- [Istra Rime of Quarry](https://opengame.io/gcd/istra-rime-of-quarry) Horror, Monster
+- [Istra Rime of Switchyard](https://opengame.io/gcd/istra-rime-of-switchyard) Horror, Monster
+- [Istra Spindle of Cistern](https://opengame.io/gcd/istra-spindle-of-cistern) Science fiction, Boss
+- [Istra Spindle of Glasshouse](https://opengame.io/gcd/istra-spindle-of-glasshouse) Science fiction, Boss
+- [Istra Spindle of Observatory](https://opengame.io/gcd/istra-spindle-of-observatory) Science fiction, Boss
+- [Istra Spindle of Orchard](https://opengame.io/gcd/istra-spindle-of-orchard) Science fiction, Boss
+- [Istra Spindle of Switchyard](https://opengame.io/gcd/istra-spindle-of-switchyard) Science fiction, Boss
+- [Istra Spindle of Tideland](https://opengame.io/gcd/istra-spindle-of-tideland) Science fiction, Boss
+- [Neri Oxbow of Caldera](https://opengame.io/gcd/neri-oxbow-of-caldera) Dark fantasy, Companion
+- [Neri Oxbow of Cistern](https://opengame.io/gcd/neri-oxbow-of-cistern) Dark fantasy, Companion
+- [Neri Rime of Cistern](https://opengame.io/gcd/neri-rime-of-cistern) Horror, Monster
+- [Neri Rime of Orchard](https://opengame.io/gcd/neri-rime-of-orchard) Horror, Monster
+- [Neri Rime of Switchyard](https://opengame.io/gcd/neri-rime-of-switchyard) Horror, Monster
+- [Neri Spindle of Caldera](https://opengame.io/gcd/neri-spindle-of-caldera) Science fiction, Boss
+- [Neri Spindle of Glasshouse](https://opengame.io/gcd/neri-spindle-of-glasshouse) Science fiction, Boss
+- [Neri Spindle of Orchard](https://opengame.io/gcd/neri-spindle-of-orchard) Science fiction, Boss
+- [Neri Spindle of Quarry](https://opengame.io/gcd/neri-spindle-of-quarry) Science fiction, Boss
+- [Neri Spindle of Switchyard](https://opengame.io/gcd/neri-spindle-of-switchyard) Science fiction, Boss
+- [Sorel Oxbow of Caldera](https://opengame.io/gcd/sorel-oxbow-of-caldera) Dark fantasy, Companion
+- [Sorel Oxbow of Cistern](https://opengame.io/gcd/sorel-oxbow-of-cistern) Dark fantasy, Companion
+- [Sorel Oxbow of Glasshouse](https://opengame.io/gcd/sorel-oxbow-of-glasshouse) Dark fantasy, Companion
+- [Sorel Oxbow of Observatory](https://opengame.io/gcd/sorel-oxbow-of-observatory) Dark fantasy, Companion
+- [Sorel Rime of Caldera](https://opengame.io/gcd/sorel-rime-of-caldera) Horror, Monster
+- [Sorel Spindle of Caldera](https://opengame.io/gcd/sorel-spindle-of-caldera) Science fiction, Boss
+- [Sorel Spindle of Observatory](https://opengame.io/gcd/sorel-spindle-of-observatory) Science fiction, Boss
+- [Sorel Spindle of Orchard](https://opengame.io/gcd/sorel-spindle-of-orchard) Science fiction, Boss
+- [Sorel Spindle of Quarry](https://opengame.io/gcd/sorel-spindle-of-quarry) Science fiction, Boss
+- [Tovan Oxbow of Caldera](https://opengame.io/gcd/tovan-oxbow-of-caldera) Dark fantasy, Companion
+- [Tovan Oxbow of Tideland](https://opengame.io/gcd/tovan-oxbow-of-tideland) Dark fantasy, Companion
+- [Tovan Spindle of Cistern](https://opengame.io/gcd/tovan-spindle-of-cistern) Science fiction, Boss
+- [Tovan Spindle of Glasshouse](https://opengame.io/gcd/tovan-spindle-of-glasshouse) Science fiction, Boss
+- [Tovan Spindle of Observatory](https://opengame.io/gcd/tovan-spindle-of-observatory) Science fiction, Boss
+- [Tovan Spindle of Quarry](https://opengame.io/gcd/tovan-spindle-of-quarry) Science fiction, Boss
+- [Venn Rime of Caldera](https://opengame.io/gcd/venn-rime-of-caldera) Horror, Monster
+- [Venn Rime of Glasshouse](https://opengame.io/gcd/venn-rime-of-glasshouse) Horror, Monster
+- [Venn Rime of Tideland](https://opengame.io/gcd/venn-rime-of-tideland) Horror, Monster
+
+## Storybook cartoon (21)
+
+- [Imri Desk](https://opengame.io/gcd/imri-desk) Life sim, Civilian
+- [Istra Pebble of Switchyard](https://opengame.io/gcd/istra-pebble-of-switchyard) Adventure, Companion
+- [Istra Pollen of Cistern](https://opengame.io/gcd/istra-pollen-of-cistern) Life sim, Civilian
+- [Istra Pollen of Glasshouse](https://opengame.io/gcd/istra-pollen-of-glasshouse) Life sim, Civilian
+- [Mina Alder](https://opengame.io/gcd/mina-alder) Life sim, Merchant
+- [Neri Pebble of Orchard](https://opengame.io/gcd/neri-pebble-of-orchard) Adventure, Companion
+- [Neri Pollen of Orchard](https://opengame.io/gcd/neri-pollen-of-orchard) Life sim, Civilian
+- [Neri Tern of Glasshouse](https://opengame.io/gcd/neri-tern-of-glasshouse) Life sim, Merchant
+- [Neri Tern of Orchard](https://opengame.io/gcd/neri-tern-of-orchard) Life sim, Merchant
+- [Penny Lever](https://opengame.io/gcd/penny-lever) Life sim, Merchant
+- [Sorel Pollen of Switchyard](https://opengame.io/gcd/sorel-pollen-of-switchyard) Life sim, Civilian
+- [Sorel Pollen of Tideland](https://opengame.io/gcd/sorel-pollen-of-tideland) Life sim, Civilian
+- [Sorel Tern of Glasshouse](https://opengame.io/gcd/sorel-tern-of-glasshouse) Life sim, Merchant
+- [Tovan Pollen of Cistern](https://opengame.io/gcd/tovan-pollen-of-cistern) Life sim, Civilian
+- [Tovan Pollen of Glasshouse](https://opengame.io/gcd/tovan-pollen-of-glasshouse) Life sim, Civilian
+- [Tovan Pollen of Orchard](https://opengame.io/gcd/tovan-pollen-of-orchard) Life sim, Civilian
+- [Tovan Tern of Cistern](https://opengame.io/gcd/tovan-tern-of-cistern) Life sim, Merchant
+- [Venn Pebble of Caldera](https://opengame.io/gcd/venn-pebble-of-caldera) Adventure, Companion
+- [Venn Pebble of Tideland](https://opengame.io/gcd/venn-pebble-of-tideland) Adventure, Companion
+- [Venn Pollen of Orchard](https://opengame.io/gcd/venn-pollen-of-orchard) Life sim, Civilian
+- [Venn Pollen of Tideland](https://opengame.io/gcd/venn-pollen-of-tideland) Life sim, Civilian
+
+## Stylized 3D (8)
+
+- [Cobb Thistle](https://opengame.io/gcd/cobb-thistle) Adventure, Scout
+- [Juniper Jolt](https://opengame.io/gcd/juniper-jolt) Adventure, Hero
+- [Kestrel Braid](https://opengame.io/gcd/kestrel-braid) Military fiction, Scout
+- [Moss Bolt](https://opengame.io/gcd/moss-bolt) Adventure, Scout
+- [Oriel Comet](https://opengame.io/gcd/oriel-comet) Adventure, Hero
+- [Sella Draft](https://opengame.io/gcd/sella-draft) Science fiction, Pilot
+- [Sora Lattice](https://opengame.io/gcd/sora-lattice) Dark fantasy, Mage
+- [Suri Latch](https://opengame.io/gcd/suri-latch) Military fiction, Scout

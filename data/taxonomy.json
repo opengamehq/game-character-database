@@ -1,0 +1,130 @@
+{
+  "style": [
+    {
+      "key": "stylized-3d",
+      "label": "Stylized 3D",
+      "characters": 849
+    },
+    {
+      "key": "photoreal",
+      "label": "Photoreal",
+      "characters": 665
+    },
+    {
+      "key": "anime",
+      "label": "Anime & cel-shaded",
+      "characters": 587
+    },
+    {
+      "key": "storybook",
+      "label": "Cozy & storybook",
+      "characters": 134
+    },
+    {
+      "key": "retro-low-poly",
+      "label": "Retro low poly",
+      "characters": 69
+    },
+    {
+      "key": "painterly",
+      "label": "Painterly",
+      "characters": 71
+    }
+  ],
+  "genre": [
+    {
+      "key": "fantasy-rpg",
+      "label": "Fantasy & RPG",
+      "characters": 552
+    },
+    {
+      "key": "sci-fi-cyberpunk",
+      "label": "Sci-fi & cyberpunk",
+      "characters": 578
+    },
+    {
+      "key": "adventure-platformer",
+      "label": "Adventure & platformer",
+      "characters": 442
+    },
+    {
+      "key": "military-shooter",
+      "label": "Military & tactical",
+      "characters": 208
+    },
+    {
+      "key": "horror-dark",
+      "label": "Horror & gothic",
+      "characters": 312
+    },
+    {
+      "key": "cozy-life-sim",
+      "label": "Life sim & city",
+      "characters": 396
+    },
+    {
+      "key": "fighting-brawler",
+      "label": "Fighting & arena",
+      "characters": 67
+    }
+  ],
+  "role": [
+    {
+      "key": "hero",
+      "label": "Hero",
+      "characters": 338
+    },
+    {
+      "key": "companion",
+      "label": "Companion",
+      "characters": 655
+    },
+    {
+      "key": "villain-boss",
+      "label": "Boss & villain",
+      "characters": 589
+    },
+    {
+      "key": "warrior-knight",
+      "label": "Warrior",
+      "characters": 33
+    },
+    {
+      "key": "scout-rogue",
+      "label": "Scout & specialist",
+      "characters": 206
+    },
+    {
+      "key": "npc-merchant",
+      "label": "NPC & merchant",
+      "characters": 446
+    }
+  ],
+  "body": [
+    {
+      "key": "athletic",
+      "label": "Athletic",
+      "characters": 1326
+    },
+    {
+      "key": "compact",
+      "label": "Compact & chibi",
+      "characters": 536
+    },
+    {
+      "key": "heavy",
+      "label": "Heavy & armored",
+      "characters": 288
+    },
+    {
+      "key": "creature",
+      "label": "Creature",
+      "characters": 42
+    },
+    {
+      "key": "mech",
+      "label": "Mech & android",
+      "characters": 47
+    }
+  ]
+}
